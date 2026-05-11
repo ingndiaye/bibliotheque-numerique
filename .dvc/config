@@ -1,0 +1,4 @@
+[core]
+    remote = localremote
+['remote "localremote"']
+    url = C:/projet/bibliotheque-numerique/dvc_storage

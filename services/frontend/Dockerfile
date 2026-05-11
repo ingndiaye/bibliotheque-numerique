@@ -2,15 +2,17 @@ FROM node:18-alpine AS base
 WORKDIR /app
 
 FROM base AS dev
+# Copier node_modules depuis l'hôte (s'ils existent)
+COPY node_modules ./node_modules
 COPY package*.json ./
-RUN npm install
 COPY . .
 EXPOSE 3000
 CMD ["npm", "start"]
 
 FROM base AS builder
+# Utiliser les node_modules locaux pour le build
+COPY node_modules ./node_modules
 COPY package*.json ./
-RUN npm ci
 COPY . .
 RUN npm run build
 
