@@ -1,0 +1,14 @@
+schema: '2.0'
+stages:
+  export:
+    cmd: python scripts/export_loans.py
+    deps:
+    - path: scripts/export_loans.py
+      hash: md5
+      md5: 7279543942d92a22c24c8a8f873bd751
+      size: 1488
+    outs:
+    - path: data/loans.csv
+      hash: md5
+      md5: 546c8a44825ee80dc9fdc6e0af2bbb7e
+      size: 142015
