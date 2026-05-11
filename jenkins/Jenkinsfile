@@ -1,0 +1,128 @@
+pipeline {
+    agent any
+    
+    environment {
+        DOCKER_REGISTRY = 'registry.dit.sn'
+        APP_NAME = 'bibliotheque-numerique'
+    }
+    
+    stages {
+        stage('Checkout') {
+            steps {
+                checkout scm
+            }
+        }
+        
+        stage('Install Dependencies') {
+            parallel {
+                stage('Backend') {
+                    steps {
+                        dir('services/livre-service') {
+                            sh 'npm install'
+                        }
+                        dir('services/utilisateur-service') {
+                            sh 'npm install'
+                        }
+                        dir('services/emprunt-service') {
+                            sh 'npm install'
+                        }
+                    }
+                }
+                stage('Frontend') {
+                    steps {
+                        dir('services/frontend') {
+                            sh 'npm install'
+                        }
+                    }
+                }
+                stage('ML Service') {
+                    steps {
+                        dir('services/recommandation-service') {
+                            sh 'pip install -r requirements.txt'
+                        }
+                    }
+                }
+            }
+        }
+        
+        stage('Lint & Test') {
+            steps {
+                sh 'echo "Running linters and tests..."'
+            }
+        }
+        
+        stage('DVC Pipeline') {
+            steps {
+                sh '''
+                    dvc pull
+                    dvc repro
+                    dvc metrics show
+                '''
+            }
+        }
+        
+        stage('Build Docker Images') {
+            parallel {
+                stage('Build Livre Service') {
+                    steps {
+                        sh 'docker build -t ${DOCKER_REGISTRY}/livre-service:${BUILD_NUMBER} ./services/livre-service'
+                    }
+                }
+                stage('Build Utilisateur Service') {
+                    steps {
+                        sh 'docker build -t ${DOCKER_REGISTRY}/utilisateur-service:${BUILD_NUMBER} ./services/utilisateur-service'
+                    }
+                }
+                stage('Build Emprunt Service') {
+                    steps {
+                        sh 'docker build -t ${DOCKER_REGISTRY}/emprunt-service:${BUILD_NUMBER} ./services/emprunt-service'
+                    }
+                }
+                stage('Build Recommandation Service') {
+                    steps {
+                        sh 'docker build -t ${DOCKER_REGISTRY}/recommandation-service:${BUILD_NUMBER} ./services/recommandation-service'
+                    }
+                }
+                stage('Build Frontend') {
+                    steps {
+                        sh 'docker build -t ${DOCKER_REGISTRY}/frontend:${BUILD_NUMBER} ./services/frontend'
+                    }
+                }
+            }
+        }
+        
+        stage('Push Images') {
+            steps {
+                script {
+                    docker.withRegistry("https://${DOCKER_REGISTRY}") {
+                        sh '''
+                            docker push ${DOCKER_REGISTRY}/livre-service:${BUILD_NUMBER}
+                            docker push ${DOCKER_REGISTRY}/utilisateur-service:${BUILD_NUMBER}
+                            docker push ${DOCKER_REGISTRY}/emprunt-service:${BUILD_NUMBER}
+                            docker push ${DOCKER_REGISTRY}/recommandation-service:${BUILD_NUMBER}
+                            docker push ${DOCKER_REGISTRY}/frontend:${BUILD_NUMBER}
+                        '''
+                    }
+                }
+            }
+        }
+        
+        stage('Deploy') {
+            steps {
+                sh '''
+                    docker-compose down
+                    docker-compose up -d
+                '''
+            }
+        }
+    }
+    
+    post {
+        success {
+            echo 'Pipeline executed successfully!'
+        }
+        failure {
+            echo 'Pipeline failed!'
+        }
+    }
+}

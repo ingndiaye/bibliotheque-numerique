@@ -1,0 +1,153 @@
+version: '3.8'
+
+services:
+  postgres_db:
+    image: postgres:15-alpine
+    container_name: bibliotheque_db
+    environment:
+      POSTGRES_USER: ${DB_USER:-admin}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:-admin123}
+      POSTGRES_DB: ${DB_NAME:-bibliotheque}
+    ports:
+      - "5432:5432"
+    volumes:
+      - postgres_data:/var/lib/postgresql/data
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql
+    networks:
+      - app-network
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U admin -d bibliotheque"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  livre-service:
+    build:
+      context: ./services/livre-service
+      target: ${BUILD_TARGET:-prod}
+    container_name: livre-service
+    environment:
+      DB_HOST: postgres_db
+      DB_PORT: 5432
+      DB_USER: ${DB_USER:-admin}
+      DB_PASSWORD: ${DB_PASSWORD:-admin123}
+      DB_NAME: ${DB_NAME:-bibliotheque}
+      PORT: 3001
+    ports:
+      - "3001:3001"
+    volumes:
+      - ./services/livre-service:/app
+      - /app/node_modules
+    networks:
+      - app-network
+    depends_on:
+      postgres_db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  utilisateur-service:
+    build:
+      context: ./services/utilisateur-service
+      target: ${BUILD_TARGET:-prod}
+    container_name: utilisateur-service
+    environment:
+      DB_HOST: postgres_db
+      DB_PORT: 5432
+      DB_USER: ${DB_USER:-admin}
+      DB_PASSWORD: ${DB_PASSWORD:-admin123}
+      DB_NAME: ${DB_NAME:-bibliotheque}
+      PORT: 3002
+    ports:
+      - "3002:3002"
+    volumes:
+      - ./services/utilisateur-service:/app
+      - /app/node_modules
+    networks:
+      - app-network
+    depends_on:
+      postgres_db:
+        condition: service_healthy
+    restart: unless-stopped
+
+  emprunt-service:
+    build:
+      context: ./services/emprunt-service
+      target: ${BUILD_TARGET:-prod}
+    container_name: emprunt-service
+    environment:
+      DB_HOST: postgres_db
+      DB_PORT: 5432
+      DB_USER: ${DB_USER:-admin}
+      DB_PASSWORD: ${DB_PASSWORD:-admin123}
+      DB_NAME: ${DB_NAME:-bibliotheque}
+      LIVRE_SERVICE_URL: http://livre-service:3001
+      UTILISATEUR_SERVICE_URL: http://utilisateur-service:3002
+      PORT: 3003
+    ports:
+      - "3003:3003"
+    volumes:
+      - ./services/emprunt-service:/app
+      - /app/node_modules
+      - ./data:/data
+    networks:
+      - app-network
+    depends_on:
+      - livre-service
+      - utilisateur-service
+    restart: unless-stopped
+
+  recommandation-service:
+    build:
+      context: ./services/recommandation-service
+      target: ${BUILD_TARGET:-prod}
+    container_name: recommandation-service
+    environment:
+      EMPRUNT_SERVICE_URL: http://emprunt-service:3003
+      LIVRE_SERVICE_URL: http://livre-service:3001
+      MODEL_PATH: /app/models/model.pkl
+      PORT: 8000
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./services/recommandation-service:/app
+      - ./models:/app/models
+      - ./data:/app/data
+    networks:
+      - app-network
+    depends_on:
+      - emprunt-service
+      - livre-service
+    restart: unless-stopped
+
+  frontend:
+    build:
+      context: ./services/frontend
+      target: ${BUILD_TARGET:-prod}
+    container_name: frontend
+    environment:
+      REACT_APP_LIVRE_API: http://localhost:3001
+      REACT_APP_UTILISATEUR_API: http://localhost:3002
+      REACT_APP_EMPRUNT_API: http://localhost:3003
+      REACT_APP_RECO_API: http://localhost:8000
+    ports:
+      - "80:80"
+      - "3000:3000"
+    volumes:
+      - ./services/frontend:/app
+      - /app/node_modules
+    networks:
+      - app-network
+    depends_on:
+      - livre-service
+      - utilisateur-service
+      - emprunt-service
+      - recommandation-service
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+    driver: local
+
+networks:
+  app-network:
+    driver: bridge
