@@ -4,5 +4,4 @@
     url = C:/projet/bibliotheque-numerique/dvc_storage
 ['remote "mon_drive"']
     url = gdrive://10_1CR9_PRuAU8iHNTLaLEyMHr6kyfz_p
-    gdrive_client_id = 287151427004-aao3s69bg96jv71cqhk1un6d6043a6d7.apps.googleusercontent.com
-    gdrive_client_secret = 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
+
