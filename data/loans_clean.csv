@@ -1,0 +1,951 @@
+emprunt_id,utilisateur_id,livre_id,date_emprunt,date_retour_prevue,date_retour_effective,statut,utilisateur_nom,utilisateur_type,email,livre_titre,livre_auteur,livre_categorie,isbn,annee,mois,jour_semaine,duree_emprunt,est_en_retard,utilisateur_type_code,rating
+162,163,13,2026-04-29,2026-05-24,2026-05-11,RETOURNE,Khardiata Fall,Etudiant,user163@dit.sn,Angular 13,Cheikh Diouf,Intelligence Artificielle,9781000000013,2026,4,2,12.0,0,0,1
+628,189,29,2026-04-29,2026-05-10,,ACTIF,Papa Ba,Personnel,user189@dit.sn,Kubernetes 29,Ndeye Thiam,Réseaux,9781000000029,2026,4,2,0.0,0,2,1
+419,200,120,2026-04-29,2026-05-17,,EN_RETARD,El Hadji Ngom,Professeur,user200@dit.sn,Droit des Affaires 2015,Philip Kotler,Marketing,9783000000020,2026,4,2,0.0,0,1,1
+854,195,105,2026-04-28,2026-05-19,2026-05-10,RETOURNE,Awa Sy,Personnel,user195@dit.sn,Analyse Financière 2020,Simon Sinek,Finance,9783000000005,2026,4,1,12.0,0,2,1
+218,219,69,2026-04-27,2026-05-06,,ACTIF,Papa Mbaye,Personnel,user219@dit.sn,Probabilités - Tome 5,Alan Turing,Chimie,9792000000019,2026,4,0,0.0,0,2,1
+577,138,128,2026-04-26,2026-05-04,,ACTIF,Mouhamed Touré,Personnel,user138@dit.sn,Commerce International 2023,Jim Collins,Économie,9783000000028,2026,4,6,0.0,0,2,1
+499,60,50,2026-04-24,2026-05-20,,EN_RETARD,Marianne Ngom,Personnel,user60@dit.sn,Blockchain 50,Claire Mendy,Base de Données,9781000000050,2026,4,4,0.0,0,2,1
+428,209,129,2026-04-23,2026-05-20,,ACTIF,Abdoulaye Ba,Professeur,user209@dit.sn,Marketing Digital 2024,Simon Sinek,Finance,9783000000029,2026,4,3,0.0,0,1,1
+89,90,90,2026-04-23,2026-05-17,,EN_RETARD,Marianne Thiam,Personnel,user90@dit.sn,Relativité Générale - Tome 1,Alan Turing,Biologie,9792000000040,2026,4,3,0.0,0,2,1
+183,184,34,2026-04-23,2026-05-15,2026-05-04,RETOURNE,Aissatou Sarr,Etudiant,user184@dit.sn,Langage Python 34,Fatima Diallo,Réseaux,9781000000034,2026,4,3,11.0,0,0,1
+39,40,40,2026-04-21,2026-05-13,,EN_RETARD,Marième Ngom,Etudiant,user40@dit.sn,Développement Web Full Stack 40,Ibrahima Sarr,Base de Données,9781000000040,2026,4,1,0.0,0,0,1
+210,211,61,2026-04-20,2026-05-15,2026-05-02,RETOURNE,Amadou Sow,Etudiant,user211@dit.sn,Biochimie - Tome 2,Richard Feynman,Chimie,9792000000011,2026,4,0,12.0,0,0,1
+177,178,28,2026-04-20,2026-05-06,,ACTIF,Coumba Touré,Etudiant,user178@dit.sn,Docker 28,Cheikh Diouf,Intelligence Artificielle,9781000000028,2026,4,0,0.0,0,0,1
+477,38,28,2026-04-19,2026-05-17,,ACTIF,Oumy Touré,Professeur,user38@dit.sn,Docker 28,Cheikh Diouf,Intelligence Artificielle,9781000000028,2026,4,6,0.0,0,1,1
+159,160,10,2026-04-17,2026-05-09,,EN_RETARD,Marième Ngom,Etudiant,user160@dit.sn,Langage Rust 10,Ibrahima Sarr,Base de Données,9781000000010,2026,4,4,0.0,0,0,1
+268,49,119,2026-04-17,2026-04-28,,ACTIF,Bineta Ba,Etudiant,user49@dit.sn,Analyse Financière 2024,Michael Porter,Gestion,9783000000019,2026,4,4,0.0,0,0,1
+694,35,95,2026-04-15,2026-05-14,2026-04-30,RETOURNE,Ibrahima Sy,Professeur,user35@dit.sn,Biologie Moléculaire - Tome 1,Stephen Hawking,Mathématiques,9792000000045,2026,4,2,15.0,0,1,1
+805,146,56,2026-04-15,2026-05-05,2026-04-26,RETOURNE,Sokhna Mendy,Professeur,user146@dit.sn,Physique Quantique - Tome 2,Leonardo Fibonacci,Physique,9792000000006,2026,4,2,11.0,0,1,1
+220,1,71,2026-04-14,2026-04-25,2026-04-20,RETOURNE,Amadou Diop,Etudiant,user1@dit.sn,Physique Quantique - Tome 2,Albert Einstein,Mathématiques,9792000000021,2026,4,1,6.0,0,0,1
+522,83,73,2026-04-14,2026-05-09,2026-04-26,RETOURNE,Ousmane Fall,Professeur,user83@dit.sn,Thermodynamique - Tome 4,Isaac Newton,Chimie,9792000000023,2026,4,1,12.0,0,1,1
+741,82,142,2026-04-13,2026-05-11,2026-04-27,RETOURNE,Maimouna Ndiaye,Etudiant,user82@dit.sn,Commerce International 2017,Peter Drucker,RH,9783000000042,2026,4,0,14.0,0,0,1
+847,188,98,2026-04-12,2026-04-26,,ACTIF,Oumy Gueye,Professeur,user188@dit.sn,Statistiques - Tome 4,Leonardo Fibonacci,Biologie,9792000000048,2026,4,6,0.0,0,1,1
+280,61,131,2026-04-11,2026-05-04,2026-04-23,RETOURNE,Amadou Diop,Etudiant,user61@dit.sn,Gestion de Projet 2016,Michael Porter,Gestion,9783000000031,2026,4,5,12.0,0,0,1
+639,200,40,2026-04-10,2026-05-02,,EN_RETARD,El Hadji Ngom,Professeur,user200@dit.sn,Développement Web Full Stack 40,Ibrahima Sarr,Base de Données,9781000000040,2026,4,4,0.0,0,1,1
+320,101,21,2026-04-09,2026-04-24,2026-04-18,RETOURNE,Souleymane Diop,Professeur,user101@dit.sn,Blockchain 21,David Diop,Informatique,9781000000021,2026,4,3,9.0,0,1,1
+1,2,2,2026-04-08,2026-04-16,2026-04-13,RETOURNE,Fatou Ndiaye,Professeur,user2@dit.sn,Structures de Données 2,Marie Sow,Programmation,9781000000002,2026,4,2,5.0,0,1,1
+557,118,108,2026-04-07,2026-04-19,,ACTIF,Coumba Touré,Etudiant,user118@dit.sn,Économie Internationale 2023,Philip Kotler,Marketing,9783000000008,2026,4,1,0.0,0,0,1
+801,142,52,2026-04-07,2026-04-23,2026-04-15,RETOURNE,Maimouna Ndiaye,Etudiant,user142@dit.sn,Algèbre Linéaire - Tome 3,Isaac Newton,Physique,9792000000002,2026,4,1,8.0,0,0,1
+74,75,75,2026-04-06,2026-04-15,2026-04-12,RETOURNE,Awa Sy,Personnel,user75@dit.sn,Relativité Générale - Tome 1,Richard Feynman,Mathématiques,9792000000025,2026,4,0,6.0,0,2,1
+866,207,117,2026-04-04,2026-04-13,2026-04-10,RETOURNE,Magatte Diouf,Personnel,user207@dit.sn,Gestion de Projet 2022,Simon Sinek,Finance,9783000000017,2026,4,5,6.0,0,2,1
+301,82,2,2026-04-04,2026-04-24,2026-04-15,RETOURNE,Maimouna Ndiaye,Etudiant,user82@dit.sn,Structures de Données 2,Marie Sow,Programmation,9781000000002,2026,4,5,11.0,0,0,1
+571,132,122,2026-04-03,2026-04-29,2026-04-17,RETOURNE,Moussa Faye,Personnel,user132@dit.sn,Économie Internationale 2017,Jim Collins,Économie,9783000000022,2026,4,4,14.0,0,2,1
+550,111,101,2026-03-31,2026-04-29,2026-04-15,RETOURNE,Adama Sow,Personnel,user111@dit.sn,Marketing Digital 2016,Michael Porter,Gestion,9783000000001,2026,3,1,15.0,0,2,1
+503,64,54,2026-03-31,2026-04-30,2026-04-17,RETOURNE,Aissatou Sarr,Etudiant,user64@dit.sn,Probabilités - Tome 5,Richard Feynman,Biologie,9792000000004,2026,3,1,17.0,0,0,1
+501,62,52,2026-03-30,2026-04-27,2026-04-13,RETOURNE,Fatou Ndiaye,Professeur,user62@dit.sn,Algèbre Linéaire - Tome 3,Isaac Newton,Physique,9792000000002,2026,3,0,14.0,0,1,1
+95,96,96,2026-03-29,2026-04-28,2026-04-15,RETOURNE,Ndeye Kane,Personnel,user96@dit.sn,Calcul Différentiel - Tome 2,Richard Feynman,Physique,9792000000046,2026,3,6,17.0,0,2,1
+62,63,63,2026-03-28,2026-04-18,2026-04-09,RETOURNE,Mamadou Fall,Personnel,user63@dit.sn,Neurosciences - Tome 4,Leonardo Fibonacci,Mathématiques,9792000000013,2026,3,5,12.0,0,2,1
+350,131,51,2026-03-27,2026-04-17,2026-04-08,RETOURNE,Souleymane Sow,Professeur,user131@dit.sn,Calcul Différentiel - Tome 2,Marie Curie,Mathématiques,9792000000001,2026,3,4,12.0,0,1,1
+915,36,16,2026-03-27,2026-04-06,2026-04-01,RETOURNE,Ndeye Kane,Personnel,user36@dit.sn,Django 16,Jean Dupont,Informatique,9781000000016,2026,3,4,5.0,0,2,1
+126,127,127,2026-03-27,2026-04-09,2026-04-02,RETOURNE,Cheikh Diouf,Etudiant,user127@dit.sn,Négociation Commerciale 2022,Henry Mintzberg,Droit,9783000000027,2026,3,4,6.0,0,0,1
+189,190,40,2026-03-24,2026-04-21,,EN_RETARD,Marième Thiam,Etudiant,user190@dit.sn,Développement Web Full Stack 40,Ibrahima Sarr,Base de Données,9781000000040,2026,3,1,0.0,0,0,1
+551,112,102,2026-03-22,2026-04-21,2026-04-08,RETOURNE,Maimouna Faye,Etudiant,user112@dit.sn,Stratégie d'Entreprise 2017,Philip Kotler,Marketing,9783000000002,2026,3,6,17.0,0,0,1
+684,25,85,2026-03-21,2026-04-09,2026-03-30,RETOURNE,Demba Diallo,Etudiant,user25@dit.sn,Analyse Numérique - Tome 1,Albert Einstein,Chimie,9792000000035,2026,3,5,9.0,0,0,1
+28,29,29,2026-03-21,2026-04-01,,ACTIF,Abdoulaye Ba,Professeur,user29@dit.sn,Kubernetes 29,Ndeye Thiam,Réseaux,9781000000029,2026,3,5,0.0,0,1,1
+239,20,90,2026-03-19,2026-04-18,,EN_RETARD,El Hadji Ngom,Professeur,user20@dit.sn,Relativité Générale - Tome 1,Alan Turing,Biologie,9792000000040,2026,3,3,0.0,0,1,1
+641,202,42,2026-03-18,2026-04-11,2026-04-01,RETOURNE,Maimouna Ndiaye,Etudiant,user202@dit.sn,Angular 42,Oumy Gueye,Programmation,9781000000042,2026,3,2,14.0,0,0,1
+660,1,61,2026-03-16,2026-04-04,2026-03-25,RETOURNE,Amadou Diop,Etudiant,user1@dit.sn,Biochimie - Tome 2,Richard Feynman,Chimie,9792000000011,2026,3,0,9.0,0,0,1
+827,168,78,2026-03-15,2026-04-02,,ACTIF,Mouhamed Gueye,Personnel,user168@dit.sn,Neurosciences - Tome 4,Albert Einstein,Biologie,9792000000028,2026,3,6,0.0,0,2,1
+219,220,70,2026-03-11,2026-03-21,,EN_RETARD,Marième Ngom,Etudiant,user220@dit.sn,Analyse Numérique - Tome 1,Leonardo Fibonacci,Biologie,9792000000020,2026,3,2,0.0,0,0,1
+415,196,116,2026-03-09,2026-03-23,2026-03-17,RETOURNE,Modou Kane,Etudiant,user196@dit.sn,Stratégie d'Entreprise 2021,Jim Collins,Économie,9783000000016,2026,3,0,8.0,0,0,1
+85,86,86,2026-03-09,2026-03-29,2026-03-20,RETOURNE,Sokhna Mendy,Professeur,user86@dit.sn,Physique Quantique - Tome 2,Marie Curie,Biologie,9792000000036,2026,3,0,11.0,0,1,1
+844,185,95,2026-03-08,2026-03-19,2026-03-14,RETOURNE,Ibrahima Diallo,Professeur,user185@dit.sn,Biologie Moléculaire - Tome 1,Stephen Hawking,Mathématiques,9792000000045,2026,3,6,6.0,0,1,1
+362,143,63,2026-03-08,2026-03-17,2026-03-14,RETOURNE,Ousmane Fall,Professeur,user143@dit.sn,Neurosciences - Tome 4,Leonardo Fibonacci,Mathématiques,9792000000013,2026,3,6,6.0,0,1,1
+11,12,12,2026-03-07,2026-03-25,2026-03-18,RETOURNE,Moussa Faye,Personnel,user12@dit.sn,React.js 12,Oumy Gueye,Programmation,9781000000012,2026,3,5,11.0,0,2,1
+435,216,136,2026-03-06,2026-03-16,2026-03-11,RETOURNE,Ndeye Kane,Personnel,user216@dit.sn,Économie Internationale 2021,Peter Drucker,RH,9783000000036,2026,3,4,5.0,0,2,1
+682,23,83,2026-03-05,2026-03-22,2026-03-14,RETOURNE,Ousmane Fall,Professeur,user23@dit.sn,Statistiques - Tome 4,Alan Turing,Mathématiques,9792000000033,2026,3,3,9.0,0,1,1
+339,120,40,2026-03-05,2026-03-15,,EN_RETARD,Marianne Ngom,Personnel,user120@dit.sn,Développement Web Full Stack 40,Ibrahima Sarr,Base de Données,9781000000040,2026,3,3,0.0,0,2,1
+826,167,77,2026-03-05,2026-03-22,2026-03-14,RETOURNE,Rokhaya Diouf,Professeur,user167@dit.sn,Génétique - Tome 3,Leonardo Fibonacci,Chimie,9792000000027,2026,3,3,9.0,0,1,1
+576,137,127,2026-03-03,2026-03-10,2026-03-06,RETOURNE,Rokhaya Camara,Professeur,user137@dit.sn,Négociation Commerciale 2022,Henry Mintzberg,Droit,9783000000027,2026,3,1,3.0,0,1,1
+372,153,73,2026-03-02,2026-03-21,2026-03-11,RETOURNE,Mamadou Seck,Personnel,user153@dit.sn,Thermodynamique - Tome 4,Isaac Newton,Chimie,9792000000023,2026,3,0,9.0,0,2,1
+139,140,140,2026-03-02,2026-03-28,,EN_RETARD,El Hadji Ngom,Professeur,user140@dit.sn,Management des Ressources Humaines 2015,Jim Collins,Économie,9783000000040,2026,3,0,0.0,0,1,1
+379,160,80,2026-03-01,2026-03-27,,EN_RETARD,Marième Ngom,Etudiant,user160@dit.sn,Biologie Moléculaire - Tome 1,Isaac Newton,Physique,9792000000030,2026,3,6,0.0,0,0,1
+840,181,91,2026-03-01,2026-03-08,2026-03-04,RETOURNE,Amadou Diop,Etudiant,user181@dit.sn,Biochimie - Tome 2,Leonardo Fibonacci,Mathématiques,9792000000041,2026,3,6,3.0,0,0,1
+792,133,43,2026-02-27,2026-03-06,2026-03-02,RETOURNE,Khardiata Seck,Etudiant,user133@dit.sn,Vue.js 43,Cheikh Diouf,Intelligence Artificielle,9781000000043,2026,2,4,3.0,0,0,1
+127,128,128,2026-02-27,2026-03-13,,ACTIF,Oumy Gueye,Professeur,user128@dit.sn,Commerce International 2023,Jim Collins,Économie,9783000000028,2026,2,4,0.0,0,1,1
+251,32,102,2026-02-26,2026-03-16,2026-03-09,RETOURNE,Fatou Faye,Professeur,user32@dit.sn,Stratégie d'Entreprise 2017,Philip Kotler,Marketing,9783000000002,2026,2,3,11.0,0,1,1
+33,34,34,2026-02-25,2026-03-13,2026-03-05,RETOURNE,Aissatou Ly,Etudiant,user34@dit.sn,Langage Python 34,Fatima Diallo,Réseaux,9781000000034,2026,2,2,8.0,0,0,1
+322,103,23,2026-02-25,2026-03-14,2026-03-06,RETOURNE,Khardiata Fall,Etudiant,user103@dit.sn,AWS 23,Mamadou Fall,Intelligence Artificielle,9781000000023,2026,2,2,9.0,0,0,1
+871,212,122,2026-02-25,2026-03-11,2026-03-05,RETOURNE,Fatou Faye,Professeur,user212@dit.sn,Économie Internationale 2017,Jim Collins,Économie,9783000000022,2026,2,2,8.0,0,1,1
+524,85,75,2026-02-24,2026-03-23,2026-03-11,RETOURNE,Demba Diallo,Etudiant,user85@dit.sn,Relativité Générale - Tome 1,Richard Feynman,Mathématiques,9792000000025,2026,2,1,15.0,0,0,1
+910,31,11,2026-02-24,2026-03-25,2026-03-11,RETOURNE,Amadou Sow,Etudiant,user31@dit.sn,Développement Web Full Stack 11,Lucien Mendy,Informatique,9781000000011,2026,2,1,15.0,0,0,1
+817,158,68,2026-02-24,2026-03-04,,ACTIF,Oumy Touré,Professeur,user158@dit.sn,Statistiques - Tome 4,Richard Feynman,Physique,9792000000018,2026,2,1,0.0,0,1,1
+552,113,103,2026-02-22,2026-03-01,2026-02-25,RETOURNE,Ousmane Seck,Professeur,user113@dit.sn,Gestion de Projet 2018,Henry Mintzberg,Droit,9783000000003,2026,2,6,3.0,0,1,1
+537,98,88,2026-02-21,2026-03-09,,ACTIF,Oumy Touré,Professeur,user98@dit.sn,Thermodynamique - Tome 4,Stephen Hawking,Physique,9792000000038,2026,2,5,0.0,0,1,1
+622,183,23,2026-02-20,2026-03-21,2026-03-07,RETOURNE,Mamadou Fall,Personnel,user183@dit.sn,AWS 23,Mamadou Fall,Intelligence Artificielle,9781000000023,2026,2,4,15.0,0,2,1
+621,182,22,2026-02-20,2026-03-20,2026-03-06,RETOURNE,Fatou Ndiaye,Professeur,user182@dit.sn,Cloud Computing 22,Sophie Ndiaye,Programmation,9781000000022,2026,2,4,14.0,0,1,1
+65,66,66,2026-02-19,2026-03-15,2026-03-05,RETOURNE,Ndeye Mendy,Personnel,user66@dit.sn,Calcul Différentiel - Tome 2,Isaac Newton,Biologie,9792000000016,2026,2,3,14.0,0,2,1
+931,52,32,2026-02-14,2026-03-12,2026-02-28,RETOURNE,Maimouna Faye,Etudiant,user52@dit.sn,Complexité Algorithmique 32,Marie Sow,Programmation,9781000000032,2026,2,5,14.0,0,0,1
+674,15,75,2026-02-14,2026-02-23,2026-02-20,RETOURNE,Awa Sy,Personnel,user15@dit.sn,Relativité Générale - Tome 1,Richard Feynman,Mathématiques,9792000000025,2026,2,5,6.0,0,2,1
+431,212,132,2026-02-13,2026-03-15,2026-03-02,RETOURNE,Fatou Faye,Professeur,user212@dit.sn,Comptabilité Financière 2017,Philip Kotler,Marketing,9783000000032,2026,2,4,17.0,0,1,1
+147,148,148,2026-02-13,2026-02-23,,ACTIF,Coumba Gueye,Etudiant,user148@dit.sn,Droit des Affaires 2023,Peter Drucker,RH,9783000000048,2026,2,4,0.0,0,0,1
+48,49,49,2026-02-12,2026-02-19,,ACTIF,Bineta Ba,Etudiant,user49@dit.sn,Cryptographie 49,Fatima Diallo,Réseaux,9781000000049,2026,2,3,0.0,0,0,1
+625,186,26,2026-02-11,2026-02-19,2026-02-16,RETOURNE,Ndeye Mendy,Personnel,user186@dit.sn,DevOps 26,Lucien Mendy,Informatique,9781000000026,2026,2,2,5.0,0,2,1
+377,158,78,2026-02-11,2026-03-07,,ACTIF,Oumy Touré,Professeur,user158@dit.sn,Neurosciences - Tome 4,Albert Einstein,Biologie,9792000000028,2026,2,2,0.0,0,1,1
+725,66,126,2026-02-09,2026-02-21,2026-02-17,RETOURNE,Ndeye Mendy,Personnel,user66@dit.sn,Management des Ressources Humaines 2021,Philip Kotler,Marketing,9783000000026,2026,2,0,8.0,0,2,1
+42,43,43,2026-02-08,2026-03-05,2026-02-20,RETOURNE,Khardiata Fall,Etudiant,user43@dit.sn,Vue.js 43,Cheikh Diouf,Intelligence Artificielle,9781000000043,2026,2,6,12.0,0,0,1
+450,11,1,2026-02-06,2026-03-03,2026-02-18,RETOURNE,Souleymane Sow,Professeur,user11@dit.sn,Algorithmique Avancée 1,Jean Dupont,Informatique,9781000000001,2026,2,4,12.0,0,1,1
+3,4,4,2026-02-06,2026-02-16,2026-02-11,RETOURNE,Aissatou Sarr,Etudiant,user4@dit.sn,Programmation Orientée Objet 4,Fatima Diallo,Réseaux,9781000000004,2026,2,4,5.0,0,0,1
+203,204,54,2026-02-05,2026-02-23,2026-02-16,RETOURNE,Mame Diarra Sarr,Personnel,user204@dit.sn,Probabilités - Tome 5,Richard Feynman,Biologie,9792000000004,2026,2,3,11.0,0,2,1
+6,7,7,2026-02-03,2026-02-16,2026-02-09,RETOURNE,Cheikh Diouf,Etudiant,user7@dit.sn,Langage C++ 7,Sophie Ndiaye,Programmation,9781000000007,2026,2,1,6.0,0,0,1
+135,136,136,2026-02-03,2026-02-25,2026-02-14,RETOURNE,Modou Kane,Etudiant,user136@dit.sn,Économie Internationale 2021,Peter Drucker,RH,9783000000036,2026,2,1,11.0,0,0,1
+558,119,109,2026-02-03,2026-02-16,,ACTIF,Abdoulaye Mbaye,Professeur,user119@dit.sn,Microéconomie 2024,Henry Mintzberg,Droit,9783000000009,2026,2,1,0.0,0,1,1
+899,20,150,2026-02-02,2026-02-20,,EN_RETARD,El Hadji Ngom,Professeur,user20@dit.sn,Économie Internationale 2015,Philip Kotler,Marketing,9783000000050,2026,2,0,0.0,0,1,1
+201,202,52,2026-02-02,2026-02-18,2026-02-10,RETOURNE,Maimouna Ndiaye,Etudiant,user202@dit.sn,Algèbre Linéaire - Tome 3,Isaac Newton,Physique,9792000000002,2026,2,0,8.0,0,0,1
+597,158,148,2026-02-02,2026-03-02,,ACTIF,Oumy Touré,Professeur,user158@dit.sn,Droit des Affaires 2023,Peter Drucker,RH,9783000000048,2026,2,0,0.0,0,1,1
+929,50,30,2026-02-02,2026-02-26,,EN_RETARD,El Hadji Thiam,Professeur,user50@dit.sn,Algorithmique Avancée 30,Papa Seck,Base de Données,9781000000030,2026,2,0,0.0,0,1,1
+882,3,133,2026-02-01,2026-02-26,2026-02-13,RETOURNE,Mamadou Fall,Personnel,user3@dit.sn,Analyse Financière 2018,Henry Mintzberg,Droit,9783000000033,2026,2,6,12.0,0,2,1
+427,208,128,2026-02-01,2026-02-27,,ACTIF,Coumba Gueye,Etudiant,user208@dit.sn,Commerce International 2023,Jim Collins,Économie,9783000000028,2026,2,6,0.0,0,0,1
+523,84,74,2026-01-30,2026-02-25,2026-02-13,RETOURNE,Mame Diarra Sarr,Personnel,user84@dit.sn,Électromagnétisme - Tome 5,Stephen Hawking,Biologie,9792000000024,2026,1,4,14.0,0,2,1
+392,173,93,2026-01-29,2026-02-13,2026-02-07,RETOURNE,Ousmane Seck,Professeur,user173@dit.sn,Neurosciences - Tome 4,Marie Curie,Chimie,9792000000043,2026,1,3,9.0,0,1,1
+75,76,76,2026-01-28,2026-02-07,2026-02-02,RETOURNE,Modou Kane,Etudiant,user76@dit.sn,Biochimie - Tome 2,Alan Turing,Physique,9792000000026,2026,1,2,5.0,0,0,1
+87,88,88,2026-01-27,2026-02-18,,ACTIF,Coumba Gueye,Etudiant,user88@dit.sn,Thermodynamique - Tome 4,Stephen Hawking,Physique,9792000000038,2026,1,1,0.0,0,0,1
+395,176,96,2026-01-26,2026-02-13,2026-02-06,RETOURNE,Sokhna Kane,Professeur,user176@dit.sn,Calcul Différentiel - Tome 2,Richard Feynman,Physique,9792000000046,2026,1,0,11.0,0,1,1
+109,110,110,2026-01-26,2026-02-15,,EN_RETARD,El Hadji Thiam,Professeur,user110@dit.sn,Macroéconomie 2015,Jim Collins,Économie,9783000000010,2026,1,0,0.0,0,1,1
+930,51,31,2026-01-24,2026-02-18,2026-02-05,RETOURNE,Adama Sow,Personnel,user51@dit.sn,Structures de Données 31,Jean Dupont,Informatique,9781000000031,2026,1,5,12.0,0,2,1
+73,74,74,2026-01-19,2026-01-27,2026-01-24,RETOURNE,Babacar Ly,Professeur,user74@dit.sn,Électromagnétisme - Tome 5,Stephen Hawking,Biologie,9792000000024,2026,1,0,5.0,0,1,1
+152,153,3,2026-01-17,2026-02-01,2026-01-26,RETOURNE,Mamadou Seck,Personnel,user153@dit.sn,Complexité Algorithmique 3,Amadou Diop,Intelligence Artificielle,9781000000003,2026,1,5,9.0,0,2,1
+799,140,50,2026-01-15,2026-01-29,,EN_RETARD,El Hadji Ngom,Professeur,user140@dit.sn,Blockchain 50,Claire Mendy,Base de Données,9781000000050,2026,1,3,0.0,0,1,1
+256,37,107,2026-01-14,2026-02-06,2026-01-26,RETOURNE,Cheikh Camara,Etudiant,user37@dit.sn,Droit du Travail 2022,Michael Porter,Gestion,9783000000007,2026,1,2,12.0,0,0,1
+408,189,109,2026-01-13,2026-01-20,,ACTIF,Papa Ba,Personnel,user189@dit.sn,Microéconomie 2024,Henry Mintzberg,Droit,9783000000009,2026,1,1,0.0,0,2,1
+806,147,57,2026-01-12,2026-02-02,2026-01-24,RETOURNE,Magatte Diouf,Personnel,user147@dit.sn,Mécanique Classique - Tome 3,Albert Einstein,Chimie,9792000000007,2026,1,0,12.0,0,2,1
+47,48,48,2026-01-11,2026-02-10,,ACTIF,Mouhamed Gueye,Personnel,user48@dit.sn,Cybersécurité 48,Amadou Diop,Intelligence Artificielle,9781000000048,2026,1,6,0.0,0,2,1
+20,21,21,2026-01-09,2026-02-05,2026-01-24,RETOURNE,Adama Diop,Personnel,user21@dit.sn,Blockchain 21,David Diop,Informatique,9781000000021,2026,1,4,15.0,0,2,1
+179,180,30,2026-01-09,2026-01-27,,EN_RETARD,Marianne Ngom,Personnel,user180@dit.sn,Algorithmique Avancée 30,Papa Seck,Base de Données,9781000000030,2026,1,4,0.0,0,2,1
+57,58,58,2026-01-06,2026-01-22,,ACTIF,Coumba Touré,Etudiant,user58@dit.sn,Thermodynamique - Tome 4,Marie Curie,Biologie,9792000000008,2026,1,1,0.0,0,0,1
+422,203,123,2026-01-05,2026-01-26,2026-01-17,RETOURNE,Ousmane Fall,Professeur,user203@dit.sn,Microéconomie 2018,Simon Sinek,Finance,9783000000023,2026,1,0,12.0,0,1,1
+230,11,81,2026-01-04,2026-01-25,2026-01-16,RETOURNE,Souleymane Sow,Professeur,user11@dit.sn,Calcul Différentiel - Tome 2,Stephen Hawking,Chimie,9792000000031,2026,1,6,12.0,0,1,1
+738,79,139,2026-01-03,2026-01-28,,ACTIF,Bineta Mbaye,Etudiant,user79@dit.sn,Leadership 2024,Henry Mintzberg,Droit,9783000000039,2026,1,5,0.0,0,0,1
+185,186,36,2026-01-03,2026-01-27,2026-01-17,RETOURNE,Ndeye Mendy,Personnel,user186@dit.sn,Langage C++ 36,David Diop,Informatique,9781000000036,2026,1,5,14.0,0,2,1
+437,218,138,2026-01-03,2026-01-15,,ACTIF,Oumy Touré,Professeur,user218@dit.sn,Macroéconomie 2023,Philip Kotler,Marketing,9783000000038,2026,1,5,0.0,0,1,1
+200,201,51,2026-01-02,2026-01-17,2026-01-11,RETOURNE,Adama Diop,Personnel,user201@dit.sn,Calcul Différentiel - Tome 2,Marie Curie,Mathématiques,9792000000001,2026,1,4,9.0,0,2,1
+474,35,25,2026-01-01,2026-01-26,2026-01-13,RETOURNE,Ibrahima Sy,Professeur,user35@dit.sn,Google Cloud 25,Ibrahima Sarr,Base de Données,9781000000025,2026,1,3,12.0,0,1,1
+211,212,62,2026-01-01,2026-01-27,2026-01-15,RETOURNE,Fatou Faye,Professeur,user212@dit.sn,Génétique - Tome 3,Alan Turing,Biologie,9792000000012,2026,1,3,14.0,0,1,1
+518,79,69,2025-12-30,2026-01-20,,ACTIF,Bineta Mbaye,Etudiant,user79@dit.sn,Probabilités - Tome 5,Alan Turing,Chimie,9792000000019,2025,12,1,0.0,0,0,1
+401,182,102,2025-12-30,2026-01-23,2026-01-13,RETOURNE,Fatou Ndiaye,Professeur,user182@dit.sn,Stratégie d'Entreprise 2017,Philip Kotler,Marketing,9783000000002,2025,12,1,14.0,0,1,1
+916,37,17,2025-12-28,2026-01-08,2026-01-03,RETOURNE,Cheikh Camara,Etudiant,user37@dit.sn,Spring Boot 17,Marie Sow,Programmation,9781000000017,2025,12,6,6.0,0,0,1
+354,135,55,2025-12-28,2026-01-22,2026-01-09,RETOURNE,Awa Sy,Personnel,user135@dit.sn,Analyse Numérique - Tome 1,Alan Turing,Mathématiques,9792000000005,2025,12,6,12.0,0,2,1
+601,162,2,2025-12-27,2026-01-04,2026-01-01,RETOURNE,Moussa Ndiaye,Personnel,user162@dit.sn,Structures de Données 2,Marie Sow,Programmation,9781000000002,2025,12,5,5.0,0,2,1
+521,82,72,2025-12-26,2026-01-19,2026-01-09,RETOURNE,Maimouna Ndiaye,Etudiant,user82@dit.sn,Mécanique Classique - Tome 3,Marie Curie,Physique,9792000000022,2025,12,4,14.0,0,0,1
+888,9,139,2025-12-24,2025-12-31,,ACTIF,Papa Ba,Personnel,user9@dit.sn,Leadership 2024,Henry Mintzberg,Droit,9783000000039,2025,12,2,0.0,0,2,1
+190,191,41,2025-12-24,2026-01-22,2026-01-08,RETOURNE,Souleymane Sow,Professeur,user191@dit.sn,React.js 41,Lucien Mendy,Informatique,9781000000041,2025,12,2,15.0,0,1,1
+663,4,64,2025-12-24,2026-01-15,2026-01-04,RETOURNE,Aissatou Sarr,Etudiant,user4@dit.sn,Écologie - Tome 5,Albert Einstein,Physique,9792000000014,2025,12,2,11.0,0,0,1
+204,205,55,2025-12-23,2026-01-11,2026-01-01,RETOURNE,Demba Diallo,Etudiant,user205@dit.sn,Analyse Numérique - Tome 1,Alan Turing,Mathématiques,9792000000005,2025,12,1,9.0,0,0,1
+313,94,14,2025-12-23,2025-12-31,2025-12-28,RETOURNE,Aissatou Ly,Etudiant,user94@dit.sn,Vue.js 14,Ndeye Thiam,Réseaux,9781000000014,2025,12,1,5.0,0,0,1
+281,62,132,2025-12-21,2026-01-14,2026-01-04,RETOURNE,Fatou Ndiaye,Professeur,user62@dit.sn,Comptabilité Financière 2017,Philip Kotler,Marketing,9783000000032,2025,12,6,14.0,0,1,1
+586,147,137,2025-12-21,2026-01-07,2025-12-30,RETOURNE,Magatte Diouf,Personnel,user147@dit.sn,Microéconomie 2022,Michael Porter,Gestion,9783000000037,2025,12,6,9.0,0,2,1
+783,124,34,2025-12-20,2026-01-11,2025-12-31,RETOURNE,Aissatou Sarr,Etudiant,user124@dit.sn,Langage Python 34,Fatima Diallo,Réseaux,9781000000034,2025,12,5,11.0,0,0,1
+296,77,147,2025-12-19,2026-01-03,2025-12-28,RETOURNE,Rokhaya Camara,Professeur,user77@dit.sn,Analyse Financière 2022,Simon Sinek,Finance,9783000000047,2025,12,4,9.0,0,1,1
+649,210,50,2025-12-19,2025-12-27,,EN_RETARD,Marianne Thiam,Personnel,user210@dit.sn,Blockchain 50,Claire Mendy,Base de Données,9781000000050,2025,12,4,0.0,0,2,1
+729,70,130,2025-12-19,2026-01-04,,EN_RETARD,Marième Thiam,Etudiant,user70@dit.sn,Stratégie d'Entreprise 2015,Peter Drucker,RH,9783000000030,2025,12,4,0.0,0,0,1
+883,4,134,2025-12-18,2026-01-13,2026-01-01,RETOURNE,Aissatou Sarr,Etudiant,user4@dit.sn,Droit des Affaires 2019,Jim Collins,Économie,9783000000034,2025,12,3,14.0,0,0,1
+90,91,91,2025-12-18,2026-01-12,2025-12-30,RETOURNE,Amadou Sow,Etudiant,user91@dit.sn,Biochimie - Tome 2,Leonardo Fibonacci,Mathématiques,9792000000041,2025,12,3,12.0,0,0,1
+689,30,90,2025-12-16,2026-01-09,,EN_RETARD,Marianne Thiam,Personnel,user30@dit.sn,Relativité Générale - Tome 1,Alan Turing,Biologie,9792000000040,2025,12,1,0.0,0,2,1
+703,44,104,2025-12-16,2025-12-30,2025-12-24,RETOURNE,Babacar Sarr,Professeur,user44@dit.sn,Comptabilité Financière 2019,Jim Collins,Économie,9783000000004,2025,12,1,8.0,0,1,1
+238,19,89,2025-12-14,2026-01-12,,ACTIF,Bineta Mbaye,Etudiant,user19@dit.sn,Électromagnétisme - Tome 5,Richard Feynman,Chimie,9792000000039,2025,12,6,0.0,0,0,1
+317,98,18,2025-12-14,2025-12-26,,ACTIF,Oumy Touré,Professeur,user98@dit.sn,Sécurité Informatique 18,Amadou Diop,Intelligence Artificielle,9781000000018,2025,12,6,0.0,0,1,1
+371,152,72,2025-12-14,2026-01-01,2025-12-25,RETOURNE,Fatou Faye,Professeur,user152@dit.sn,Mécanique Classique - Tome 3,Marie Curie,Physique,9792000000022,2025,12,6,11.0,0,1,1
+443,4,144,2025-12-14,2026-01-01,2025-12-25,RETOURNE,Aissatou Sarr,Etudiant,user4@dit.sn,Stratégie d'Entreprise 2019,Philip Kotler,Marketing,9783000000044,2025,12,6,11.0,0,0,1
+149,150,150,2025-12-12,2025-12-24,,EN_RETARD,Marianne Thiam,Personnel,user150@dit.sn,Économie Internationale 2015,Philip Kotler,Marketing,9783000000050,2025,12,4,0.0,0,2,1
+510,71,61,2025-12-11,2025-12-24,2025-12-17,RETOURNE,Souleymane Sow,Professeur,user71@dit.sn,Biochimie - Tome 2,Richard Feynman,Chimie,9792000000011,2025,12,3,6.0,0,1,1
+285,66,136,2025-12-10,2026-01-07,2025-12-24,RETOURNE,Ndeye Mendy,Personnel,user66@dit.sn,Économie Internationale 2021,Peter Drucker,RH,9783000000036,2025,12,2,14.0,0,2,1
+174,175,25,2025-12-09,2025-12-22,2025-12-15,RETOURNE,Demba Sy,Etudiant,user175@dit.sn,Google Cloud 25,Ibrahima Sarr,Base de Données,9781000000025,2025,12,1,6.0,0,0,1
+786,127,37,2025-12-08,2026-01-02,2025-12-20,RETOURNE,Cheikh Diouf,Etudiant,user127@dit.sn,Langage JavaScript 37,Sophie Ndiaye,Programmation,9781000000037,2025,12,0,12.0,0,0,1
+398,179,99,2025-12-07,2025-12-28,,ACTIF,Abdoulaye Mbaye,Professeur,user179@dit.sn,Probabilités - Tome 5,Albert Einstein,Mathématiques,9792000000049,2025,12,6,0.0,0,1,1
+97,98,98,2025-12-05,2025-12-13,,ACTIF,Oumy Touré,Professeur,user98@dit.sn,Statistiques - Tome 4,Leonardo Fibonacci,Biologie,9792000000048,2025,12,4,0.0,0,1,1
+857,198,108,2025-12-05,2025-12-29,,ACTIF,Mouhamed Touré,Personnel,user198@dit.sn,Économie Internationale 2023,Philip Kotler,Marketing,9783000000008,2025,12,4,0.0,0,2,1
+407,188,108,2025-12-04,2026-01-03,,ACTIF,Oumy Gueye,Professeur,user188@dit.sn,Économie Internationale 2023,Philip Kotler,Marketing,9783000000008,2025,12,3,0.0,0,1,1
+600,161,1,2025-12-04,2025-12-11,2025-12-07,RETOURNE,Souleymane Diop,Professeur,user161@dit.sn,Algorithmique Avancée 1,Jean Dupont,Informatique,9781000000001,2025,12,3,3.0,0,1,1
+120,121,121,2025-12-03,2025-12-10,2025-12-06,RETOURNE,Amadou Diop,Etudiant,user121@dit.sn,Droit du Travail 2016,Henry Mintzberg,Droit,9783000000021,2025,12,2,3.0,0,0,1
+191,192,42,2025-12-03,2026-01-02,2025-12-20,RETOURNE,Moussa Faye,Personnel,user192@dit.sn,Angular 42,Oumy Gueye,Programmation,9781000000042,2025,12,2,17.0,0,2,1
+257,38,108,2025-12-02,2025-12-26,,ACTIF,Oumy Touré,Professeur,user38@dit.sn,Économie Internationale 2023,Philip Kotler,Marketing,9783000000008,2025,12,1,0.0,0,1,1
+166,167,17,2025-12-01,2025-12-30,2025-12-16,RETOURNE,Rokhaya Diouf,Professeur,user167@dit.sn,Spring Boot 17,Marie Sow,Programmation,9781000000017,2025,12,0,15.0,0,1,1
+30,31,31,2025-11-29,2025-12-12,2025-12-05,RETOURNE,Amadou Sow,Etudiant,user31@dit.sn,Structures de Données 31,Jean Dupont,Informatique,9781000000031,2025,11,5,6.0,0,0,1
+877,218,128,2025-11-28,2025-12-18,,ACTIF,Oumy Touré,Professeur,user218@dit.sn,Commerce International 2023,Jim Collins,Économie,9783000000028,2025,11,4,0.0,0,1,1
+686,27,87,2025-11-26,2025-12-17,2025-12-08,RETOURNE,Magatte Diouf,Personnel,user27@dit.sn,Mécanique Classique - Tome 3,Isaac Newton,Mathématiques,9792000000037,2025,11,2,12.0,0,2,1
+112,113,113,2025-11-24,2025-12-17,2025-12-06,RETOURNE,Ousmane Seck,Professeur,user113@dit.sn,Négociation Commerciale 2018,Michael Porter,Gestion,9783000000013,2025,11,0,12.0,0,1,1
+896,17,147,2025-11-23,2025-12-08,2025-12-02,RETOURNE,Rokhaya Camara,Professeur,user17@dit.sn,Analyse Financière 2022,Simon Sinek,Finance,9783000000047,2025,11,6,9.0,0,1,1
+655,216,56,2025-11-22,2025-12-06,2025-11-30,RETOURNE,Ndeye Kane,Personnel,user216@dit.sn,Physique Quantique - Tome 2,Leonardo Fibonacci,Physique,9792000000006,2025,11,5,8.0,0,2,1
+496,57,47,2025-11-21,2025-12-14,2025-12-03,RETOURNE,Magatte Camara,Personnel,user57@dit.sn,Sécurité Informatique 47,Marie Sow,Programmation,9781000000047,2025,11,4,12.0,0,2,1
+99,100,100,2025-11-20,2025-11-30,,EN_RETARD,Marième Ngom,Etudiant,user100@dit.sn,Analyse Numérique - Tome 1,Marie Curie,Physique,9792000000050,2025,11,3,0.0,0,0,1
+340,121,41,2025-11-19,2025-11-30,2025-11-25,RETOURNE,Amadou Diop,Etudiant,user121@dit.sn,React.js 41,Lucien Mendy,Informatique,9781000000041,2025,11,2,6.0,0,0,1
+363,144,64,2025-11-19,2025-11-29,2025-11-24,RETOURNE,Mame Diarra Sarr,Personnel,user144@dit.sn,Écologie - Tome 5,Albert Einstein,Physique,9792000000014,2025,11,2,5.0,0,2,1
+614,175,15,2025-11-19,2025-12-10,2025-12-01,RETOURNE,Demba Sy,Etudiant,user175@dit.sn,Node.js 15,Papa Seck,Base de Données,9781000000015,2025,11,2,12.0,0,0,1
+740,81,141,2025-11-17,2025-12-14,2025-12-02,RETOURNE,Adama Diop,Personnel,user81@dit.sn,Négociation Commerciale 2016,Simon Sinek,Finance,9783000000041,2025,11,0,15.0,0,2,1
+91,92,92,2025-11-15,2025-12-11,2025-11-29,RETOURNE,Fatou Faye,Professeur,user92@dit.sn,Génétique - Tome 3,Albert Einstein,Physique,9792000000042,2025,11,5,14.0,0,1,1
+486,47,37,2025-11-15,2025-11-28,2025-11-21,RETOURNE,Rokhaya Diouf,Professeur,user47@dit.sn,Langage JavaScript 37,Sophie Ndiaye,Programmation,9781000000037,2025,11,5,6.0,0,1,1
+165,166,16,2025-11-13,2025-12-11,2025-11-27,RETOURNE,Modou Mendy,Etudiant,user166@dit.sn,Django 16,Jean Dupont,Informatique,9781000000016,2025,11,3,14.0,0,0,1
+669,10,70,2025-11-12,2025-12-10,,EN_RETARD,Marième Thiam,Etudiant,user10@dit.sn,Analyse Numérique - Tome 1,Leonardo Fibonacci,Biologie,9792000000020,2025,11,2,0.0,0,0,1
+212,213,63,2025-11-12,2025-12-09,2025-11-27,RETOURNE,Mamadou Seck,Personnel,user213@dit.sn,Neurosciences - Tome 4,Leonardo Fibonacci,Mathématiques,9792000000013,2025,11,2,15.0,0,2,1
+467,28,18,2025-11-12,2025-11-30,,ACTIF,Coumba Gueye,Etudiant,user28@dit.sn,Sécurité Informatique 18,Amadou Diop,Intelligence Artificielle,9781000000018,2025,11,2,0.0,0,0,1
+718,59,119,2025-11-11,2025-12-10,,ACTIF,Abdoulaye Mbaye,Professeur,user59@dit.sn,Analyse Financière 2024,Michael Porter,Gestion,9783000000019,2025,11,1,0.0,0,1,1
+777,118,28,2025-11-10,2025-11-26,,ACTIF,Coumba Touré,Etudiant,user118@dit.sn,Docker 28,Cheikh Diouf,Intelligence Artificielle,9781000000028,2025,11,0,0.0,0,0,1
+255,36,106,2025-11-09,2025-12-01,2025-11-20,RETOURNE,Ndeye Kane,Personnel,user36@dit.sn,Droit des Affaires 2021,Peter Drucker,RH,9783000000006,2025,11,6,11.0,0,2,1
+603,164,4,2025-11-08,2025-11-18,2025-11-13,RETOURNE,Babacar Sarr,Professeur,user164@dit.sn,Programmation Orientée Objet 4,Fatima Diallo,Réseaux,9781000000004,2025,11,5,5.0,0,1,1
+519,80,70,2025-11-07,2025-11-29,,EN_RETARD,El Hadji Ngom,Professeur,user80@dit.sn,Analyse Numérique - Tome 1,Leonardo Fibonacci,Biologie,9792000000020,2025,11,4,0.0,0,1,1
+580,141,131,2025-11-07,2025-11-18,2025-11-13,RETOURNE,Adama Diop,Personnel,user141@dit.sn,Gestion de Projet 2016,Michael Porter,Gestion,9783000000031,2025,11,4,6.0,0,2,1
+366,147,67,2025-11-02,2025-11-15,2025-11-08,RETOURNE,Magatte Diouf,Personnel,user147@dit.sn,Algèbre Linéaire - Tome 3,Stephen Hawking,Mathématiques,9792000000017,2025,11,6,6.0,0,2,1
+383,164,84,2025-11-02,2025-12-02,2025-11-19,RETOURNE,Babacar Sarr,Professeur,user164@dit.sn,Probabilités - Tome 5,Leonardo Fibonacci,Physique,9792000000034,2025,11,6,17.0,0,1,1
+132,133,133,2025-11-02,2025-11-21,2025-11-11,RETOURNE,Khardiata Seck,Etudiant,user133@dit.sn,Analyse Financière 2018,Henry Mintzberg,Droit,9783000000033,2025,11,6,9.0,0,0,1
+440,1,141,2025-11-02,2025-11-17,2025-11-11,RETOURNE,Amadou Diop,Etudiant,user1@dit.sn,Négociation Commerciale 2016,Simon Sinek,Finance,9783000000041,2025,11,6,9.0,0,0,1
+947,68,48,2025-11-01,2025-11-19,,ACTIF,Oumy Gueye,Professeur,user68@dit.sn,Cybersécurité 48,Amadou Diop,Intelligence Artificielle,9781000000048,2025,11,5,0.0,0,1,1
+948,69,49,2025-11-01,2025-11-20,,ACTIF,Papa Ba,Personnel,user69@dit.sn,Cryptographie 49,Fatima Diallo,Réseaux,9781000000049,2025,11,5,0.0,0,2,1
+590,151,141,2025-11-01,2025-11-22,2025-11-13,RETOURNE,Amadou Sow,Etudiant,user151@dit.sn,Négociation Commerciale 2016,Simon Sinek,Finance,9783000000041,2025,11,5,12.0,0,0,1
+784,125,35,2025-10-31,2025-11-23,2025-11-12,RETOURNE,Ibrahima Diallo,Professeur,user125@dit.sn,Langage Java 35,Claire Mendy,Base de Données,9781000000035,2025,10,4,12.0,0,1,1
+644,205,45,2025-10-31,2025-11-27,2025-11-15,RETOURNE,Demba Diallo,Etudiant,user205@dit.sn,Django 45,Papa Seck,Base de Données,9781000000045,2025,10,4,15.0,0,0,1
+838,179,89,2025-10-31,2025-11-29,,ACTIF,Abdoulaye Mbaye,Professeur,user179@dit.sn,Électromagnétisme - Tome 5,Richard Feynman,Chimie,9792000000039,2025,10,4,0.0,0,1,1
+168,169,19,2025-10-29,2025-11-05,,ACTIF,Bineta Ba,Etudiant,user169@dit.sn,Cybersécurité 19,Fatima Diallo,Réseaux,9781000000019,2025,10,2,0.0,0,0,1
+685,26,86,2025-10-27,2025-11-16,2025-11-07,RETOURNE,Sokhna Mendy,Professeur,user26@dit.sn,Physique Quantique - Tome 2,Marie Curie,Biologie,9792000000036,2025,10,0,11.0,0,1,1
+797,138,48,2025-10-26,2025-11-07,,ACTIF,Mouhamed Touré,Personnel,user138@dit.sn,Cybersécurité 48,Amadou Diop,Intelligence Artificielle,9781000000048,2025,10,6,0.0,0,2,1
+353,134,54,2025-10-26,2025-11-19,2025-11-09,RETOURNE,Babacar Ly,Professeur,user134@dit.sn,Probabilités - Tome 5,Richard Feynman,Biologie,9792000000004,2025,10,6,14.0,0,1,1
+615,176,16,2025-10-25,2025-11-16,2025-11-05,RETOURNE,Sokhna Kane,Professeur,user176@dit.sn,Django 16,Jean Dupont,Informatique,9781000000016,2025,10,5,11.0,0,1,1
+305,86,6,2025-10-25,2025-11-18,2025-11-08,RETOURNE,Sokhna Mendy,Professeur,user86@dit.sn,Langage Java 6,David Diop,Informatique,9781000000006,2025,10,5,14.0,0,1,1
+904,25,5,2025-10-24,2025-11-16,2025-11-05,RETOURNE,Demba Diallo,Etudiant,user25@dit.sn,Langage Python 5,Claire Mendy,Base de Données,9781000000005,2025,10,4,12.0,0,0,1
+345,126,46,2025-10-23,2025-11-08,2025-10-31,RETOURNE,Ndeye Mendy,Personnel,user126@dit.sn,Spring Boot 46,Jean Dupont,Informatique,9781000000046,2025,10,3,8.0,0,2,1
+237,18,88,2025-10-21,2025-11-18,,ACTIF,Mouhamed Touré,Personnel,user18@dit.sn,Thermodynamique - Tome 4,Stephen Hawking,Physique,9792000000038,2025,10,1,0.0,0,2,1
+154,155,5,2025-10-20,2025-11-06,2025-10-29,RETOURNE,Ibrahima Sy,Professeur,user155@dit.sn,Langage Python 5,Claire Mendy,Base de Données,9781000000005,2025,10,0,9.0,0,1,1
+382,163,83,2025-10-20,2025-11-18,2025-11-04,RETOURNE,Khardiata Fall,Etudiant,user163@dit.sn,Statistiques - Tome 4,Alan Turing,Mathématiques,9792000000033,2025,10,0,15.0,0,0,1
+49,50,50,2025-10-19,2025-10-27,,EN_RETARD,El Hadji Thiam,Professeur,user50@dit.sn,Blockchain 50,Claire Mendy,Base de Données,9781000000050,2025,10,6,0.0,0,1,1
+661,2,62,2025-10-18,2025-11-07,2025-10-29,RETOURNE,Fatou Ndiaye,Professeur,user2@dit.sn,Génétique - Tome 3,Alan Turing,Biologie,9792000000012,2025,10,5,11.0,0,1,1
+227,8,78,2025-10-16,2025-11-03,,ACTIF,Oumy Gueye,Professeur,user8@dit.sn,Neurosciences - Tome 4,Albert Einstein,Biologie,9792000000028,2025,10,3,0.0,0,1,1
+308,89,9,2025-10-16,2025-11-12,,ACTIF,Abdoulaye Ba,Professeur,user89@dit.sn,Langage Go 9,Aissatou Ba,Réseaux,9781000000009,2025,10,3,0.0,0,1,1
+807,148,58,2025-10-14,2025-11-05,,ACTIF,Coumba Gueye,Etudiant,user148@dit.sn,Thermodynamique - Tome 4,Marie Curie,Biologie,9792000000008,2025,10,1,0.0,0,0,1
+862,203,113,2025-10-14,2025-11-12,2025-10-29,RETOURNE,Ousmane Fall,Professeur,user203@dit.sn,Négociation Commerciale 2018,Michael Porter,Gestion,9783000000013,2025,10,1,15.0,0,1,1
+547,108,98,2025-10-14,2025-11-09,,ACTIF,Mouhamed Gueye,Personnel,user108@dit.sn,Statistiques - Tome 4,Leonardo Fibonacci,Biologie,9792000000048,2025,10,1,0.0,0,2,1
+788,129,39,2025-10-11,2025-11-07,,ACTIF,Papa Ba,Personnel,user129@dit.sn,Langage Rust 39,Aissatou Ba,Réseaux,9781000000039,2025,10,5,0.0,0,2,1
+626,187,27,2025-10-09,2025-10-18,2025-10-15,RETOURNE,Cheikh Diouf,Etudiant,user187@dit.sn,CI/CD 27,Oumy Gueye,Programmation,9781000000027,2025,10,3,6.0,0,0,1
+430,211,131,2025-10-08,2025-11-06,2025-10-23,RETOURNE,Amadou Sow,Etudiant,user211@dit.sn,Gestion de Projet 2016,Michael Porter,Gestion,9783000000031,2025,10,2,15.0,0,0,1
+575,136,126,2025-10-07,2025-11-06,2025-10-24,RETOURNE,Modou Kane,Etudiant,user136@dit.sn,Management des Ressources Humaines 2021,Philip Kotler,Marketing,9783000000026,2025,10,1,17.0,0,0,1
+893,14,144,2025-10-07,2025-10-19,2025-10-15,RETOURNE,Babacar Ly,Professeur,user14@dit.sn,Stratégie d'Entreprise 2019,Philip Kotler,Marketing,9783000000044,2025,10,1,8.0,0,1,1
+113,114,114,2025-10-06,2025-10-30,2025-10-20,RETOURNE,Mame Diarra Ly,Personnel,user114@dit.sn,Commerce International 2019,Philip Kotler,Marketing,9783000000014,2025,10,0,14.0,0,2,1
+460,21,11,2025-10-03,2025-10-14,2025-10-09,RETOURNE,Adama Diop,Personnel,user21@dit.sn,Développement Web Full Stack 11,Lucien Mendy,Informatique,9781000000011,2025,10,4,6.0,0,2,1
+82,83,83,2025-10-03,2025-10-20,2025-10-12,RETOURNE,Ousmane Fall,Professeur,user83@dit.sn,Statistiques - Tome 4,Alan Turing,Mathématiques,9792000000033,2025,10,4,9.0,0,1,1
+434,215,135,2025-10-02,2025-10-11,2025-10-08,RETOURNE,Ibrahima Sy,Professeur,user215@dit.sn,Droit du Travail 2020,Simon Sinek,Finance,9783000000035,2025,10,3,6.0,0,1,1
+213,214,64,2025-10-01,2025-10-29,2025-10-15,RETOURNE,Aissatou Ly,Etudiant,user214@dit.sn,Écologie - Tome 5,Albert Einstein,Physique,9792000000014,2025,10,2,14.0,0,0,1
+334,115,35,2025-10-01,2025-10-30,2025-10-16,RETOURNE,Demba Sy,Etudiant,user115@dit.sn,Langage Java 35,Claire Mendy,Base de Données,9781000000035,2025,10,2,15.0,0,0,1
+822,163,73,2025-09-30,2025-10-13,2025-10-06,RETOURNE,Khardiata Fall,Etudiant,user163@dit.sn,Thermodynamique - Tome 4,Isaac Newton,Chimie,9792000000023,2025,9,1,6.0,0,0,1
+884,5,135,2025-09-28,2025-10-25,2025-10-13,RETOURNE,Ibrahima Diallo,Professeur,user5@dit.sn,Droit du Travail 2020,Simon Sinek,Finance,9783000000035,2025,9,6,15.0,0,1,1
+284,65,135,2025-09-28,2025-10-25,2025-10-13,RETOURNE,Ibrahima Diallo,Professeur,user65@dit.sn,Droit du Travail 2020,Simon Sinek,Finance,9783000000035,2025,9,6,15.0,0,1,1
+153,154,4,2025-09-28,2025-10-14,2025-10-06,RETOURNE,Aissatou Ly,Etudiant,user154@dit.sn,Programmation Orientée Objet 4,Fatima Diallo,Réseaux,9781000000004,2025,9,6,8.0,0,0,1
+864,205,115,2025-09-27,2025-10-04,2025-09-30,RETOURNE,Demba Diallo,Etudiant,user205@dit.sn,Marketing Digital 2020,Henry Mintzberg,Droit,9783000000015,2025,9,5,3.0,0,0,1
+381,162,82,2025-09-26,2025-10-24,2025-10-10,RETOURNE,Moussa Ndiaye,Personnel,user162@dit.sn,Algèbre Linéaire - Tome 3,Richard Feynman,Biologie,9792000000032,2025,9,4,14.0,0,2,1
+423,204,124,2025-09-25,2025-10-17,2025-10-06,RETOURNE,Mame Diarra Sarr,Personnel,user204@dit.sn,Macroéconomie 2019,Peter Drucker,RH,9783000000024,2025,9,3,11.0,0,2,1
+539,100,90,2025-09-25,2025-10-13,,EN_RETARD,Marième Ngom,Etudiant,user100@dit.sn,Relativité Générale - Tome 1,Alan Turing,Biologie,9792000000040,2025,9,3,0.0,0,0,1
+374,155,75,2025-09-25,2025-10-16,2025-10-07,RETOURNE,Ibrahima Sy,Professeur,user155@dit.sn,Relativité Générale - Tome 1,Richard Feynman,Mathématiques,9792000000025,2025,9,3,12.0,0,1,1
+711,52,112,2025-09-24,2025-10-16,2025-10-05,RETOURNE,Maimouna Faye,Etudiant,user52@dit.sn,Management des Ressources Humaines 2017,Peter Drucker,RH,9783000000012,2025,9,2,11.0,0,0,1
+53,54,54,2025-09-24,2025-10-06,2025-10-02,RETOURNE,Mame Diarra Ly,Personnel,user54@dit.sn,Probabilités - Tome 5,Richard Feynman,Biologie,9792000000004,2025,9,2,8.0,0,2,1
+172,173,23,2025-09-23,2025-10-04,2025-09-29,RETOURNE,Ousmane Seck,Professeur,user173@dit.sn,AWS 23,Mamadou Fall,Intelligence Artificielle,9781000000023,2025,9,1,6.0,0,1,1
+342,123,43,2025-09-23,2025-10-06,2025-09-29,RETOURNE,Mamadou Fall,Personnel,user123@dit.sn,Vue.js 43,Cheikh Diouf,Intelligence Artificielle,9781000000043,2025,9,1,6.0,0,2,1
+378,159,79,2025-09-22,2025-10-17,,ACTIF,Papa Mbaye,Personnel,user159@dit.sn,Écologie - Tome 5,Marie Curie,Mathématiques,9792000000029,2025,9,0,0.0,0,2,1
+514,75,65,2025-09-20,2025-10-07,2025-09-29,RETOURNE,Awa Sy,Personnel,user75@dit.sn,Biologie Moléculaire - Tome 1,Marie Curie,Chimie,9792000000015,2025,9,5,9.0,0,2,1
+530,91,81,2025-09-20,2025-09-29,2025-09-26,RETOURNE,Amadou Sow,Etudiant,user91@dit.sn,Calcul Différentiel - Tome 2,Stephen Hawking,Chimie,9792000000031,2025,9,5,6.0,0,0,1
+79,80,80,2025-09-18,2025-10-02,,EN_RETARD,El Hadji Ngom,Professeur,user80@dit.sn,Biologie Moléculaire - Tome 1,Isaac Newton,Physique,9792000000030,2025,9,3,0.0,0,1,1
+416,197,117,2025-09-15,2025-09-30,2025-09-24,RETOURNE,Rokhaya Camara,Professeur,user197@dit.sn,Gestion de Projet 2022,Simon Sinek,Finance,9783000000017,2025,9,0,9.0,0,1,1
+108,109,109,2025-09-12,2025-10-01,,ACTIF,Bineta Ba,Etudiant,user109@dit.sn,Microéconomie 2024,Henry Mintzberg,Droit,9783000000009,2025,9,4,0.0,0,0,1
+214,215,65,2025-09-10,2025-10-09,2025-09-25,RETOURNE,Ibrahima Sy,Professeur,user215@dit.sn,Biologie Moléculaire - Tome 1,Marie Curie,Chimie,9792000000015,2025,9,2,15.0,0,1,1
+858,199,109,2025-09-10,2025-10-05,,ACTIF,Bineta Mbaye,Etudiant,user199@dit.sn,Microéconomie 2024,Henry Mintzberg,Droit,9783000000009,2025,9,2,0.0,0,0,1
+453,14,4,2025-09-07,2025-10-05,2025-09-21,RETOURNE,Babacar Ly,Professeur,user14@dit.sn,Programmation Orientée Objet 4,Fatima Diallo,Réseaux,9781000000004,2025,9,6,14.0,0,1,1
+613,174,14,2025-09-04,2025-09-24,2025-09-15,RETOURNE,Mame Diarra Ly,Personnel,user174@dit.sn,Vue.js 14,Ndeye Thiam,Réseaux,9781000000014,2025,9,3,11.0,0,2,1
+222,3,73,2025-09-03,2025-09-16,2025-09-09,RETOURNE,Mamadou Fall,Personnel,user3@dit.sn,Thermodynamique - Tome 4,Isaac Newton,Chimie,9792000000023,2025,9,2,6.0,0,2,1
+35,36,36,2025-09-03,2025-09-21,2025-09-14,RETOURNE,Ndeye Kane,Personnel,user36@dit.sn,Langage C++ 36,David Diop,Informatique,9781000000036,2025,9,2,11.0,0,2,1
+585,146,136,2025-09-01,2025-09-17,2025-09-09,RETOURNE,Sokhna Mendy,Professeur,user146@dit.sn,Économie Internationale 2021,Peter Drucker,RH,9783000000036,2025,9,0,8.0,0,1,1
+830,171,81,2025-09-01,2025-09-22,2025-09-13,RETOURNE,Adama Sow,Personnel,user171@dit.sn,Calcul Différentiel - Tome 2,Stephen Hawking,Chimie,9792000000031,2025,9,0,12.0,0,2,1
+355,136,56,2025-08-31,2025-09-26,2025-09-14,RETOURNE,Modou Kane,Etudiant,user136@dit.sn,Physique Quantique - Tome 2,Leonardo Fibonacci,Physique,9792000000006,2025,8,6,14.0,0,0,1
+602,163,3,2025-08-30,2025-09-08,2025-09-05,RETOURNE,Khardiata Fall,Etudiant,user163@dit.sn,Complexité Algorithmique 3,Amadou Diop,Intelligence Artificielle,9781000000003,2025,8,5,6.0,0,0,1
+724,65,125,2025-08-27,2025-09-07,2025-09-02,RETOURNE,Ibrahima Diallo,Professeur,user65@dit.sn,Leadership 2020,Michael Porter,Gestion,9783000000025,2025,8,2,6.0,0,1,1
+245,26,96,2025-08-26,2025-09-07,2025-09-03,RETOURNE,Sokhna Mendy,Professeur,user26@dit.sn,Calcul Différentiel - Tome 2,Richard Feynman,Physique,9792000000046,2025,8,1,8.0,0,1,1
+677,18,78,2025-08-24,2025-09-05,,ACTIF,Mouhamed Touré,Personnel,user18@dit.sn,Neurosciences - Tome 4,Albert Einstein,Biologie,9792000000028,2025,8,6,0.0,0,2,1
+150,151,1,2025-08-22,2025-09-04,2025-08-28,RETOURNE,Amadou Sow,Etudiant,user151@dit.sn,Algorithmique Avancée 1,Jean Dupont,Informatique,9781000000001,2025,8,4,6.0,0,0,1
+158,159,9,2025-08-22,2025-09-12,,ACTIF,Papa Mbaye,Personnel,user159@dit.sn,Langage Go 9,Aissatou Ba,Réseaux,9781000000009,2025,8,4,0.0,0,2,1
+593,154,144,2025-08-21,2025-09-14,2025-09-04,RETOURNE,Aissatou Ly,Etudiant,user154@dit.sn,Stratégie d'Entreprise 2019,Philip Kotler,Marketing,9783000000044,2025,8,3,14.0,0,0,1
+46,47,47,2025-08-20,2025-09-18,2025-09-04,RETOURNE,Rokhaya Diouf,Professeur,user47@dit.sn,Sécurité Informatique 47,Marie Sow,Programmation,9781000000047,2025,8,2,15.0,0,1,1
+520,81,71,2025-08-20,2025-09-12,2025-09-01,RETOURNE,Adama Diop,Personnel,user81@dit.sn,Physique Quantique - Tome 2,Albert Einstein,Mathématiques,9792000000021,2025,8,2,12.0,0,2,1
+271,52,122,2025-08-20,2025-09-03,2025-08-28,RETOURNE,Maimouna Faye,Etudiant,user52@dit.sn,Économie Internationale 2017,Jim Collins,Économie,9783000000022,2025,8,2,8.0,0,0,1
+169,170,20,2025-08-19,2025-08-27,,EN_RETARD,El Hadji Thiam,Professeur,user170@dit.sn,Cryptographie 20,Claire Mendy,Base de Données,9781000000020,2025,8,1,0.0,0,1,1
+182,183,33,2025-08-17,2025-09-07,2025-08-29,RETOURNE,Mamadou Fall,Personnel,user183@dit.sn,Programmation Orientée Objet 33,Amadou Diop,Intelligence Artificielle,9781000000033,2025,8,6,12.0,0,2,1
+526,87,77,2025-08-17,2025-09-15,2025-09-01,RETOURNE,Magatte Diouf,Personnel,user87@dit.sn,Génétique - Tome 3,Leonardo Fibonacci,Chimie,9792000000027,2025,8,6,15.0,0,2,1
+569,130,120,2025-08-17,2025-09-10,,EN_RETARD,Marième Thiam,Etudiant,user130@dit.sn,Droit des Affaires 2015,Philip Kotler,Marketing,9783000000020,2025,8,6,0.0,0,0,1
+461,22,12,2025-08-16,2025-08-28,2025-08-24,RETOURNE,Maimouna Ndiaye,Etudiant,user22@dit.sn,React.js 12,Oumy Gueye,Programmation,9781000000012,2025,8,5,8.0,0,0,1
+193,194,44,2025-08-16,2025-08-24,2025-08-21,RETOURNE,Babacar Ly,Professeur,user194@dit.sn,Node.js 44,Ndeye Thiam,Réseaux,9781000000044,2025,8,5,5.0,0,1,1
+692,33,93,2025-08-15,2025-09-11,2025-08-30,RETOURNE,Mamadou Seck,Personnel,user33@dit.sn,Neurosciences - Tome 4,Marie Curie,Chimie,9792000000043,2025,8,4,15.0,0,2,1
+114,115,115,2025-08-13,2025-09-07,2025-08-25,RETOURNE,Demba Sy,Etudiant,user115@dit.sn,Marketing Digital 2020,Henry Mintzberg,Droit,9783000000015,2025,8,2,12.0,0,0,1
+927,48,28,2025-08-12,2025-09-03,,ACTIF,Mouhamed Gueye,Personnel,user48@dit.sn,Docker 28,Cheikh Diouf,Intelligence Artificielle,9781000000028,2025,8,1,0.0,0,2,1
+497,58,48,2025-08-12,2025-09-05,,ACTIF,Coumba Touré,Etudiant,user58@dit.sn,Cybersécurité 48,Amadou Diop,Intelligence Artificielle,9781000000048,2025,8,1,0.0,0,0,1
+454,15,5,2025-08-12,2025-09-10,2025-08-27,RETOURNE,Awa Sy,Personnel,user15@dit.sn,Langage Python 5,Claire Mendy,Base de Données,9781000000005,2025,8,1,15.0,0,2,1
+294,75,145,2025-08-11,2025-08-24,2025-08-17,RETOURNE,Awa Sy,Personnel,user75@dit.sn,Gestion de Projet 2020,Henry Mintzberg,Droit,9783000000045,2025,8,0,6.0,0,2,1
+756,97,7,2025-08-10,2025-08-29,2025-08-19,RETOURNE,Cheikh Camara,Etudiant,user97@dit.sn,Langage C++ 7,Sophie Ndiaye,Programmation,9781000000007,2025,8,6,9.0,0,0,1
+933,54,34,2025-08-10,2025-09-07,2025-08-24,RETOURNE,Mame Diarra Ly,Personnel,user54@dit.sn,Langage Python 34,Fatima Diallo,Réseaux,9781000000034,2025,8,6,14.0,0,2,1
+276,57,127,2025-08-08,2025-08-27,2025-08-17,RETOURNE,Magatte Camara,Personnel,user57@dit.sn,Négociation Commerciale 2022,Henry Mintzberg,Droit,9783000000027,2025,8,4,9.0,0,2,1
+629,190,30,2025-08-07,2025-08-19,,EN_RETARD,Marième Thiam,Etudiant,user190@dit.sn,Algorithmique Avancée 30,Papa Seck,Base de Données,9781000000030,2025,8,3,0.0,0,0,1
+249,30,100,2025-08-07,2025-08-23,,EN_RETARD,Marianne Thiam,Personnel,user30@dit.sn,Analyse Numérique - Tome 1,Marie Curie,Physique,9792000000050,2025,8,3,0.0,0,2,1
+820,161,71,2025-08-07,2025-08-18,2025-08-13,RETOURNE,Souleymane Diop,Professeur,user161@dit.sn,Physique Quantique - Tome 2,Albert Einstein,Mathématiques,9792000000021,2025,8,3,6.0,0,1,1
+714,55,115,2025-08-06,2025-08-31,2025-08-18,RETOURNE,Demba Sy,Etudiant,user55@dit.sn,Marketing Digital 2020,Henry Mintzberg,Droit,9783000000015,2025,8,2,12.0,0,0,1
+742,83,143,2025-08-05,2025-09-03,2025-08-20,RETOURNE,Ousmane Fall,Professeur,user83@dit.sn,Marketing Digital 2018,Michael Porter,Gestion,9783000000043,2025,8,1,15.0,0,1,1
+535,96,86,2025-08-04,2025-08-18,2025-08-12,RETOURNE,Ndeye Kane,Personnel,user96@dit.sn,Physique Quantique - Tome 2,Marie Curie,Biologie,9792000000036,2025,8,0,8.0,0,2,1
+40,41,41,2025-08-04,2025-08-27,2025-08-16,RETOURNE,Souleymane Diop,Professeur,user41@dit.sn,React.js 41,Lucien Mendy,Informatique,9781000000041,2025,8,0,12.0,0,1,1
+262,43,113,2025-08-03,2025-09-01,2025-08-18,RETOURNE,Khardiata Fall,Etudiant,user43@dit.sn,Négociation Commerciale 2018,Michael Porter,Gestion,9783000000013,2025,8,6,15.0,0,0,1
+768,109,19,2025-08-01,2025-08-08,,ACTIF,Bineta Ba,Etudiant,user109@dit.sn,Cybersécurité 19,Fatima Diallo,Réseaux,9781000000019,2025,8,4,0.0,0,0,1
+493,54,44,2025-07-31,2025-08-20,2025-08-11,RETOURNE,Mame Diarra Ly,Personnel,user54@dit.sn,Node.js 44,Ndeye Thiam,Réseaux,9781000000044,2025,7,3,11.0,0,2,1
+553,114,104,2025-07-28,2025-08-05,2025-08-02,RETOURNE,Mame Diarra Ly,Personnel,user114@dit.sn,Comptabilité Financière 2019,Jim Collins,Économie,9783000000004,2025,7,0,5.0,0,2,1
+934,55,35,2025-07-27,2025-08-25,2025-08-11,RETOURNE,Demba Sy,Etudiant,user55@dit.sn,Langage Java 35,Claire Mendy,Base de Données,9781000000035,2025,7,6,15.0,0,0,1
+106,107,107,2025-07-25,2025-08-11,2025-08-03,RETOURNE,Rokhaya Diouf,Professeur,user107@dit.sn,Droit du Travail 2022,Michael Porter,Gestion,9783000000007,2025,7,4,9.0,0,1,1
+324,105,25,2025-07-25,2025-08-13,2025-08-03,RETOURNE,Awa Diallo,Personnel,user105@dit.sn,Google Cloud 25,Ibrahima Sarr,Base de Données,9781000000025,2025,7,4,9.0,0,2,1
+171,172,22,2025-07-24,2025-08-03,2025-07-29,RETOURNE,Maimouna Faye,Etudiant,user172@dit.sn,Cloud Computing 22,Sophie Ndiaye,Programmation,9781000000022,2025,7,3,5.0,0,0,1
+529,90,80,2025-07-24,2025-08-01,,EN_RETARD,Marianne Thiam,Personnel,user90@dit.sn,Biologie Moléculaire - Tome 1,Isaac Newton,Physique,9792000000030,2025,7,3,0.0,0,2,1
+650,211,51,2025-07-22,2025-07-31,2025-07-28,RETOURNE,Amadou Sow,Etudiant,user211@dit.sn,Calcul Différentiel - Tome 2,Marie Curie,Mathématiques,9792000000001,2025,7,1,6.0,0,0,1
+743,84,144,2025-07-22,2025-08-21,2025-08-08,RETOURNE,Mame Diarra Sarr,Personnel,user84@dit.sn,Stratégie d'Entreprise 2019,Philip Kotler,Marketing,9783000000044,2025,7,1,17.0,0,2,1
+541,102,92,2025-07-21,2025-08-10,2025-08-01,RETOURNE,Moussa Ndiaye,Personnel,user102@dit.sn,Génétique - Tome 3,Albert Einstein,Physique,9792000000042,2025,7,0,11.0,0,2,1
+505,66,56,2025-07-20,2025-07-28,2025-07-25,RETOURNE,Ndeye Mendy,Personnel,user66@dit.sn,Physique Quantique - Tome 2,Leonardo Fibonacci,Physique,9792000000006,2025,7,6,5.0,0,2,1
+635,196,36,2025-07-20,2025-08-07,2025-07-31,RETOURNE,Modou Kane,Etudiant,user196@dit.sn,Langage C++ 36,David Diop,Informatique,9781000000036,2025,7,6,11.0,0,0,1
+710,51,111,2025-07-19,2025-08-09,2025-07-31,RETOURNE,Adama Sow,Personnel,user51@dit.sn,Leadership 2016,Simon Sinek,Finance,9783000000011,2025,7,5,12.0,0,2,1
+246,27,97,2025-07-19,2025-08-01,2025-07-25,RETOURNE,Magatte Diouf,Personnel,user27@dit.sn,Algèbre Linéaire - Tome 3,Alan Turing,Chimie,9792000000047,2025,7,5,6.0,0,2,1
+619,180,20,2025-07-19,2025-08-14,,EN_RETARD,Marianne Ngom,Personnel,user180@dit.sn,Cryptographie 20,Claire Mendy,Base de Données,9781000000020,2025,7,5,0.0,0,2,1
+588,149,139,2025-07-18,2025-08-06,,ACTIF,Abdoulaye Ba,Professeur,user149@dit.sn,Leadership 2024,Henry Mintzberg,Droit,9783000000039,2025,7,4,0.0,0,1,1
+798,139,49,2025-07-18,2025-07-31,,ACTIF,Bineta Mbaye,Etudiant,user139@dit.sn,Cryptographie 49,Fatima Diallo,Réseaux,9781000000049,2025,7,4,0.0,0,0,1
+886,7,137,2025-07-17,2025-08-15,2025-08-01,RETOURNE,Cheikh Diouf,Etudiant,user7@dit.sn,Microéconomie 2022,Michael Porter,Gestion,9783000000037,2025,7,3,15.0,0,0,1
+699,40,100,2025-07-17,2025-07-27,,EN_RETARD,Marième Ngom,Etudiant,user40@dit.sn,Analyse Numérique - Tome 1,Marie Curie,Physique,9792000000050,2025,7,3,0.0,0,0,1
+533,94,84,2025-07-16,2025-07-28,2025-07-24,RETOURNE,Aissatou Ly,Etudiant,user94@dit.sn,Probabilités - Tome 5,Leonardo Fibonacci,Physique,9792000000034,2025,7,2,8.0,0,0,1
+821,162,72,2025-07-16,2025-07-28,2025-07-24,RETOURNE,Moussa Ndiaye,Personnel,user162@dit.sn,Mécanique Classique - Tome 3,Marie Curie,Physique,9792000000022,2025,7,2,8.0,0,2,1
+905,26,6,2025-07-14,2025-08-07,2025-07-28,RETOURNE,Sokhna Mendy,Professeur,user26@dit.sn,Langage Java 6,David Diop,Informatique,9781000000006,2025,7,0,14.0,0,1,1
+813,154,64,2025-07-14,2025-08-11,2025-07-28,RETOURNE,Aissatou Ly,Etudiant,user154@dit.sn,Écologie - Tome 5,Albert Einstein,Physique,9792000000014,2025,7,0,14.0,0,0,1
+365,146,66,2025-07-13,2025-07-25,2025-07-21,RETOURNE,Sokhna Mendy,Professeur,user146@dit.sn,Calcul Différentiel - Tome 2,Isaac Newton,Biologie,9792000000016,2025,7,6,8.0,0,1,1
+405,186,106,2025-07-11,2025-08-08,2025-07-25,RETOURNE,Ndeye Mendy,Personnel,user186@dit.sn,Droit des Affaires 2021,Peter Drucker,RH,9783000000006,2025,7,4,14.0,0,2,1
+142,143,143,2025-07-11,2025-08-09,2025-07-26,RETOURNE,Ousmane Fall,Professeur,user143@dit.sn,Marketing Digital 2018,Michael Porter,Gestion,9783000000043,2025,7,4,15.0,0,1,1
+781,122,32,2025-07-11,2025-07-31,2025-07-22,RETOURNE,Fatou Ndiaye,Professeur,user122@dit.sn,Complexité Algorithmique 32,Marie Sow,Programmation,9781000000032,2025,7,4,11.0,0,1,1
+527,88,78,2025-07-11,2025-08-10,,ACTIF,Coumba Gueye,Etudiant,user88@dit.sn,Neurosciences - Tome 4,Albert Einstein,Biologie,9792000000028,2025,7,4,0.0,0,0,1
+319,100,20,2025-07-07,2025-07-21,,EN_RETARD,Marième Ngom,Etudiant,user100@dit.sn,Cryptographie 20,Claire Mendy,Base de Données,9781000000020,2025,7,0,0.0,0,0,1
+744,85,145,2025-07-06,2025-07-13,2025-07-09,RETOURNE,Demba Diallo,Etudiant,user85@dit.sn,Gestion de Projet 2020,Henry Mintzberg,Droit,9783000000045,2025,7,6,3.0,0,0,1
+143,144,144,2025-07-05,2025-08-04,2025-07-22,RETOURNE,Mame Diarra Sarr,Personnel,user144@dit.sn,Stratégie d'Entreprise 2019,Philip Kotler,Marketing,9783000000044,2025,7,5,17.0,0,2,1
+311,92,12,2025-07-05,2025-08-04,2025-07-22,RETOURNE,Fatou Faye,Professeur,user92@dit.sn,React.js 12,Oumy Gueye,Programmation,9781000000012,2025,7,5,17.0,0,1,1
+316,97,17,2025-07-04,2025-07-15,2025-07-10,RETOURNE,Cheikh Camara,Etudiant,user97@dit.sn,Spring Boot 17,Marie Sow,Programmation,9781000000017,2025,7,4,6.0,0,0,1
+274,55,125,2025-07-04,2025-07-21,2025-07-13,RETOURNE,Demba Sy,Etudiant,user55@dit.sn,Leadership 2020,Michael Porter,Gestion,9783000000025,2025,7,4,9.0,0,0,1
+164,165,15,2025-07-03,2025-07-30,2025-07-18,RETOURNE,Awa Diallo,Personnel,user165@dit.sn,Node.js 15,Papa Seck,Base de Données,9781000000015,2025,7,3,15.0,0,2,1
+473,34,24,2025-07-02,2025-07-26,2025-07-16,RETOURNE,Aissatou Ly,Etudiant,user34@dit.sn,Azure 24,Aissatou Ba,Réseaux,9781000000024,2025,7,2,14.0,0,0,1
+690,31,91,2025-07-01,2025-07-26,2025-07-13,RETOURNE,Amadou Sow,Etudiant,user31@dit.sn,Biochimie - Tome 2,Leonardo Fibonacci,Mathématiques,9792000000041,2025,7,1,12.0,0,0,1
+872,213,123,2025-06-30,2025-07-15,2025-07-09,RETOURNE,Mamadou Seck,Personnel,user213@dit.sn,Microéconomie 2018,Simon Sinek,Finance,9783000000023,2025,6,0,9.0,0,2,1
+26,27,27,2025-06-30,2025-07-09,2025-07-06,RETOURNE,Magatte Diouf,Personnel,user27@dit.sn,CI/CD 27,Oumy Gueye,Programmation,9781000000027,2025,6,0,6.0,0,2,1
+898,19,149,2025-06-27,2025-07-14,,ACTIF,Bineta Mbaye,Etudiant,user19@dit.sn,Droit du Travail 2024,Michael Porter,Gestion,9783000000049,2025,6,4,0.0,0,0,1
+364,145,65,2025-06-27,2025-07-08,2025-07-03,RETOURNE,Demba Diallo,Etudiant,user145@dit.sn,Biologie Moléculaire - Tome 1,Marie Curie,Chimie,9792000000015,2025,6,4,6.0,0,0,1
+347,128,48,2025-06-27,2025-07-15,,ACTIF,Oumy Gueye,Professeur,user128@dit.sn,Cybersécurité 48,Amadou Diop,Intelligence Artificielle,9781000000048,2025,6,4,0.0,0,1,1
+92,93,93,2025-06-25,2025-07-22,2025-07-10,RETOURNE,Mamadou Seck,Personnel,user93@dit.sn,Neurosciences - Tome 4,Marie Curie,Chimie,9792000000043,2025,6,2,15.0,0,2,1
+924,45,25,2025-06-24,2025-07-13,2025-07-03,RETOURNE,Awa Diallo,Personnel,user45@dit.sn,Google Cloud 25,Ibrahima Sarr,Base de Données,9781000000025,2025,6,1,9.0,0,2,1
+834,175,85,2025-06-24,2025-07-19,2025-07-06,RETOURNE,Demba Sy,Etudiant,user175@dit.sn,Analyse Numérique - Tome 1,Albert Einstein,Chimie,9792000000035,2025,6,1,12.0,0,0,1
+837,178,88,2025-06-24,2025-07-22,,ACTIF,Coumba Touré,Etudiant,user178@dit.sn,Thermodynamique - Tome 4,Stephen Hawking,Physique,9792000000038,2025,6,1,0.0,0,0,1
+707,48,108,2025-06-24,2025-07-12,,ACTIF,Mouhamed Gueye,Personnel,user48@dit.sn,Économie Internationale 2023,Philip Kotler,Marketing,9783000000008,2025,6,1,0.0,0,2,1
+369,150,70,2025-06-23,2025-07-09,,EN_RETARD,Marianne Thiam,Personnel,user150@dit.sn,Analyse Numérique - Tome 1,Leonardo Fibonacci,Biologie,9792000000020,2025,6,0,0.0,0,2,1
+902,23,3,2025-06-23,2025-07-14,2025-07-05,RETOURNE,Ousmane Fall,Professeur,user23@dit.sn,Complexité Algorithmique 3,Amadou Diop,Intelligence Artificielle,9781000000003,2025,6,0,12.0,0,1,1
+498,59,49,2025-06-23,2025-07-18,,ACTIF,Abdoulaye Mbaye,Professeur,user59@dit.sn,Cryptographie 49,Fatima Diallo,Réseaux,9781000000049,2025,6,0,0.0,0,1,1
+943,64,44,2025-06-23,2025-07-07,2025-07-01,RETOURNE,Aissatou Sarr,Etudiant,user64@dit.sn,Node.js 44,Ndeye Thiam,Réseaux,9781000000044,2025,6,0,8.0,0,0,1
+911,32,12,2025-06-22,2025-07-22,2025-07-09,RETOURNE,Fatou Faye,Professeur,user32@dit.sn,React.js 12,Oumy Gueye,Programmation,9781000000012,2025,6,6,17.0,0,1,1
+823,164,74,2025-06-20,2025-07-04,2025-06-28,RETOURNE,Babacar Sarr,Professeur,user164@dit.sn,Électromagnétisme - Tome 5,Stephen Hawking,Biologie,9792000000024,2025,6,4,8.0,0,1,1
+565,126,116,2025-06-17,2025-07-07,2025-06-28,RETOURNE,Ndeye Mendy,Personnel,user126@dit.sn,Stratégie d'Entreprise 2021,Jim Collins,Économie,9783000000016,2025,6,1,11.0,0,2,1
+917,38,18,2025-06-16,2025-06-28,,ACTIF,Oumy Touré,Professeur,user38@dit.sn,Sécurité Informatique 18,Amadou Diop,Intelligence Artificielle,9781000000018,2025,6,0,0.0,0,1,1
+208,209,59,2025-06-16,2025-07-09,,ACTIF,Abdoulaye Ba,Professeur,user209@dit.sn,Électromagnétisme - Tome 5,Isaac Newton,Mathématiques,9792000000009,2025,6,0,0.0,0,1,1
+384,165,85,2025-06-14,2025-06-21,2025-06-17,RETOURNE,Awa Diallo,Personnel,user165@dit.sn,Analyse Numérique - Tome 1,Albert Einstein,Chimie,9792000000035,2025,6,5,3.0,0,2,1
+754,95,5,2025-06-13,2025-06-30,2025-06-22,RETOURNE,Ibrahima Sy,Professeur,user95@dit.sn,Langage Python 5,Claire Mendy,Base de Données,9781000000005,2025,6,4,9.0,0,1,1
+608,169,9,2025-06-13,2025-06-28,,ACTIF,Bineta Ba,Etudiant,user169@dit.sn,Langage Go 9,Aissatou Ba,Réseaux,9781000000009,2025,6,4,0.0,0,0,1
+429,210,130,2025-06-13,2025-07-11,,EN_RETARD,Marianne Thiam,Personnel,user210@dit.sn,Stratégie d'Entreprise 2015,Peter Drucker,RH,9783000000030,2025,6,4,0.0,0,2,1
+370,151,71,2025-06-12,2025-06-29,2025-06-21,RETOURNE,Amadou Sow,Etudiant,user151@dit.sn,Physique Quantique - Tome 2,Albert Einstein,Mathématiques,9792000000021,2025,6,3,9.0,0,0,1
+726,67,127,2025-06-12,2025-06-25,2025-06-18,RETOURNE,Cheikh Diouf,Etudiant,user67@dit.sn,Négociation Commerciale 2022,Henry Mintzberg,Droit,9783000000027,2025,6,3,6.0,0,0,1
+335,116,36,2025-06-11,2025-07-11,2025-06-28,RETOURNE,Sokhna Kane,Professeur,user116@dit.sn,Langage C++ 36,David Diop,Informatique,9781000000036,2025,6,2,17.0,0,1,1
+17,18,18,2025-06-10,2025-07-04,,ACTIF,Mouhamed Touré,Personnel,user18@dit.sn,Sécurité Informatique 18,Amadou Diop,Intelligence Artificielle,9781000000018,2025,6,1,0.0,0,2,1
+312,93,13,2025-06-08,2025-06-15,2025-06-11,RETOURNE,Mamadou Seck,Personnel,user93@dit.sn,Angular 13,Cheikh Diouf,Intelligence Artificielle,9781000000013,2025,6,6,3.0,0,2,1
+121,122,122,2025-06-08,2025-06-16,2025-06-13,RETOURNE,Fatou Ndiaye,Professeur,user122@dit.sn,Économie Internationale 2017,Jim Collins,Économie,9783000000022,2025,6,6,5.0,0,1,1
+368,149,69,2025-06-08,2025-06-23,,ACTIF,Abdoulaye Ba,Professeur,user149@dit.sn,Probabilités - Tome 5,Alan Turing,Chimie,9792000000019,2025,6,6,0.0,0,1,1
+50,51,51,2025-06-06,2025-06-15,2025-06-12,RETOURNE,Adama Sow,Personnel,user51@dit.sn,Calcul Différentiel - Tome 2,Marie Curie,Mathématiques,9792000000001,2025,6,4,6.0,0,2,1
+808,149,59,2025-06-05,2025-06-28,,ACTIF,Abdoulaye Ba,Professeur,user149@dit.sn,Électromagnétisme - Tome 5,Isaac Newton,Mathématiques,9792000000009,2025,6,3,0.0,0,1,1
+406,187,107,2025-06-04,2025-07-03,2025-06-19,RETOURNE,Cheikh Diouf,Etudiant,user187@dit.sn,Droit du Travail 2022,Michael Porter,Gestion,9783000000007,2025,6,2,15.0,0,0,1
+337,118,38,2025-06-03,2025-06-11,,ACTIF,Coumba Touré,Etudiant,user118@dit.sn,Langage Go 38,Mamadou Fall,Intelligence Artificielle,9781000000038,2025,6,1,0.0,0,0,1
+579,140,130,2025-06-03,2025-06-13,,EN_RETARD,El Hadji Ngom,Professeur,user140@dit.sn,Stratégie d'Entreprise 2015,Peter Drucker,RH,9783000000030,2025,6,1,0.0,0,1,1
+561,122,112,2025-06-02,2025-06-18,2025-06-10,RETOURNE,Fatou Ndiaye,Professeur,user122@dit.sn,Management des Ressources Humaines 2017,Peter Drucker,RH,9783000000012,2025,6,0,8.0,0,1,1
+607,168,8,2025-06-02,2025-06-16,,ACTIF,Mouhamed Gueye,Personnel,user168@dit.sn,Langage JavaScript 8,Mamadou Fall,Intelligence Artificielle,9781000000008,2025,6,0,0.0,0,2,1
+772,113,23,2025-06-02,2025-06-13,2025-06-08,RETOURNE,Ousmane Seck,Professeur,user113@dit.sn,AWS 23,Mamadou Fall,Intelligence Artificielle,9781000000023,2025,6,0,6.0,0,1,1
+253,34,104,2025-06-01,2025-06-21,2025-06-12,RETOURNE,Aissatou Ly,Etudiant,user34@dit.sn,Comptabilité Financière 2019,Jim Collins,Économie,9783000000004,2025,6,6,11.0,0,0,1
+795,136,46,2025-05-31,2025-06-10,2025-06-05,RETOURNE,Modou Kane,Etudiant,user136@dit.sn,Spring Boot 46,Jean Dupont,Informatique,9781000000046,2025,5,5,5.0,0,0,1
+470,31,21,2025-05-30,2025-06-20,2025-06-11,RETOURNE,Amadou Sow,Etudiant,user31@dit.sn,Blockchain 21,David Diop,Informatique,9781000000021,2025,5,4,12.0,0,0,1
+278,59,129,2025-05-29,2025-06-19,,ACTIF,Abdoulaye Mbaye,Professeur,user59@dit.sn,Marketing Digital 2024,Simon Sinek,Finance,9783000000029,2025,5,3,0.0,0,1,1
+559,120,110,2025-05-28,2025-06-11,,EN_RETARD,Marianne Ngom,Personnel,user120@dit.sn,Macroéconomie 2015,Jim Collins,Économie,9783000000010,2025,5,2,0.0,0,2,1
+432,213,133,2025-05-27,2025-06-03,2025-05-30,RETOURNE,Mamadou Seck,Personnel,user213@dit.sn,Analyse Financière 2018,Henry Mintzberg,Droit,9783000000033,2025,5,1,3.0,0,2,1
+841,182,92,2025-05-27,2025-06-04,2025-06-01,RETOURNE,Fatou Ndiaye,Professeur,user182@dit.sn,Génétique - Tome 3,Albert Einstein,Physique,9792000000042,2025,5,1,5.0,0,1,1
+458,19,9,2025-05-27,2025-06-05,,ACTIF,Bineta Mbaye,Etudiant,user19@dit.sn,Langage Go 9,Aissatou Ba,Réseaux,9781000000009,2025,5,1,0.0,0,0,1
+414,195,115,2025-05-26,2025-06-08,2025-06-01,RETOURNE,Awa Sy,Personnel,user195@dit.sn,Marketing Digital 2020,Henry Mintzberg,Droit,9783000000015,2025,5,0,6.0,0,2,1
+124,125,125,2025-05-26,2025-06-06,2025-06-01,RETOURNE,Ibrahima Diallo,Professeur,user125@dit.sn,Leadership 2020,Michael Porter,Gestion,9783000000025,2025,5,0,6.0,0,1,1
+64,65,65,2025-05-26,2025-06-18,2025-06-07,RETOURNE,Ibrahima Diallo,Professeur,user65@dit.sn,Biologie Moléculaire - Tome 1,Marie Curie,Chimie,9792000000015,2025,5,0,12.0,0,1,1
+209,210,60,2025-05-25,2025-06-18,,EN_RETARD,Marianne Thiam,Personnel,user210@dit.sn,Relativité Générale - Tome 1,Stephen Hawking,Physique,9792000000010,2025,5,6,0.0,0,2,1
+594,155,145,2025-05-24,2025-06-18,2025-06-05,RETOURNE,Ibrahima Sy,Professeur,user155@dit.sn,Gestion de Projet 2020,Henry Mintzberg,Droit,9783000000045,2025,5,5,12.0,0,1,1
+141,142,142,2025-05-23,2025-06-20,2025-06-06,RETOURNE,Maimouna Ndiaye,Etudiant,user142@dit.sn,Commerce International 2017,Peter Drucker,RH,9783000000042,2025,5,4,14.0,0,0,1
+325,106,26,2025-05-23,2025-06-12,2025-06-03,RETOURNE,Modou Mendy,Etudiant,user106@dit.sn,DevOps 26,Lucien Mendy,Informatique,9781000000026,2025,5,4,11.0,0,0,1
+358,139,59,2025-05-22,2025-06-20,,ACTIF,Bineta Mbaye,Etudiant,user139@dit.sn,Électromagnétisme - Tome 5,Isaac Newton,Mathématiques,9792000000009,2025,5,3,0.0,0,0,1
+217,218,68,2025-05-22,2025-05-30,,ACTIF,Oumy Touré,Professeur,user218@dit.sn,Statistiques - Tome 4,Richard Feynman,Physique,9792000000018,2025,5,3,0.0,0,1,1
+318,99,19,2025-05-22,2025-06-04,,ACTIF,Papa Mbaye,Personnel,user99@dit.sn,Cybersécurité 19,Fatima Diallo,Réseaux,9781000000019,2025,5,3,0.0,0,2,1
+445,6,146,2025-05-22,2025-06-11,2025-06-02,RETOURNE,Ndeye Mendy,Personnel,user6@dit.sn,Comptabilité Financière 2021,Jim Collins,Économie,9783000000046,2025,5,3,11.0,0,2,1
+494,55,45,2025-05-22,2025-06-12,2025-06-03,RETOURNE,Demba Sy,Etudiant,user55@dit.sn,Django 45,Papa Seck,Base de Données,9781000000045,2025,5,3,12.0,0,0,1
+400,181,101,2025-05-21,2025-06-13,2025-06-02,RETOURNE,Amadou Diop,Etudiant,user181@dit.sn,Marketing Digital 2016,Michael Porter,Gestion,9783000000001,2025,5,2,12.0,0,0,1
+134,135,135,2025-05-20,2025-06-10,2025-06-01,RETOURNE,Awa Sy,Personnel,user135@dit.sn,Droit du Travail 2020,Simon Sinek,Finance,9783000000035,2025,5,1,12.0,0,2,1
+722,63,123,2025-05-18,2025-05-27,2025-05-24,RETOURNE,Mamadou Fall,Personnel,user63@dit.sn,Microéconomie 2018,Simon Sinek,Finance,9783000000023,2025,5,6,6.0,0,2,1
+926,47,27,2025-05-17,2025-06-07,2025-05-29,RETOURNE,Rokhaya Diouf,Professeur,user47@dit.sn,CI/CD 27,Oumy Gueye,Programmation,9781000000027,2025,5,5,12.0,0,1,1
+327,108,28,2025-05-16,2025-06-07,,ACTIF,Mouhamed Gueye,Personnel,user108@dit.sn,Docker 28,Cheikh Diouf,Intelligence Artificielle,9781000000028,2025,5,4,0.0,0,2,1
+196,197,47,2025-05-16,2025-05-27,2025-05-22,RETOURNE,Rokhaya Camara,Professeur,user197@dit.sn,Sécurité Informatique 47,Marie Sow,Programmation,9781000000047,2025,5,4,6.0,0,1,1
+409,190,110,2025-05-12,2025-05-20,,EN_RETARD,Marième Thiam,Etudiant,user190@dit.sn,Macroéconomie 2015,Jim Collins,Économie,9783000000010,2025,5,0,0.0,0,0,1
+12,13,13,2025-05-12,2025-05-31,2025-05-21,RETOURNE,Khardiata Seck,Etudiant,user13@dit.sn,Angular 13,Cheikh Diouf,Intelligence Artificielle,9781000000013,2025,5,0,9.0,0,0,1
+873,214,124,2025-05-12,2025-05-28,2025-05-20,RETOURNE,Aissatou Ly,Etudiant,user214@dit.sn,Macroéconomie 2019,Peter Drucker,RH,9783000000024,2025,5,0,8.0,0,0,1
+540,101,91,2025-05-12,2025-05-31,2025-05-21,RETOURNE,Souleymane Diop,Professeur,user101@dit.sn,Biochimie - Tome 2,Leonardo Fibonacci,Mathématiques,9792000000041,2025,5,0,9.0,0,1,1
+207,208,58,2025-05-11,2025-06-02,,ACTIF,Coumba Gueye,Etudiant,user208@dit.sn,Thermodynamique - Tome 4,Marie Curie,Biologie,9792000000008,2025,5,6,0.0,0,0,1
+425,206,126,2025-05-10,2025-06-03,2025-05-24,RETOURNE,Sokhna Mendy,Professeur,user206@dit.sn,Management des Ressources Humaines 2021,Philip Kotler,Marketing,9783000000026,2025,5,5,14.0,0,1,1
+835,176,86,2025-05-07,2025-06-02,2025-05-21,RETOURNE,Sokhna Kane,Professeur,user176@dit.sn,Physique Quantique - Tome 2,Marie Curie,Biologie,9792000000036,2025,5,2,14.0,0,1,1
+488,49,39,2025-05-06,2025-05-21,,ACTIF,Bineta Ba,Etudiant,user49@dit.sn,Langage Rust 39,Aissatou Ba,Réseaux,9781000000039,2025,5,1,0.0,0,0,1
+512,73,63,2025-05-05,2025-05-20,2025-05-14,RETOURNE,Khardiata Seck,Etudiant,user73@dit.sn,Neurosciences - Tome 4,Leonardo Fibonacci,Mathématiques,9792000000013,2025,5,0,9.0,0,0,1
+592,153,143,2025-05-05,2025-05-28,2025-05-17,RETOURNE,Mamadou Seck,Personnel,user153@dit.sn,Marketing Digital 2018,Michael Porter,Gestion,9783000000043,2025,5,0,12.0,0,2,1
+307,88,8,2025-05-03,2025-05-29,,ACTIF,Coumba Gueye,Etudiant,user88@dit.sn,Langage JavaScript 8,Mamadou Fall,Intelligence Artificielle,9781000000008,2025,5,5,0.0,0,0,1
+919,40,20,2025-05-02,2025-05-16,,EN_RETARD,Marième Ngom,Etudiant,user40@dit.sn,Cryptographie 20,Claire Mendy,Base de Données,9781000000020,2025,5,4,0.0,0,0,1
+546,107,97,2025-05-02,2025-05-27,2025-05-14,RETOURNE,Rokhaya Diouf,Professeur,user107@dit.sn,Algèbre Linéaire - Tome 3,Alan Turing,Chimie,9792000000047,2025,5,4,12.0,0,1,1
+181,182,32,2025-04-30,2025-05-20,2025-05-11,RETOURNE,Fatou Ndiaye,Professeur,user182@dit.sn,Complexité Algorithmique 32,Marie Sow,Programmation,9781000000032,2025,4,2,11.0,0,1,1
+564,125,115,2025-04-30,2025-05-19,2025-05-09,RETOURNE,Ibrahima Diallo,Professeur,user125@dit.sn,Marketing Digital 2020,Henry Mintzberg,Droit,9783000000015,2025,4,2,9.0,0,1,1
+15,16,16,2025-04-29,2025-05-21,2025-05-10,RETOURNE,Modou Kane,Etudiant,user16@dit.sn,Django 16,Jean Dupont,Informatique,9781000000016,2025,4,1,11.0,0,0,1
+870,211,121,2025-04-27,2025-05-10,2025-05-03,RETOURNE,Amadou Sow,Etudiant,user211@dit.sn,Droit du Travail 2016,Henry Mintzberg,Droit,9783000000021,2025,4,6,6.0,0,0,1
+852,193,103,2025-04-27,2025-05-16,2025-05-06,RETOURNE,Khardiata Seck,Etudiant,user193@dit.sn,Gestion de Projet 2018,Henry Mintzberg,Droit,9783000000003,2025,4,6,9.0,0,0,1
+697,38,98,2025-04-25,2025-05-03,,ACTIF,Oumy Touré,Professeur,user38@dit.sn,Statistiques - Tome 4,Leonardo Fibonacci,Biologie,9792000000048,2025,4,4,0.0,0,1,1
+938,59,39,2025-04-24,2025-05-03,,ACTIF,Abdoulaye Mbaye,Professeur,user59@dit.sn,Langage Rust 39,Aissatou Ba,Réseaux,9781000000039,2025,4,3,0.0,0,1,1
+157,158,8,2025-04-21,2025-05-11,,ACTIF,Oumy Touré,Professeur,user158@dit.sn,Langage JavaScript 8,Mamadou Fall,Intelligence Artificielle,9781000000008,2025,4,0,0.0,0,1,1
+829,170,80,2025-04-21,2025-05-11,,EN_RETARD,El Hadji Thiam,Professeur,user170@dit.sn,Biologie Moléculaire - Tome 1,Isaac Newton,Physique,9792000000030,2025,4,0,0.0,0,1,1
+259,40,110,2025-04-19,2025-05-15,,EN_RETARD,Marième Ngom,Etudiant,user40@dit.sn,Macroéconomie 2015,Jim Collins,Économie,9783000000010,2025,4,5,0.0,0,0,1
+22,23,23,2025-04-19,2025-05-18,2025-05-04,RETOURNE,Ousmane Fall,Professeur,user23@dit.sn,AWS 23,Mamadou Fall,Intelligence Artificielle,9781000000023,2025,4,5,15.0,0,1,1
+60,61,61,2025-04-18,2025-05-07,2025-04-27,RETOURNE,Amadou Diop,Etudiant,user61@dit.sn,Biochimie - Tome 2,Richard Feynman,Chimie,9792000000011,2025,4,4,9.0,0,0,1
+273,54,124,2025-04-17,2025-05-03,2025-04-25,RETOURNE,Mame Diarra Ly,Personnel,user54@dit.sn,Macroéconomie 2019,Peter Drucker,RH,9783000000024,2025,4,3,8.0,0,2,1
+562,123,113,2025-04-15,2025-05-02,2025-04-24,RETOURNE,Mamadou Fall,Personnel,user123@dit.sn,Négociation Commerciale 2018,Michael Porter,Gestion,9783000000013,2025,4,1,9.0,0,2,1
+263,44,114,2025-04-14,2025-05-14,2025-05-01,RETOURNE,Babacar Sarr,Professeur,user44@dit.sn,Commerce International 2019,Philip Kotler,Marketing,9783000000014,2025,4,0,17.0,0,1,1
+128,129,129,2025-04-13,2025-04-28,,ACTIF,Papa Ba,Personnel,user129@dit.sn,Marketing Digital 2024,Simon Sinek,Finance,9783000000029,2025,4,6,0.0,0,2,1
+936,57,37,2025-04-13,2025-04-20,2025-04-16,RETOURNE,Magatte Camara,Personnel,user57@dit.sn,Langage JavaScript 37,Sophie Ndiaye,Programmation,9781000000037,2025,4,6,3.0,0,2,1
+457,18,8,2025-04-12,2025-04-20,,ACTIF,Mouhamed Touré,Personnel,user18@dit.sn,Langage JavaScript 8,Mamadou Fall,Intelligence Artificielle,9781000000008,2025,4,5,0.0,0,2,1
+69,70,70,2025-04-11,2025-05-09,,EN_RETARD,Marième Thiam,Etudiant,user70@dit.sn,Analyse Numérique - Tome 1,Leonardo Fibonacci,Biologie,9792000000020,2025,4,4,0.0,0,0,1
+775,116,26,2025-04-09,2025-04-23,2025-04-17,RETOURNE,Sokhna Kane,Professeur,user116@dit.sn,DevOps 26,Lucien Mendy,Informatique,9781000000026,2025,4,2,8.0,0,1,1
+623,184,24,2025-04-07,2025-05-07,2025-04-24,RETOURNE,Aissatou Sarr,Etudiant,user184@dit.sn,Azure 24,Aissatou Ba,Réseaux,9781000000024,2025,4,0,17.0,0,0,1
+314,95,15,2025-04-07,2025-04-16,2025-04-13,RETOURNE,Ibrahima Sy,Professeur,user95@dit.sn,Node.js 15,Papa Seck,Base de Données,9781000000015,2025,4,0,6.0,0,1,1
+793,134,44,2025-04-07,2025-04-15,2025-04-12,RETOURNE,Babacar Ly,Professeur,user134@dit.sn,Node.js 44,Ndeye Thiam,Réseaux,9781000000044,2025,4,0,5.0,0,1,1
+831,172,82,2025-04-04,2025-04-26,2025-04-15,RETOURNE,Maimouna Faye,Etudiant,user172@dit.sn,Algèbre Linéaire - Tome 3,Richard Feynman,Biologie,9792000000032,2025,4,4,11.0,0,0,1
+867,208,118,2025-04-03,2025-04-13,,ACTIF,Coumba Gueye,Etudiant,user208@dit.sn,Comptabilité Financière 2023,Peter Drucker,RH,9783000000018,2025,4,3,0.0,0,0,1
+656,217,57,2025-04-03,2025-04-18,2025-04-12,RETOURNE,Cheikh Camara,Etudiant,user217@dit.sn,Mécanique Classique - Tome 3,Albert Einstein,Chimie,9792000000007,2025,4,3,9.0,0,0,1
+459,20,10,2025-04-02,2025-04-12,,EN_RETARD,El Hadji Ngom,Professeur,user20@dit.sn,Langage Rust 10,Ibrahima Sarr,Base de Données,9781000000010,2025,4,2,0.0,0,1,1
+71,72,72,2025-04-02,2025-05-02,2025-04-19,RETOURNE,Moussa Faye,Personnel,user72@dit.sn,Mécanique Classique - Tome 3,Marie Curie,Physique,9792000000022,2025,4,2,17.0,0,2,1
+84,85,85,2025-04-01,2025-04-20,2025-04-10,RETOURNE,Demba Diallo,Etudiant,user85@dit.sn,Analyse Numérique - Tome 1,Albert Einstein,Chimie,9792000000035,2025,4,1,9.0,0,0,1
+131,132,132,2025-04-01,2025-04-19,2025-04-12,RETOURNE,Moussa Faye,Personnel,user132@dit.sn,Comptabilité Financière 2017,Philip Kotler,Marketing,9783000000032,2025,4,1,11.0,0,2,1
+352,133,53,2025-03-31,2025-04-23,2025-04-12,RETOURNE,Khardiata Seck,Etudiant,user133@dit.sn,Statistiques - Tome 4,Stephen Hawking,Chimie,9792000000003,2025,3,0,12.0,0,0,1
+225,6,76,2025-03-31,2025-04-16,2025-04-08,RETOURNE,Ndeye Mendy,Personnel,user6@dit.sn,Biochimie - Tome 2,Alan Turing,Physique,9792000000026,2025,3,0,8.0,0,2,1
+828,169,79,2025-03-31,2025-04-19,,ACTIF,Bineta Ba,Etudiant,user169@dit.sn,Écologie - Tome 5,Marie Curie,Mathématiques,9792000000029,2025,3,0,0.0,0,0,1
+267,48,118,2025-03-31,2025-04-10,,ACTIF,Mouhamed Gueye,Personnel,user48@dit.sn,Comptabilité Financière 2023,Peter Drucker,RH,9783000000018,2025,3,0,0.0,0,2,1
+515,76,66,2025-03-31,2025-04-18,2025-04-11,RETOURNE,Modou Kane,Etudiant,user76@dit.sn,Calcul Différentiel - Tome 2,Isaac Newton,Biologie,9792000000016,2025,3,0,11.0,0,0,1
+785,126,36,2025-03-30,2025-04-23,2025-04-13,RETOURNE,Ndeye Mendy,Personnel,user126@dit.sn,Langage C++ 36,David Diop,Informatique,9781000000036,2025,3,6,14.0,0,2,1
+447,8,148,2025-03-30,2025-04-21,,ACTIF,Oumy Gueye,Professeur,user8@dit.sn,Droit des Affaires 2023,Peter Drucker,RH,9783000000048,2025,3,6,0.0,0,1,1
+843,184,94,2025-03-28,2025-04-07,2025-04-02,RETOURNE,Aissatou Sarr,Etudiant,user184@dit.sn,Écologie - Tome 5,Isaac Newton,Biologie,9792000000044,2025,3,4,5.0,0,0,1
+187,188,38,2025-03-28,2025-04-23,,ACTIF,Oumy Gueye,Professeur,user188@dit.sn,Langage Go 38,Mamadou Fall,Intelligence Artificielle,9781000000038,2025,3,4,0.0,0,1,1
+466,27,17,2025-03-25,2025-04-11,2025-04-03,RETOURNE,Magatte Diouf,Personnel,user27@dit.sn,Spring Boot 17,Marie Sow,Programmation,9781000000017,2025,3,1,9.0,0,2,1
+573,134,124,2025-03-24,2025-04-21,2025-04-07,RETOURNE,Babacar Ly,Professeur,user134@dit.sn,Macroéconomie 2019,Peter Drucker,RH,9783000000024,2025,3,0,14.0,0,1,1
+732,73,133,2025-03-21,2025-04-09,2025-03-30,RETOURNE,Khardiata Seck,Etudiant,user73@dit.sn,Analyse Financière 2018,Henry Mintzberg,Droit,9783000000033,2025,3,4,9.0,0,0,1
+101,102,102,2025-03-20,2025-04-01,2025-03-28,RETOURNE,Moussa Ndiaye,Personnel,user102@dit.sn,Stratégie d'Entreprise 2017,Philip Kotler,Marketing,9783000000002,2025,3,3,8.0,0,2,1
+9,10,10,2025-03-20,2025-04-05,,EN_RETARD,Marième Thiam,Etudiant,user10@dit.sn,Langage Rust 10,Ibrahima Sarr,Base de Données,9781000000010,2025,3,3,0.0,0,0,1
+240,21,91,2025-03-19,2025-03-26,2025-03-22,RETOURNE,Adama Diop,Personnel,user21@dit.sn,Biochimie - Tome 2,Leonardo Fibonacci,Mathématiques,9792000000041,2025,3,2,3.0,0,2,1
+646,207,47,2025-03-18,2025-04-16,2025-04-02,RETOURNE,Magatte Diouf,Personnel,user207@dit.sn,Sécurité Informatique 47,Marie Sow,Programmation,9781000000047,2025,3,1,15.0,0,2,1
+750,91,1,2025-03-18,2025-03-31,2025-03-24,RETOURNE,Amadou Sow,Etudiant,user91@dit.sn,Algorithmique Avancée 1,Jean Dupont,Informatique,9781000000001,2025,3,1,6.0,0,0,1
+456,17,7,2025-03-16,2025-03-23,2025-03-19,RETOURNE,Rokhaya Camara,Professeur,user17@dit.sn,Langage C++ 7,Sophie Ndiaye,Programmation,9781000000007,2025,3,6,3.0,0,1,1
+197,198,48,2025-03-16,2025-03-28,,ACTIF,Mouhamed Touré,Personnel,user198@dit.sn,Cybersécurité 48,Amadou Diop,Intelligence Artificielle,9781000000048,2025,3,6,0.0,0,2,1
+771,112,22,2025-03-15,2025-03-25,2025-03-20,RETOURNE,Maimouna Faye,Etudiant,user112@dit.sn,Cloud Computing 22,Sophie Ndiaye,Programmation,9781000000022,2025,3,5,5.0,0,0,1
+513,74,64,2025-03-15,2025-03-31,2025-03-23,RETOURNE,Babacar Ly,Professeur,user74@dit.sn,Écologie - Tome 5,Albert Einstein,Physique,9792000000014,2025,3,5,8.0,0,1,1
+224,5,75,2025-03-13,2025-03-28,2025-03-22,RETOURNE,Ibrahima Diallo,Professeur,user5@dit.sn,Relativité Générale - Tome 1,Richard Feynman,Mathématiques,9792000000025,2025,3,3,9.0,0,1,1
+361,142,62,2025-03-12,2025-03-20,2025-03-17,RETOURNE,Maimouna Ndiaye,Etudiant,user142@dit.sn,Génétique - Tome 3,Alan Turing,Biologie,9792000000012,2025,3,2,5.0,0,0,1
+341,122,42,2025-03-10,2025-03-22,2025-03-18,RETOURNE,Fatou Ndiaye,Professeur,user122@dit.sn,Angular 42,Oumy Gueye,Programmation,9781000000042,2025,3,0,8.0,0,1,1
+719,60,120,2025-03-09,2025-04-08,,EN_RETARD,Marianne Ngom,Personnel,user60@dit.sn,Droit des Affaires 2015,Philip Kotler,Marketing,9783000000020,2025,3,6,0.0,0,2,1
+229,10,80,2025-03-08,2025-03-28,,EN_RETARD,Marième Thiam,Etudiant,user10@dit.sn,Biologie Moléculaire - Tome 1,Isaac Newton,Physique,9792000000030,2025,3,5,0.0,0,0,1
+631,192,32,2025-03-08,2025-03-22,2025-03-16,RETOURNE,Moussa Faye,Personnel,user192@dit.sn,Complexité Algorithmique 32,Marie Sow,Programmation,9781000000032,2025,3,5,8.0,0,2,1
+946,67,47,2025-03-07,2025-03-24,2025-03-16,RETOURNE,Cheikh Diouf,Etudiant,user67@dit.sn,Sécurité Informatique 47,Marie Sow,Programmation,9781000000047,2025,3,4,9.0,0,0,1
+19,20,20,2025-03-07,2025-04-02,,EN_RETARD,El Hadji Ngom,Professeur,user20@dit.sn,Cryptographie 20,Claire Mendy,Base de Données,9781000000020,2025,3,4,0.0,0,1,1
+648,209,49,2025-03-06,2025-03-13,,ACTIF,Abdoulaye Ba,Professeur,user209@dit.sn,Cryptographie 49,Fatima Diallo,Réseaux,9781000000049,2025,3,3,0.0,0,1,1
+36,37,37,2025-03-06,2025-03-25,2025-03-15,RETOURNE,Cheikh Camara,Etudiant,user37@dit.sn,Langage JavaScript 37,Sophie Ndiaye,Programmation,9781000000037,2025,3,3,9.0,0,0,1
+789,130,40,2025-03-05,2025-04-02,,EN_RETARD,Marième Thiam,Etudiant,user130@dit.sn,Développement Web Full Stack 40,Ibrahima Sarr,Base de Données,9781000000040,2025,3,2,0.0,0,0,1
+616,177,17,2025-03-04,2025-03-27,2025-03-16,RETOURNE,Magatte Camara,Personnel,user177@dit.sn,Spring Boot 17,Marie Sow,Programmation,9781000000017,2025,3,1,12.0,0,2,1
+868,209,119,2025-03-04,2025-03-15,,ACTIF,Abdoulaye Ba,Professeur,user209@dit.sn,Analyse Financière 2024,Michael Porter,Gestion,9783000000019,2025,3,1,0.0,0,1,1
+624,185,25,2025-03-03,2025-03-10,2025-03-06,RETOURNE,Ibrahima Diallo,Professeur,user185@dit.sn,Google Cloud 25,Ibrahima Sarr,Base de Données,9781000000025,2025,3,0,3.0,0,1,1
+696,37,97,2025-03-03,2025-03-10,2025-03-06,RETOURNE,Cheikh Camara,Etudiant,user37@dit.sn,Algèbre Linéaire - Tome 3,Alan Turing,Chimie,9792000000047,2025,3,0,3.0,0,0,1
+448,9,149,2025-03-03,2025-03-26,,ACTIF,Papa Ba,Personnel,user9@dit.sn,Droit du Travail 2024,Michael Porter,Gestion,9783000000049,2025,3,0,0.0,0,2,1
+894,15,145,2025-03-03,2025-03-16,2025-03-09,RETOURNE,Awa Sy,Personnel,user15@dit.sn,Gestion de Projet 2020,Henry Mintzberg,Droit,9783000000045,2025,3,0,6.0,0,2,1
+751,92,2,2025-03-02,2025-03-16,2025-03-10,RETOURNE,Fatou Faye,Professeur,user92@dit.sn,Structures de Données 2,Marie Sow,Programmation,9781000000002,2025,3,6,8.0,0,1,1
+215,216,66,2025-02-27,2025-03-29,2025-03-16,RETOURNE,Ndeye Kane,Personnel,user216@dit.sn,Calcul Différentiel - Tome 2,Isaac Newton,Biologie,9792000000016,2025,2,3,17.0,0,2,1
+583,144,134,2025-02-26,2025-03-12,2025-03-06,RETOURNE,Mame Diarra Sarr,Personnel,user144@dit.sn,Droit des Affaires 2019,Jim Collins,Économie,9783000000034,2025,2,2,8.0,0,2,1
+605,166,6,2025-02-26,2025-03-10,2025-03-06,RETOURNE,Modou Mendy,Etudiant,user166@dit.sn,Langage Java 6,David Diop,Informatique,9781000000006,2025,2,2,8.0,0,0,1
+892,13,143,2025-02-26,2025-03-09,2025-03-04,RETOURNE,Khardiata Seck,Etudiant,user13@dit.sn,Marketing Digital 2018,Michael Porter,Gestion,9783000000043,2025,2,2,6.0,0,0,1
+708,49,109,2025-02-26,2025-03-17,,ACTIF,Bineta Ba,Etudiant,user49@dit.sn,Microéconomie 2024,Henry Mintzberg,Droit,9783000000009,2025,2,2,0.0,0,0,1
+304,85,5,2025-02-25,2025-03-20,2025-03-09,RETOURNE,Demba Diallo,Etudiant,user85@dit.sn,Langage Python 5,Claire Mendy,Base de Données,9781000000005,2025,2,1,12.0,0,0,1
+29,30,30,2025-02-25,2025-03-09,,EN_RETARD,Marianne Thiam,Personnel,user30@dit.sn,Algorithmique Avancée 30,Papa Seck,Base de Données,9781000000030,2025,2,1,0.0,0,2,1
+104,105,105,2025-02-25,2025-03-12,2025-03-06,RETOURNE,Awa Diallo,Personnel,user105@dit.sn,Analyse Financière 2020,Simon Sinek,Finance,9783000000005,2025,2,1,9.0,0,2,1
+698,39,99,2025-02-24,2025-03-05,,ACTIF,Papa Mbaye,Personnel,user39@dit.sn,Probabilités - Tome 5,Albert Einstein,Mathématiques,9792000000049,2025,2,0,0.0,0,2,1
+186,187,37,2025-02-23,2025-03-20,2025-03-07,RETOURNE,Cheikh Diouf,Etudiant,user187@dit.sn,Langage JavaScript 37,Sophie Ndiaye,Programmation,9781000000037,2025,2,6,12.0,0,0,1
+45,46,46,2025-02-23,2025-03-23,2025-03-09,RETOURNE,Modou Mendy,Etudiant,user46@dit.sn,Spring Boot 46,Jean Dupont,Informatique,9781000000046,2025,2,6,14.0,0,0,1
+887,8,138,2025-02-23,2025-03-25,,ACTIF,Oumy Gueye,Professeur,user8@dit.sn,Macroéconomie 2023,Philip Kotler,Marketing,9783000000038,2025,2,6,0.0,0,1,1
+568,129,119,2025-02-21,2025-03-16,,ACTIF,Papa Ba,Personnel,user129@dit.sn,Analyse Financière 2024,Michael Porter,Gestion,9783000000019,2025,2,4,0.0,0,2,1
+731,72,132,2025-02-21,2025-03-11,2025-03-04,RETOURNE,Moussa Faye,Personnel,user72@dit.sn,Comptabilité Financière 2017,Philip Kotler,Marketing,9783000000032,2025,2,4,11.0,0,2,1
+717,58,118,2025-02-20,2025-03-20,,ACTIF,Coumba Touré,Etudiant,user58@dit.sn,Comptabilité Financière 2023,Peter Drucker,RH,9783000000018,2025,2,3,0.0,0,0,1
+949,70,50,2025-02-20,2025-03-12,,EN_RETARD,Marième Thiam,Etudiant,user70@dit.sn,Blockchain 50,Claire Mendy,Base de Données,9781000000050,2025,2,3,0.0,0,0,1
+292,73,143,2025-02-18,2025-03-01,2025-02-24,RETOURNE,Khardiata Seck,Etudiant,user73@dit.sn,Marketing Digital 2018,Michael Porter,Gestion,9783000000043,2025,2,1,6.0,0,0,1
+468,29,19,2025-02-17,2025-03-08,,ACTIF,Abdoulaye Ba,Professeur,user29@dit.sn,Cybersécurité 19,Fatima Diallo,Réseaux,9781000000019,2025,2,0,0.0,0,1,1
+859,200,110,2025-02-17,2025-03-15,,EN_RETARD,El Hadji Ngom,Professeur,user200@dit.sn,Macroéconomie 2015,Jim Collins,Économie,9783000000010,2025,2,0,0.0,0,1,1
+735,76,136,2025-02-16,2025-03-10,2025-02-27,RETOURNE,Modou Kane,Etudiant,user76@dit.sn,Économie Internationale 2021,Peter Drucker,RH,9783000000036,2025,2,6,11.0,0,0,1
+885,6,136,2025-02-16,2025-03-16,2025-03-02,RETOURNE,Ndeye Mendy,Personnel,user6@dit.sn,Économie Internationale 2021,Peter Drucker,RH,9783000000036,2025,2,6,14.0,0,2,1
+693,34,94,2025-02-16,2025-03-16,2025-03-02,RETOURNE,Aissatou Ly,Etudiant,user34@dit.sn,Écologie - Tome 5,Isaac Newton,Biologie,9792000000044,2025,2,6,14.0,0,0,1
+782,123,33,2025-02-13,2025-03-06,2025-02-25,RETOURNE,Mamadou Fall,Personnel,user123@dit.sn,Programmation Orientée Objet 33,Amadou Diop,Intelligence Artificielle,9781000000033,2025,2,3,12.0,0,2,1
+21,22,22,2025-02-13,2025-03-13,2025-02-27,RETOURNE,Maimouna Ndiaye,Etudiant,user22@dit.sn,Cloud Computing 22,Sophie Ndiaye,Programmation,9781000000022,2025,2,3,14.0,0,0,1
+691,32,92,2025-02-12,2025-03-10,2025-02-26,RETOURNE,Fatou Faye,Professeur,user32@dit.sn,Génétique - Tome 3,Albert Einstein,Physique,9792000000042,2025,2,2,14.0,0,1,1
+44,45,45,2025-02-11,2025-03-10,2025-02-26,RETOURNE,Awa Diallo,Personnel,user45@dit.sn,Django 45,Papa Seck,Base de Données,9781000000045,2025,2,1,15.0,0,2,1
+758,99,9,2025-02-09,2025-03-02,,ACTIF,Papa Mbaye,Personnel,user99@dit.sn,Langage Go 9,Aissatou Ba,Réseaux,9781000000009,2025,2,6,0.0,0,2,1
+787,128,38,2025-02-08,2025-03-06,,ACTIF,Oumy Gueye,Professeur,user128@dit.sn,Langage Go 38,Mamadou Fall,Intelligence Artificielle,9781000000038,2025,2,5,0.0,0,1,1
+825,166,76,2025-02-07,2025-02-23,2025-02-15,RETOURNE,Modou Mendy,Etudiant,user166@dit.sn,Biochimie - Tome 2,Alan Turing,Physique,9792000000026,2025,2,4,8.0,0,0,1
+804,145,55,2025-02-07,2025-02-26,2025-02-16,RETOURNE,Demba Diallo,Etudiant,user145@dit.sn,Analyse Numérique - Tome 1,Alan Turing,Mathématiques,9792000000005,2025,2,4,9.0,0,0,1
+596,157,147,2025-02-06,2025-03-05,2025-02-21,RETOURNE,Cheikh Camara,Etudiant,user157@dit.sn,Analyse Financière 2022,Simon Sinek,Finance,9783000000047,2025,2,3,15.0,0,0,1
+38,39,39,2025-02-02,2025-02-23,,ACTIF,Papa Mbaye,Personnel,user39@dit.sn,Langage Rust 39,Aissatou Ba,Réseaux,9781000000039,2025,2,6,0.0,0,2,1
+507,68,58,2025-02-01,2025-02-11,,ACTIF,Oumy Gueye,Professeur,user68@dit.sn,Thermodynamique - Tome 4,Marie Curie,Biologie,9792000000008,2025,2,5,0.0,0,1,1
+706,47,107,2025-01-29,2025-02-15,2025-02-07,RETOURNE,Rokhaya Diouf,Professeur,user47@dit.sn,Droit du Travail 2022,Michael Porter,Gestion,9783000000007,2025,1,2,9.0,0,1,1
+300,81,1,2025-01-28,2025-02-16,2025-02-06,RETOURNE,Adama Diop,Personnel,user81@dit.sn,Algorithmique Avancée 1,Jean Dupont,Informatique,9781000000001,2025,1,1,9.0,0,2,1
+945,66,46,2025-01-26,2025-02-11,2025-02-03,RETOURNE,Ndeye Mendy,Personnel,user66@dit.sn,Spring Boot 46,Jean Dupont,Informatique,9781000000046,2025,1,6,8.0,0,2,1
+599,160,150,2025-01-26,2025-02-25,,EN_RETARD,Marième Ngom,Etudiant,user160@dit.sn,Économie Internationale 2015,Philip Kotler,Marketing,9783000000050,2025,1,6,0.0,0,0,1
+760,101,11,2025-01-26,2025-02-18,2025-02-07,RETOURNE,Souleymane Diop,Professeur,user101@dit.sn,Développement Web Full Stack 11,Lucien Mendy,Informatique,9781000000011,2025,1,6,12.0,0,1,1
+452,13,3,2025-01-24,2025-02-20,2025-02-08,RETOURNE,Khardiata Seck,Etudiant,user13@dit.sn,Complexité Algorithmique 3,Amadou Diop,Intelligence Artificielle,9781000000003,2025,1,4,15.0,0,0,1
+567,128,118,2025-01-22,2025-02-13,,ACTIF,Oumy Gueye,Professeur,user128@dit.sn,Comptabilité Financière 2023,Peter Drucker,RH,9783000000018,2025,1,2,0.0,0,1,1
+59,60,60,2025-01-22,2025-02-09,,EN_RETARD,Marianne Ngom,Personnel,user60@dit.sn,Relativité Générale - Tome 1,Stephen Hawking,Physique,9792000000010,2025,1,2,0.0,0,2,1
+7,8,8,2025-01-21,2025-02-04,,ACTIF,Oumy Gueye,Professeur,user8@dit.sn,Langage JavaScript 8,Mamadou Fall,Intelligence Artificielle,9781000000008,2025,1,1,0.0,0,1,1
+188,189,39,2025-01-20,2025-02-16,,ACTIF,Papa Ba,Personnel,user189@dit.sn,Langage Rust 39,Aissatou Ba,Réseaux,9781000000039,2025,1,0,0.0,0,2,1
+950,71,51,2025-01-18,2025-02-08,2025-01-30,RETOURNE,Souleymane Sow,Professeur,user71@dit.sn,Calcul Différentiel - Tome 2,Marie Curie,Mathématiques,9792000000001,2025,1,5,12.0,0,1,1
+932,53,33,2025-01-18,2025-02-14,2025-02-02,RETOURNE,Ousmane Seck,Professeur,user53@dit.sn,Programmation Orientée Objet 33,Amadou Diop,Intelligence Artificielle,9781000000033,2025,1,5,15.0,0,1,1
+446,7,147,2025-01-18,2025-02-08,2025-01-30,RETOURNE,Cheikh Diouf,Etudiant,user7@dit.sn,Analyse Financière 2022,Simon Sinek,Finance,9783000000047,2025,1,5,12.0,0,0,1
+528,89,79,2025-01-13,2025-01-20,,ACTIF,Abdoulaye Ba,Professeur,user89@dit.sn,Écologie - Tome 5,Marie Curie,Mathématiques,9792000000029,2025,1,0,0.0,0,1,1
+476,37,27,2025-01-13,2025-02-09,2025-01-28,RETOURNE,Cheikh Camara,Etudiant,user37@dit.sn,CI/CD 27,Oumy Gueye,Programmation,9781000000027,2025,1,0,15.0,0,0,1
+543,104,94,2025-01-12,2025-02-03,2025-01-23,RETOURNE,Babacar Sarr,Professeur,user104@dit.sn,Écologie - Tome 5,Isaac Newton,Biologie,9792000000044,2025,1,6,11.0,0,1,1
+767,108,18,2025-01-11,2025-02-10,,ACTIF,Mouhamed Gueye,Personnel,user108@dit.sn,Sécurité Informatique 18,Amadou Diop,Intelligence Artificielle,9781000000018,2025,1,5,0.0,0,2,1
+144,145,145,2025-01-09,2025-01-16,2025-01-12,RETOURNE,Demba Diallo,Etudiant,user145@dit.sn,Gestion de Projet 2020,Henry Mintzberg,Droit,9783000000045,2025,1,3,3.0,0,0,1
+194,195,45,2025-01-07,2025-01-16,2025-01-13,RETOURNE,Awa Sy,Personnel,user195@dit.sn,Django 45,Papa Seck,Base de Données,9781000000045,2025,1,1,6.0,0,2,1
+14,15,15,2025-01-07,2025-01-28,2025-01-19,RETOURNE,Awa Sy,Personnel,user15@dit.sn,Node.js 15,Papa Seck,Base de Données,9781000000015,2025,1,1,12.0,0,2,1
+941,62,42,2025-01-07,2025-01-19,2025-01-15,RETOURNE,Fatou Ndiaye,Professeur,user62@dit.sn,Angular 42,Oumy Gueye,Programmation,9781000000042,2025,1,1,8.0,0,1,1
+762,103,13,2025-01-06,2025-01-31,2025-01-18,RETOURNE,Khardiata Fall,Etudiant,user103@dit.sn,Angular 13,Cheikh Diouf,Intelligence Artificielle,9781000000013,2025,1,0,12.0,0,0,1
+163,164,14,2025-01-04,2025-01-30,2025-01-18,RETOURNE,Babacar Sarr,Professeur,user164@dit.sn,Vue.js 14,Ndeye Thiam,Réseaux,9781000000014,2025,1,5,14.0,0,1,1
+611,172,12,2025-01-04,2025-01-22,2025-01-15,RETOURNE,Maimouna Faye,Etudiant,user172@dit.sn,React.js 12,Oumy Gueye,Programmation,9781000000012,2025,1,5,11.0,0,0,1
+151,152,2,2025-01-03,2025-01-17,2025-01-11,RETOURNE,Fatou Faye,Professeur,user152@dit.sn,Structures de Données 2,Marie Sow,Programmation,9781000000002,2025,1,4,8.0,0,1,1
+160,161,11,2025-01-02,2025-01-25,2025-01-14,RETOURNE,Souleymane Diop,Professeur,user161@dit.sn,Développement Web Full Stack 11,Lucien Mendy,Informatique,9781000000011,2025,1,3,12.0,0,1,1
+178,179,29,2025-01-01,2025-01-18,,ACTIF,Abdoulaye Mbaye,Professeur,user179@dit.sn,Kubernetes 29,Ndeye Thiam,Réseaux,9781000000029,2025,1,2,0.0,0,1,1
+687,28,88,2025-01-01,2025-01-23,,ACTIF,Coumba Gueye,Etudiant,user28@dit.sn,Thermodynamique - Tome 4,Stephen Hawking,Physique,9792000000038,2025,1,2,0.0,0,0,1
+749,90,150,2024-12-30,2025-01-11,,EN_RETARD,Marianne Thiam,Personnel,user90@dit.sn,Économie Internationale 2015,Philip Kotler,Marketing,9783000000050,2024,12,0,0.0,0,2,1
+421,202,122,2024-12-30,2025-01-19,2025-01-10,RETOURNE,Maimouna Ndiaye,Etudiant,user202@dit.sn,Économie Internationale 2017,Jim Collins,Économie,9783000000022,2024,12,0,11.0,0,0,1
+270,51,121,2024-12-30,2025-01-12,2025-01-05,RETOURNE,Adama Sow,Personnel,user51@dit.sn,Droit du Travail 2016,Henry Mintzberg,Droit,9783000000021,2024,12,0,6.0,0,2,1
+170,171,21,2024-12-28,2025-01-06,2025-01-03,RETOURNE,Adama Sow,Personnel,user171@dit.sn,Blockchain 21,David Diop,Informatique,9781000000021,2024,12,5,6.0,0,2,1
+752,93,3,2024-12-24,2025-01-08,2025-01-02,RETOURNE,Mamadou Seck,Personnel,user93@dit.sn,Complexité Algorithmique 3,Amadou Diop,Intelligence Artificielle,9781000000003,2024,12,1,9.0,0,2,1
+889,10,140,2024-12-24,2025-01-01,,EN_RETARD,Marième Thiam,Etudiant,user10@dit.sn,Management des Ressources Humaines 2015,Jim Collins,Économie,9783000000040,2024,12,1,0.0,0,0,1
+723,64,124,2024-12-24,2025-01-03,2024-12-29,RETOURNE,Aissatou Sarr,Etudiant,user64@dit.sn,Macroéconomie 2019,Peter Drucker,RH,9783000000024,2024,12,1,5.0,0,0,1
+491,52,42,2024-12-23,2025-01-10,2025-01-03,RETOURNE,Maimouna Faye,Etudiant,user52@dit.sn,Angular 42,Oumy Gueye,Programmation,9781000000042,2024,12,0,11.0,0,0,1
+96,97,97,2024-12-22,2024-12-29,2024-12-25,RETOURNE,Cheikh Camara,Etudiant,user97@dit.sn,Algèbre Linéaire - Tome 3,Alan Turing,Chimie,9792000000047,2024,12,6,3.0,0,0,1
+442,3,143,2024-12-21,2025-01-07,2024-12-30,RETOURNE,Mamadou Fall,Personnel,user3@dit.sn,Marketing Digital 2018,Michael Porter,Gestion,9783000000043,2024,12,5,9.0,0,2,1
+25,26,26,2024-12-21,2024-12-29,2024-12-26,RETOURNE,Sokhna Mendy,Professeur,user26@dit.sn,DevOps 26,Lucien Mendy,Informatique,9781000000026,2024,12,5,5.0,0,1,1
+78,79,79,2024-12-20,2025-01-02,,ACTIF,Bineta Mbaye,Etudiant,user79@dit.sn,Écologie - Tome 5,Marie Curie,Mathématiques,9792000000029,2024,12,4,0.0,0,0,1
+581,142,132,2024-12-19,2024-12-31,2024-12-27,RETOURNE,Maimouna Ndiaye,Etudiant,user142@dit.sn,Comptabilité Financière 2017,Philip Kotler,Marketing,9783000000032,2024,12,3,8.0,0,0,1
+790,131,41,2024-12-19,2025-01-17,2025-01-03,RETOURNE,Souleymane Sow,Professeur,user131@dit.sn,React.js 41,Lucien Mendy,Informatique,9781000000041,2024,12,3,15.0,0,1,1
+27,28,28,2024-12-19,2024-12-29,,ACTIF,Coumba Gueye,Etudiant,user28@dit.sn,Docker 28,Cheikh Diouf,Intelligence Artificielle,9781000000028,2024,12,3,0.0,0,0,1
+417,198,118,2024-12-18,2025-01-03,,ACTIF,Mouhamed Touré,Personnel,user198@dit.sn,Comptabilité Financière 2023,Peter Drucker,RH,9783000000018,2024,12,2,0.0,0,2,1
+672,13,73,2024-12-17,2024-12-24,2024-12-20,RETOURNE,Khardiata Seck,Etudiant,user13@dit.sn,Thermodynamique - Tome 4,Isaac Newton,Chimie,9792000000023,2024,12,1,3.0,0,0,1
+734,75,135,2024-12-17,2025-01-07,2024-12-29,RETOURNE,Awa Sy,Personnel,user75@dit.sn,Droit du Travail 2020,Simon Sinek,Finance,9783000000035,2024,12,1,12.0,0,2,1
+654,215,55,2024-12-17,2024-12-30,2024-12-23,RETOURNE,Ibrahima Sy,Professeur,user215@dit.sn,Analyse Numérique - Tome 1,Alan Turing,Mathématiques,9792000000005,2024,12,1,6.0,0,1,1
+455,16,6,2024-12-17,2025-01-16,2025-01-03,RETOURNE,Modou Kane,Etudiant,user16@dit.sn,Langage Java 6,David Diop,Informatique,9781000000006,2024,12,1,17.0,0,0,1
+570,131,121,2024-12-16,2025-01-10,2024-12-28,RETOURNE,Souleymane Sow,Professeur,user131@dit.sn,Droit du Travail 2016,Henry Mintzberg,Droit,9783000000021,2024,12,0,12.0,0,1,1
+396,177,97,2024-12-16,2025-01-04,2024-12-25,RETOURNE,Magatte Camara,Personnel,user177@dit.sn,Algèbre Linéaire - Tome 3,Alan Turing,Chimie,9792000000047,2024,12,0,9.0,0,2,1
+469,30,20,2024-12-15,2025-01-04,,EN_RETARD,Marianne Thiam,Personnel,user30@dit.sn,Cryptographie 20,Claire Mendy,Base de Données,9781000000020,2024,12,6,0.0,0,2,1
+306,87,7,2024-12-14,2025-01-08,2024-12-26,RETOURNE,Magatte Diouf,Personnel,user87@dit.sn,Langage C++ 7,Sophie Ndiaye,Programmation,9781000000007,2024,12,5,12.0,0,2,1
+105,106,106,2024-12-14,2024-12-30,2024-12-22,RETOURNE,Modou Mendy,Etudiant,user106@dit.sn,Droit des Affaires 2021,Peter Drucker,RH,9783000000006,2024,12,5,8.0,0,0,1
+609,170,10,2024-12-12,2024-12-28,,EN_RETARD,El Hadji Thiam,Professeur,user170@dit.sn,Langage Rust 10,Ibrahima Sarr,Base de Données,9781000000010,2024,12,3,0.0,0,1,1
+701,42,102,2024-12-11,2024-12-23,2024-12-19,RETOURNE,Moussa Ndiaye,Personnel,user42@dit.sn,Stratégie d'Entreprise 2017,Philip Kotler,Marketing,9783000000002,2024,12,2,8.0,0,2,1
+293,74,144,2024-12-10,2024-12-22,2024-12-18,RETOURNE,Babacar Ly,Professeur,user74@dit.sn,Stratégie d'Entreprise 2019,Philip Kotler,Marketing,9783000000044,2024,12,1,8.0,0,1,1
+449,10,150,2024-12-09,2025-01-02,,EN_RETARD,Marième Thiam,Etudiant,user10@dit.sn,Économie Internationale 2015,Philip Kotler,Marketing,9783000000050,2024,12,0,0.0,0,0,1
+375,156,76,2024-12-09,2024-12-31,2024-12-20,RETOURNE,Ndeye Kane,Personnel,user156@dit.sn,Biochimie - Tome 2,Alan Turing,Physique,9792000000026,2024,12,0,11.0,0,2,1
+746,87,147,2024-12-08,2024-12-17,2024-12-14,RETOURNE,Magatte Diouf,Personnel,user87@dit.sn,Analyse Financière 2022,Simon Sinek,Finance,9783000000047,2024,12,6,6.0,0,2,1
+94,95,95,2024-12-06,2025-01-04,2024-12-21,RETOURNE,Ibrahima Sy,Professeur,user95@dit.sn,Biologie Moléculaire - Tome 1,Stephen Hawking,Mathématiques,9792000000045,2024,12,4,15.0,0,1,1
+137,138,138,2024-12-06,2024-12-30,,ACTIF,Mouhamed Touré,Personnel,user138@dit.sn,Macroéconomie 2023,Philip Kotler,Marketing,9783000000038,2024,12,4,0.0,0,2,1
+502,63,53,2024-12-05,2025-01-03,2024-12-20,RETOURNE,Mamadou Fall,Personnel,user63@dit.sn,Statistiques - Tome 4,Stephen Hawking,Chimie,9792000000003,2024,12,3,15.0,0,2,1
+839,180,90,2024-12-04,2025-01-03,,EN_RETARD,Marianne Ngom,Personnel,user180@dit.sn,Relativité Générale - Tome 1,Alan Turing,Biologie,9792000000040,2024,12,2,0.0,0,2,1
+359,140,60,2024-12-03,2025-01-02,,EN_RETARD,El Hadji Ngom,Professeur,user140@dit.sn,Relativité Générale - Tome 1,Stephen Hawking,Physique,9792000000010,2024,12,1,0.0,0,1,1
+283,64,134,2024-12-02,2024-12-28,2024-12-16,RETOURNE,Aissatou Sarr,Etudiant,user64@dit.sn,Droit des Affaires 2019,Jim Collins,Économie,9783000000034,2024,12,0,14.0,0,0,1
+753,94,4,2024-12-02,2024-12-18,2024-12-10,RETOURNE,Aissatou Ly,Etudiant,user94@dit.sn,Programmation Orientée Objet 4,Fatima Diallo,Réseaux,9781000000004,2024,12,0,8.0,0,0,1
+606,167,7,2024-12-01,2024-12-14,2024-12-07,RETOURNE,Rokhaya Diouf,Professeur,user167@dit.sn,Langage C++ 7,Sophie Ndiaye,Programmation,9781000000007,2024,12,6,6.0,0,1,1
+291,72,142,2024-11-28,2024-12-08,2024-12-03,RETOURNE,Moussa Faye,Personnel,user72@dit.sn,Commerce International 2017,Peter Drucker,RH,9783000000042,2024,11,3,5.0,0,2,1
+464,25,15,2024-11-28,2024-12-13,2024-12-07,RETOURNE,Demba Diallo,Etudiant,user25@dit.sn,Node.js 15,Papa Seck,Base de Données,9781000000015,2024,11,3,9.0,0,0,1
+875,216,126,2024-11-28,2024-12-16,2024-12-09,RETOURNE,Ndeye Kane,Personnel,user216@dit.sn,Management des Ressources Humaines 2021,Philip Kotler,Marketing,9783000000026,2024,11,3,11.0,0,2,1
+56,57,57,2024-11-27,2024-12-12,2024-12-06,RETOURNE,Magatte Camara,Personnel,user57@dit.sn,Mécanique Classique - Tome 3,Albert Einstein,Chimie,9792000000007,2024,11,2,9.0,0,2,1
+288,69,139,2024-11-27,2024-12-04,,ACTIF,Papa Ba,Personnel,user69@dit.sn,Leadership 2024,Henry Mintzberg,Droit,9783000000039,2024,11,2,0.0,0,2,1
+736,77,137,2024-11-26,2024-12-19,2024-12-08,RETOURNE,Rokhaya Camara,Professeur,user77@dit.sn,Microéconomie 2022,Michael Porter,Gestion,9783000000037,2024,11,1,12.0,0,1,1
+658,219,59,2024-11-26,2024-12-13,,ACTIF,Papa Mbaye,Personnel,user219@dit.sn,Électromagnétisme - Tome 5,Isaac Newton,Mathématiques,9792000000009,2024,11,1,0.0,0,2,1
+272,53,123,2024-11-25,2024-12-10,2024-12-04,RETOURNE,Ousmane Seck,Professeur,user53@dit.sn,Microéconomie 2018,Simon Sinek,Finance,9783000000023,2024,11,0,9.0,0,1,1
+184,185,35,2024-11-24,2024-12-17,2024-12-06,RETOURNE,Ibrahima Diallo,Professeur,user185@dit.sn,Langage Java 35,Claire Mendy,Base de Données,9781000000035,2024,11,6,12.0,0,1,1
+411,192,112,2024-11-20,2024-11-30,2024-11-25,RETOURNE,Moussa Faye,Personnel,user192@dit.sn,Management des Ressources Humaines 2017,Peter Drucker,RH,9783000000012,2024,11,2,5.0,0,2,1
+83,84,84,2024-11-19,2024-12-07,2024-11-30,RETOURNE,Mame Diarra Sarr,Personnel,user84@dit.sn,Probabilités - Tome 5,Leonardo Fibonacci,Physique,9792000000034,2024,11,1,11.0,0,2,1
+716,57,117,2024-11-19,2024-12-16,2024-12-04,RETOURNE,Magatte Camara,Personnel,user57@dit.sn,Gestion de Projet 2022,Simon Sinek,Finance,9783000000017,2024,11,1,15.0,0,2,1
+542,103,93,2024-11-18,2024-12-09,2024-11-30,RETOURNE,Khardiata Fall,Etudiant,user103@dit.sn,Neurosciences - Tome 4,Marie Curie,Chimie,9792000000043,2024,11,0,12.0,0,0,1
+167,168,18,2024-11-18,2024-12-18,,ACTIF,Mouhamed Gueye,Personnel,user168@dit.sn,Sécurité Informatique 18,Amadou Diop,Intelligence Artificielle,9781000000018,2024,11,0,0.0,0,2,1
+739,80,140,2024-11-16,2024-12-12,,EN_RETARD,El Hadji Ngom,Professeur,user80@dit.sn,Management des Ressources Humaines 2015,Jim Collins,Économie,9783000000040,2024,11,5,0.0,0,1,1
+81,82,82,2024-11-15,2024-12-01,2024-11-23,RETOURNE,Maimouna Ndiaye,Etudiant,user82@dit.sn,Algèbre Linéaire - Tome 3,Richard Feynman,Biologie,9792000000032,2024,11,4,8.0,0,0,1
+54,55,55,2024-11-15,2024-11-28,2024-11-21,RETOURNE,Demba Sy,Etudiant,user55@dit.sn,Analyse Numérique - Tome 1,Alan Turing,Mathématiques,9792000000005,2024,11,4,6.0,0,0,1
+679,20,80,2024-11-15,2024-11-29,,EN_RETARD,El Hadji Ngom,Professeur,user20@dit.sn,Biologie Moléculaire - Tome 1,Isaac Newton,Physique,9792000000030,2024,11,4,0.0,0,1,1
+678,19,79,2024-11-14,2024-11-27,,ACTIF,Bineta Mbaye,Etudiant,user19@dit.sn,Écologie - Tome 5,Marie Curie,Mathématiques,9792000000029,2024,11,3,0.0,0,0,1
+205,206,56,2024-11-14,2024-12-04,2024-11-25,RETOURNE,Sokhna Mendy,Professeur,user206@dit.sn,Physique Quantique - Tome 2,Leonardo Fibonacci,Physique,9792000000006,2024,11,3,11.0,0,1,1
+627,188,28,2024-11-12,2024-11-22,,ACTIF,Oumy Gueye,Professeur,user188@dit.sn,Docker 28,Cheikh Diouf,Intelligence Artificielle,9781000000028,2024,11,1,0.0,0,1,1
+387,168,88,2024-11-11,2024-11-21,,ACTIF,Mouhamed Gueye,Personnel,user168@dit.sn,Thermodynamique - Tome 4,Stephen Hawking,Physique,9792000000038,2024,11,0,0.0,0,2,1
+303,84,4,2024-11-10,2024-12-02,2024-11-21,RETOURNE,Mame Diarra Sarr,Personnel,user84@dit.sn,Programmation Orientée Objet 4,Fatima Diallo,Réseaux,9781000000004,2024,11,6,11.0,0,2,1
+338,119,39,2024-11-08,2024-11-17,,ACTIF,Abdoulaye Mbaye,Professeur,user119@dit.sn,Langage Rust 39,Aissatou Ba,Réseaux,9781000000039,2024,11,4,0.0,0,1,1
+376,157,77,2024-11-07,2024-11-30,2024-11-19,RETOURNE,Cheikh Camara,Etudiant,user157@dit.sn,Génétique - Tome 3,Leonardo Fibonacci,Chimie,9792000000027,2024,11,3,12.0,0,0,1
+730,71,131,2024-11-06,2024-11-23,2024-11-15,RETOURNE,Souleymane Sow,Professeur,user71@dit.sn,Gestion de Projet 2016,Michael Porter,Gestion,9783000000031,2024,11,2,9.0,0,1,1
+554,115,105,2024-11-06,2024-11-15,2024-11-12,RETOURNE,Demba Sy,Etudiant,user115@dit.sn,Analyse Financière 2020,Simon Sinek,Finance,9783000000005,2024,11,2,6.0,0,0,1
+895,16,146,2024-11-06,2024-11-20,2024-11-14,RETOURNE,Modou Kane,Etudiant,user16@dit.sn,Comptabilité Financière 2021,Jim Collins,Économie,9783000000046,2024,11,2,8.0,0,0,1
+441,2,142,2024-11-05,2024-11-21,2024-11-13,RETOURNE,Fatou Ndiaye,Professeur,user2@dit.sn,Commerce International 2017,Peter Drucker,RH,9783000000042,2024,11,1,8.0,0,1,1
+479,40,30,2024-11-05,2024-12-05,,EN_RETARD,Marième Ngom,Etudiant,user40@dit.sn,Algorithmique Avancée 30,Papa Seck,Base de Données,9781000000030,2024,11,1,0.0,0,0,1
+236,17,87,2024-11-05,2024-12-02,2024-11-20,RETOURNE,Rokhaya Camara,Professeur,user17@dit.sn,Mécanique Classique - Tome 3,Isaac Newton,Mathématiques,9792000000037,2024,11,1,15.0,0,1,1
+232,13,83,2024-11-04,2024-11-27,2024-11-16,RETOURNE,Khardiata Seck,Etudiant,user13@dit.sn,Statistiques - Tome 4,Alan Turing,Mathématiques,9792000000033,2024,11,0,12.0,0,0,1
+770,111,21,2024-11-04,2024-11-13,2024-11-10,RETOURNE,Adama Sow,Personnel,user111@dit.sn,Blockchain 21,David Diop,Informatique,9781000000021,2024,11,0,6.0,0,2,1
+636,197,37,2024-11-03,2024-11-22,2024-11-12,RETOURNE,Rokhaya Camara,Professeur,user197@dit.sn,Langage JavaScript 37,Sophie Ndiaye,Programmation,9781000000037,2024,11,6,9.0,0,1,1
+745,86,146,2024-11-03,2024-11-11,2024-11-08,RETOURNE,Sokhna Mendy,Professeur,user86@dit.sn,Comptabilité Financière 2021,Jim Collins,Économie,9783000000046,2024,11,6,5.0,0,1,1
+653,214,54,2024-11-03,2024-11-15,2024-11-11,RETOURNE,Aissatou Ly,Etudiant,user214@dit.sn,Probabilités - Tome 5,Richard Feynman,Biologie,9792000000004,2024,11,6,8.0,0,0,1
+874,215,125,2024-11-02,2024-11-19,2024-11-11,RETOURNE,Ibrahima Sy,Professeur,user215@dit.sn,Leadership 2020,Michael Porter,Gestion,9783000000025,2024,11,5,9.0,0,1,1
+118,119,119,2024-11-01,2024-11-30,,ACTIF,Abdoulaye Mbaye,Professeur,user119@dit.sn,Analyse Financière 2024,Michael Porter,Gestion,9783000000019,2024,11,4,0.0,0,1,1
+111,112,112,2024-10-30,2024-11-21,2024-11-10,RETOURNE,Maimouna Faye,Etudiant,user112@dit.sn,Management des Ressources Humaines 2017,Peter Drucker,RH,9783000000012,2024,10,2,11.0,0,0,1
+780,121,31,2024-10-30,2024-11-18,2024-11-08,RETOURNE,Amadou Diop,Etudiant,user121@dit.sn,Structures de Données 31,Jean Dupont,Informatique,9781000000031,2024,10,2,9.0,0,0,1
+130,131,131,2024-10-30,2024-11-16,2024-11-08,RETOURNE,Souleymane Sow,Professeur,user131@dit.sn,Gestion de Projet 2016,Michael Porter,Gestion,9783000000031,2024,10,2,9.0,0,1,1
+287,68,138,2024-10-29,2024-11-28,,ACTIF,Oumy Gueye,Professeur,user68@dit.sn,Macroéconomie 2023,Philip Kotler,Marketing,9783000000038,2024,10,1,0.0,0,1,1
+544,105,95,2024-10-29,2024-11-21,2024-11-10,RETOURNE,Awa Diallo,Personnel,user105@dit.sn,Biologie Moléculaire - Tome 1,Stephen Hawking,Mathématiques,9792000000045,2024,10,1,12.0,0,2,1
+110,111,111,2024-10-26,2024-11-16,2024-11-07,RETOURNE,Adama Sow,Personnel,user111@dit.sn,Leadership 2016,Simon Sinek,Finance,9783000000011,2024,10,5,12.0,0,2,1
+881,2,132,2024-10-26,2024-11-19,2024-11-09,RETOURNE,Fatou Ndiaye,Professeur,user2@dit.sn,Comptabilité Financière 2017,Philip Kotler,Marketing,9783000000032,2024,10,5,14.0,0,1,1
+850,191,101,2024-10-23,2024-11-09,2024-11-01,RETOURNE,Souleymane Sow,Professeur,user191@dit.sn,Marketing Digital 2016,Michael Porter,Gestion,9783000000001,2024,10,2,9.0,0,1,1
+426,207,127,2024-10-23,2024-11-17,2024-11-04,RETOURNE,Magatte Diouf,Personnel,user207@dit.sn,Négociation Commerciale 2022,Henry Mintzberg,Droit,9783000000027,2024,10,2,12.0,0,2,1
+485,46,36,2024-10-21,2024-11-02,2024-10-29,RETOURNE,Modou Mendy,Etudiant,user46@dit.sn,Langage C++ 36,David Diop,Informatique,9781000000036,2024,10,0,8.0,0,0,1
+176,177,27,2024-10-19,2024-11-03,2024-10-28,RETOURNE,Magatte Camara,Personnel,user177@dit.sn,CI/CD 27,Oumy Gueye,Programmation,9781000000027,2024,10,5,9.0,0,2,1
+233,14,84,2024-10-17,2024-11-10,2024-10-31,RETOURNE,Babacar Ly,Professeur,user14@dit.sn,Probabilités - Tome 5,Leonardo Fibonacci,Physique,9792000000034,2024,10,3,14.0,0,1,1
+675,16,76,2024-10-17,2024-10-27,2024-10-22,RETOURNE,Modou Kane,Etudiant,user16@dit.sn,Biochimie - Tome 2,Alan Turing,Physique,9792000000026,2024,10,3,5.0,0,0,1
+348,129,49,2024-10-16,2024-11-04,,ACTIF,Papa Ba,Personnel,user129@dit.sn,Cryptographie 49,Fatima Diallo,Réseaux,9781000000049,2024,10,2,0.0,0,2,1
+226,7,77,2024-10-15,2024-11-01,2024-10-24,RETOURNE,Cheikh Diouf,Etudiant,user7@dit.sn,Génétique - Tome 3,Leonardo Fibonacci,Chimie,9792000000027,2024,10,1,9.0,0,0,1
+98,99,99,2024-10-11,2024-10-20,,ACTIF,Papa Mbaye,Personnel,user99@dit.sn,Probabilités - Tome 5,Albert Einstein,Mathématiques,9792000000049,2024,10,4,0.0,0,2,1
+483,44,34,2024-10-11,2024-10-21,2024-10-16,RETOURNE,Babacar Sarr,Professeur,user44@dit.sn,Langage Python 34,Fatima Diallo,Réseaux,9781000000034,2024,10,4,5.0,0,1,1
+51,52,52,2024-10-08,2024-10-18,2024-10-13,RETOURNE,Maimouna Faye,Etudiant,user52@dit.sn,Algèbre Linéaire - Tome 3,Isaac Newton,Physique,9792000000002,2024,10,1,5.0,0,0,1
+937,58,38,2024-10-08,2024-10-16,,ACTIF,Coumba Touré,Etudiant,user58@dit.sn,Langage Go 38,Mamadou Fall,Intelligence Artificielle,9781000000038,2024,10,1,0.0,0,0,1
+508,69,59,2024-10-08,2024-10-19,,ACTIF,Papa Ba,Personnel,user69@dit.sn,Électromagnétisme - Tome 5,Isaac Newton,Mathématiques,9792000000009,2024,10,1,0.0,0,2,1
+811,152,62,2024-10-07,2024-11-02,2024-10-21,RETOURNE,Fatou Faye,Professeur,user152@dit.sn,Génétique - Tome 3,Alan Turing,Biologie,9792000000012,2024,10,0,14.0,0,1,1
+618,179,19,2024-10-07,2024-11-01,,ACTIF,Abdoulaye Mbaye,Professeur,user179@dit.sn,Cybersécurité 19,Fatima Diallo,Réseaux,9781000000019,2024,10,0,0.0,0,1,1
+31,32,32,2024-10-04,2024-10-18,2024-10-12,RETOURNE,Fatou Faye,Professeur,user32@dit.sn,Complexité Algorithmique 32,Marie Sow,Programmation,9781000000032,2024,10,4,8.0,0,1,1
+439,220,140,2024-10-04,2024-10-18,,EN_RETARD,Marième Ngom,Etudiant,user220@dit.sn,Management des Ressources Humaines 2015,Jim Collins,Économie,9783000000040,2024,10,4,0.0,0,0,1
+76,77,77,2024-10-03,2024-10-14,2024-10-09,RETOURNE,Rokhaya Camara,Professeur,user77@dit.sn,Génétique - Tome 3,Leonardo Fibonacci,Chimie,9792000000027,2024,10,3,6.0,0,1,1
+100,101,101,2024-10-03,2024-10-14,2024-10-09,RETOURNE,Souleymane Diop,Professeur,user101@dit.sn,Marketing Digital 2016,Michael Porter,Gestion,9783000000001,2024,10,3,6.0,0,1,1
+832,173,83,2024-10-02,2024-10-25,2024-10-14,RETOURNE,Ousmane Seck,Professeur,user173@dit.sn,Statistiques - Tome 4,Alan Turing,Mathématiques,9792000000033,2024,10,2,12.0,0,1,1
+824,165,75,2024-10-01,2024-10-16,2024-10-10,RETOURNE,Awa Diallo,Personnel,user165@dit.sn,Relativité Générale - Tome 1,Richard Feynman,Mathématiques,9792000000025,2024,10,1,9.0,0,2,1
+146,147,147,2024-09-30,2024-10-09,2024-10-06,RETOURNE,Magatte Diouf,Personnel,user147@dit.sn,Analyse Financière 2022,Simon Sinek,Finance,9783000000047,2024,9,0,6.0,0,2,1
+117,118,118,2024-09-30,2024-10-28,,ACTIF,Coumba Touré,Etudiant,user118@dit.sn,Comptabilité Financière 2023,Peter Drucker,RH,9783000000018,2024,9,0,0.0,0,0,1
+555,116,106,2024-09-29,2024-10-09,2024-10-04,RETOURNE,Sokhna Kane,Professeur,user116@dit.sn,Droit des Affaires 2021,Peter Drucker,RH,9783000000006,2024,9,6,5.0,0,1,1
+367,148,68,2024-09-29,2024-10-13,,ACTIF,Coumba Gueye,Etudiant,user148@dit.sn,Statistiques - Tome 4,Richard Feynman,Physique,9792000000018,2024,9,6,0.0,0,0,1
+536,97,87,2024-09-27,2024-10-12,2024-10-06,RETOURNE,Cheikh Camara,Etudiant,user97@dit.sn,Mécanique Classique - Tome 3,Isaac Newton,Mathématiques,9792000000037,2024,9,4,9.0,0,0,1
+563,124,114,2024-09-26,2024-10-14,2024-10-07,RETOURNE,Aissatou Sarr,Etudiant,user124@dit.sn,Commerce International 2019,Philip Kotler,Marketing,9783000000014,2024,9,3,11.0,0,0,1
+343,124,44,2024-09-26,2024-10-10,2024-10-04,RETOURNE,Aissatou Sarr,Etudiant,user124@dit.sn,Node.js 44,Ndeye Thiam,Réseaux,9781000000044,2024,9,3,8.0,0,0,1
+766,107,17,2024-09-26,2024-10-25,2024-10-11,RETOURNE,Rokhaya Diouf,Professeur,user107@dit.sn,Spring Boot 17,Marie Sow,Programmation,9781000000017,2024,9,3,15.0,0,1,1
+63,64,64,2024-09-25,2024-10-17,2024-10-06,RETOURNE,Aissatou Sarr,Etudiant,user64@dit.sn,Écologie - Tome 5,Albert Einstein,Physique,9792000000014,2024,9,2,11.0,0,0,1
+330,111,31,2024-09-25,2024-10-20,2024-10-07,RETOURNE,Adama Sow,Personnel,user111@dit.sn,Structures de Données 31,Jean Dupont,Informatique,9781000000031,2024,9,2,12.0,0,2,1
+399,180,100,2024-09-23,2024-10-15,,EN_RETARD,Marianne Ngom,Personnel,user180@dit.sn,Analyse Numérique - Tome 1,Marie Curie,Physique,9792000000050,2024,9,0,0.0,0,2,1
+72,73,73,2024-09-23,2024-09-30,2024-09-26,RETOURNE,Khardiata Seck,Etudiant,user73@dit.sn,Thermodynamique - Tome 4,Isaac Newton,Chimie,9792000000023,2024,9,0,3.0,0,0,1
+748,89,149,2024-09-22,2024-10-03,,ACTIF,Abdoulaye Ba,Professeur,user89@dit.sn,Droit du Travail 2024,Michael Porter,Gestion,9783000000049,2024,9,6,0.0,0,1,1
+41,42,42,2024-09-22,2024-10-16,2024-10-06,RETOURNE,Moussa Ndiaye,Personnel,user42@dit.sn,Angular 42,Oumy Gueye,Programmation,9781000000042,2024,9,6,14.0,0,2,1
+574,135,125,2024-09-21,2024-10-20,2024-10-06,RETOURNE,Awa Sy,Personnel,user135@dit.sn,Leadership 2020,Michael Porter,Gestion,9783000000025,2024,9,5,15.0,0,2,1
+803,144,54,2024-09-20,2024-10-08,2024-10-01,RETOURNE,Mame Diarra Sarr,Personnel,user144@dit.sn,Probabilités - Tome 5,Richard Feynman,Biologie,9792000000004,2024,9,4,11.0,0,2,1
+833,174,84,2024-09-18,2024-10-12,2024-10-02,RETOURNE,Mame Diarra Ly,Personnel,user174@dit.sn,Probabilités - Tome 5,Leonardo Fibonacci,Physique,9792000000034,2024,9,2,14.0,0,2,1
+759,100,10,2024-09-17,2024-10-09,,EN_RETARD,Marième Ngom,Etudiant,user100@dit.sn,Langage Rust 10,Ibrahima Sarr,Base de Données,9781000000010,2024,9,1,0.0,0,0,1
+125,126,126,2024-09-15,2024-09-27,2024-09-23,RETOURNE,Ndeye Mendy,Personnel,user126@dit.sn,Management des Ressources Humaines 2021,Philip Kotler,Marketing,9783000000026,2024,9,6,8.0,0,2,1
+192,193,43,2024-09-15,2024-09-22,2024-09-18,RETOURNE,Khardiata Seck,Etudiant,user193@dit.sn,Vue.js 43,Cheikh Diouf,Intelligence Artificielle,9781000000043,2024,9,6,3.0,0,0,1
+13,14,14,2024-09-13,2024-10-03,2024-09-24,RETOURNE,Babacar Ly,Professeur,user14@dit.sn,Vue.js 14,Ndeye Thiam,Réseaux,9781000000014,2024,9,4,11.0,0,1,1
+640,201,41,2024-09-13,2024-10-06,2024-09-25,RETOURNE,Adama Diop,Personnel,user201@dit.sn,React.js 41,Lucien Mendy,Informatique,9781000000041,2024,9,4,12.0,0,2,1
+260,41,111,2024-09-12,2024-10-09,2024-09-27,RETOURNE,Souleymane Diop,Professeur,user41@dit.sn,Leadership 2016,Simon Sinek,Finance,9783000000011,2024,9,3,15.0,0,1,1
+10,11,11,2024-09-11,2024-09-28,2024-09-20,RETOURNE,Souleymane Sow,Professeur,user11@dit.sn,Développement Web Full Stack 11,Lucien Mendy,Informatique,9781000000011,2024,9,2,9.0,0,1,1
+323,104,24,2024-09-10,2024-09-28,2024-09-21,RETOURNE,Babacar Sarr,Professeur,user104@dit.sn,Azure 24,Aissatou Ba,Réseaux,9781000000024,2024,9,1,11.0,0,1,1
+604,165,5,2024-09-10,2024-09-21,2024-09-16,RETOURNE,Awa Diallo,Personnel,user165@dit.sn,Langage Python 5,Claire Mendy,Base de Données,9781000000005,2024,9,1,6.0,0,2,1
+216,217,67,2024-09-10,2024-09-17,2024-09-13,RETOURNE,Cheikh Camara,Etudiant,user217@dit.sn,Algèbre Linéaire - Tome 3,Stephen Hawking,Mathématiques,9792000000017,2024,9,1,3.0,0,0,1
+700,41,101,2024-09-10,2024-09-21,2024-09-16,RETOURNE,Souleymane Diop,Professeur,user41@dit.sn,Marketing Digital 2016,Michael Porter,Gestion,9783000000001,2024,9,1,6.0,0,1,1
+878,219,129,2024-09-09,2024-09-30,,ACTIF,Papa Mbaye,Personnel,user219@dit.sn,Marketing Digital 2024,Simon Sinek,Finance,9783000000029,2024,9,0,0.0,0,2,1
+221,2,72,2024-09-08,2024-09-20,2024-09-16,RETOURNE,Fatou Ndiaye,Professeur,user2@dit.sn,Mécanique Classique - Tome 3,Marie Curie,Physique,9792000000022,2024,9,6,8.0,0,1,1
+241,22,92,2024-09-07,2024-09-15,2024-09-12,RETOURNE,Maimouna Ndiaye,Etudiant,user22@dit.sn,Génétique - Tome 3,Albert Einstein,Physique,9792000000042,2024,9,5,5.0,0,0,1
+462,23,13,2024-09-07,2024-09-20,2024-09-13,RETOURNE,Ousmane Fall,Professeur,user23@dit.sn,Angular 13,Cheikh Diouf,Intelligence Artificielle,9781000000013,2024,9,5,6.0,0,1,1
+122,123,123,2024-09-07,2024-09-16,2024-09-13,RETOURNE,Mamadou Fall,Personnel,user123@dit.sn,Microéconomie 2018,Simon Sinek,Finance,9783000000023,2024,9,5,6.0,0,2,1
+848,189,99,2024-09-06,2024-09-21,,ACTIF,Papa Ba,Personnel,user189@dit.sn,Probabilités - Tome 5,Albert Einstein,Mathématiques,9792000000049,2024,9,4,0.0,0,2,1
+32,33,33,2024-09-06,2024-09-21,2024-09-15,RETOURNE,Mamadou Seck,Personnel,user33@dit.sn,Programmation Orientée Objet 33,Amadou Diop,Intelligence Artificielle,9781000000033,2024,9,4,9.0,0,2,1
+891,12,142,2024-09-05,2024-09-15,2024-09-10,RETOURNE,Moussa Faye,Personnel,user12@dit.sn,Commerce International 2017,Peter Drucker,RH,9783000000042,2024,9,3,5.0,0,2,1
+403,184,104,2024-09-05,2024-10-01,2024-09-19,RETOURNE,Aissatou Sarr,Etudiant,user184@dit.sn,Comptabilité Financière 2019,Jim Collins,Économie,9783000000004,2024,9,3,14.0,0,0,1
+865,206,116,2024-09-03,2024-09-11,2024-09-08,RETOURNE,Sokhna Mendy,Professeur,user206@dit.sn,Stratégie d'Entreprise 2021,Jim Collins,Économie,9783000000016,2024,9,1,5.0,0,1,1
+235,16,86,2024-09-03,2024-09-29,2024-09-17,RETOURNE,Modou Kane,Etudiant,user16@dit.sn,Physique Quantique - Tome 2,Marie Curie,Biologie,9792000000036,2024,9,1,14.0,0,0,1
+180,181,31,2024-09-01,2024-09-20,2024-09-10,RETOURNE,Amadou Diop,Etudiant,user181@dit.sn,Structures de Données 31,Jean Dupont,Informatique,9781000000031,2024,9,6,9.0,0,0,1
+908,29,9,2024-08-31,2024-09-27,,ACTIF,Abdoulaye Ba,Professeur,user29@dit.sn,Langage Go 9,Aissatou Ba,Réseaux,9781000000009,2024,8,5,0.0,0,1,1
+145,146,146,2024-08-30,2024-09-07,2024-09-04,RETOURNE,Sokhna Mendy,Professeur,user146@dit.sn,Comptabilité Financière 2021,Jim Collins,Économie,9783000000046,2024,8,4,5.0,0,1,1
+390,171,91,2024-08-30,2024-09-12,2024-09-05,RETOURNE,Adama Sow,Personnel,user171@dit.sn,Biochimie - Tome 2,Leonardo Fibonacci,Mathématiques,9792000000041,2024,8,4,6.0,0,2,1
+393,174,94,2024-08-29,2024-09-14,2024-09-06,RETOURNE,Mame Diarra Ly,Personnel,user174@dit.sn,Écologie - Tome 5,Isaac Newton,Biologie,9792000000044,2024,8,3,8.0,0,2,1
+310,91,11,2024-08-28,2024-09-26,2024-09-12,RETOURNE,Amadou Sow,Etudiant,user91@dit.sn,Développement Web Full Stack 11,Lucien Mendy,Informatique,9781000000011,2024,8,2,15.0,0,0,1
+360,141,61,2024-08-28,2024-09-04,2024-08-31,RETOURNE,Adama Diop,Personnel,user141@dit.sn,Biochimie - Tome 2,Richard Feynman,Chimie,9792000000011,2024,8,2,3.0,0,2,1
+849,190,100,2024-08-27,2024-09-12,,EN_RETARD,Marième Thiam,Etudiant,user190@dit.sn,Analyse Numérique - Tome 1,Marie Curie,Physique,9792000000050,2024,8,1,0.0,0,0,1
+545,106,96,2024-08-24,2024-09-17,2024-09-07,RETOURNE,Modou Mendy,Etudiant,user106@dit.sn,Calcul Différentiel - Tome 2,Richard Feynman,Physique,9792000000046,2024,8,5,14.0,0,0,1
+119,120,120,2024-08-24,2024-09-23,,EN_RETARD,Marianne Ngom,Personnel,user120@dit.sn,Droit des Affaires 2015,Philip Kotler,Marketing,9783000000020,2024,8,5,0.0,0,2,1
+942,63,43,2024-08-23,2024-09-05,2024-08-29,RETOURNE,Mamadou Fall,Personnel,user63@dit.sn,Vue.js 43,Cheikh Diouf,Intelligence Artificielle,9781000000043,2024,8,4,6.0,0,2,1
+490,51,41,2024-08-22,2024-09-08,2024-08-31,RETOURNE,Adama Sow,Personnel,user51@dit.sn,React.js 41,Lucien Mendy,Informatique,9781000000041,2024,8,3,9.0,0,2,1
+77,78,78,2024-08-20,2024-09-01,,ACTIF,Mouhamed Touré,Personnel,user78@dit.sn,Neurosciences - Tome 4,Albert Einstein,Biologie,9792000000028,2024,8,1,0.0,0,2,1
+747,88,148,2024-08-19,2024-08-29,,ACTIF,Coumba Gueye,Etudiant,user88@dit.sn,Droit des Affaires 2023,Peter Drucker,RH,9783000000048,2024,8,0,0.0,0,0,1
+705,46,106,2024-08-17,2024-09-02,2024-08-25,RETOURNE,Modou Mendy,Etudiant,user46@dit.sn,Droit des Affaires 2021,Peter Drucker,RH,9783000000006,2024,8,5,8.0,0,0,1
+810,151,61,2024-08-16,2024-09-10,2024-08-28,RETOURNE,Amadou Sow,Etudiant,user151@dit.sn,Biochimie - Tome 2,Richard Feynman,Chimie,9792000000011,2024,8,4,12.0,0,0,1
+326,107,27,2024-08-16,2024-09-06,2024-08-28,RETOURNE,Rokhaya Diouf,Professeur,user107@dit.sn,CI/CD 27,Oumy Gueye,Programmation,9781000000027,2024,8,4,12.0,0,1,1
+721,62,122,2024-08-15,2024-08-23,2024-08-20,RETOURNE,Fatou Ndiaye,Professeur,user62@dit.sn,Économie Internationale 2017,Jim Collins,Économie,9783000000022,2024,8,3,5.0,0,1,1
+645,206,46,2024-08-15,2024-09-12,2024-08-29,RETOURNE,Sokhna Mendy,Professeur,user206@dit.sn,Spring Boot 46,Jean Dupont,Informatique,9781000000046,2024,8,3,14.0,0,1,1
+351,132,52,2024-08-14,2024-09-05,2024-08-25,RETOURNE,Moussa Faye,Personnel,user132@dit.sn,Algèbre Linéaire - Tome 3,Isaac Newton,Physique,9792000000002,2024,8,2,11.0,0,2,1
+836,177,87,2024-08-14,2024-09-10,2024-08-29,RETOURNE,Magatte Camara,Personnel,user177@dit.sn,Mécanique Classique - Tome 3,Isaac Newton,Mathématiques,9792000000037,2024,8,2,15.0,0,2,1
+265,46,116,2024-08-14,2024-08-22,2024-08-19,RETOURNE,Modou Mendy,Etudiant,user46@dit.sn,Stratégie d'Entreprise 2021,Jim Collins,Économie,9783000000016,2024,8,2,5.0,0,0,1
+206,207,57,2024-08-13,2024-09-03,2024-08-25,RETOURNE,Magatte Diouf,Personnel,user207@dit.sn,Mécanique Classique - Tome 3,Albert Einstein,Chimie,9792000000007,2024,8,1,12.0,0,2,1
+506,67,57,2024-08-12,2024-08-21,2024-08-18,RETOURNE,Cheikh Diouf,Etudiant,user67@dit.sn,Mécanique Classique - Tome 3,Albert Einstein,Chimie,9792000000007,2024,8,0,6.0,0,0,1
+295,76,146,2024-08-12,2024-08-26,2024-08-20,RETOURNE,Modou Kane,Etudiant,user76@dit.sn,Comptabilité Financière 2021,Jim Collins,Économie,9783000000046,2024,8,0,8.0,0,0,1
+43,44,44,2024-08-11,2024-09-06,2024-08-25,RETOURNE,Babacar Sarr,Professeur,user44@dit.sn,Node.js 44,Ndeye Thiam,Réseaux,9781000000044,2024,8,6,14.0,0,1,1
+433,214,134,2024-08-11,2024-08-19,2024-08-16,RETOURNE,Aissatou Ly,Etudiant,user214@dit.sn,Droit des Affaires 2019,Jim Collins,Économie,9783000000034,2024,8,6,5.0,0,0,1
+451,12,2,2024-08-09,2024-09-04,2024-08-23,RETOURNE,Moussa Faye,Personnel,user12@dit.sn,Structures de Données 2,Marie Sow,Programmation,9781000000002,2024,8,4,14.0,0,2,1
+668,9,69,2024-08-06,2024-09-02,,ACTIF,Papa Ba,Personnel,user9@dit.sn,Probabilités - Tome 5,Alan Turing,Chimie,9792000000019,2024,8,1,0.0,0,2,1
+860,201,111,2024-08-04,2024-08-31,2024-08-19,RETOURNE,Adama Diop,Personnel,user201@dit.sn,Leadership 2016,Simon Sinek,Finance,9783000000011,2024,8,6,15.0,0,2,1
+349,130,50,2024-08-04,2024-08-24,,EN_RETARD,Marième Thiam,Etudiant,user130@dit.sn,Blockchain 50,Claire Mendy,Base de Données,9781000000050,2024,8,6,0.0,0,0,1
+266,47,117,2024-08-04,2024-08-13,2024-08-10,RETOURNE,Rokhaya Diouf,Professeur,user47@dit.sn,Gestion de Projet 2022,Simon Sinek,Finance,9783000000017,2024,8,6,6.0,0,1,1
+818,159,69,2024-08-04,2024-08-13,,ACTIF,Papa Mbaye,Personnel,user159@dit.sn,Probabilités - Tome 5,Alan Turing,Chimie,9792000000019,2024,8,6,0.0,0,2,1
+517,78,68,2024-08-03,2024-08-23,,ACTIF,Mouhamed Touré,Personnel,user78@dit.sn,Statistiques - Tome 4,Richard Feynman,Physique,9792000000018,2024,8,5,0.0,0,2,1
+16,17,17,2024-08-02,2024-08-25,2024-08-14,RETOURNE,Rokhaya Camara,Professeur,user17@dit.sn,Spring Boot 17,Marie Sow,Programmation,9781000000017,2024,8,4,12.0,0,1,1
+385,166,86,2024-08-02,2024-08-10,2024-08-07,RETOURNE,Modou Mendy,Etudiant,user166@dit.sn,Physique Quantique - Tome 2,Marie Curie,Biologie,9792000000036,2024,8,4,5.0,0,0,1
+243,24,94,2024-08-01,2024-08-11,2024-08-06,RETOURNE,Mame Diarra Sarr,Personnel,user24@dit.sn,Écologie - Tome 5,Isaac Newton,Biologie,9792000000044,2024,8,3,5.0,0,2,1
+286,67,137,2024-07-31,2024-08-29,2024-08-15,RETOURNE,Cheikh Diouf,Etudiant,user67@dit.sn,Microéconomie 2022,Michael Porter,Gestion,9783000000037,2024,7,2,15.0,0,0,1
+254,35,105,2024-07-31,2024-08-21,2024-08-12,RETOURNE,Ibrahima Sy,Professeur,user35@dit.sn,Analyse Financière 2020,Simon Sinek,Finance,9783000000005,2024,7,2,12.0,0,1,1
+244,25,95,2024-07-30,2024-08-10,2024-08-05,RETOURNE,Demba Diallo,Etudiant,user25@dit.sn,Biologie Moléculaire - Tome 1,Stephen Hawking,Mathématiques,9792000000045,2024,7,1,6.0,0,0,1
+921,42,22,2024-07-28,2024-08-13,2024-08-05,RETOURNE,Moussa Ndiaye,Personnel,user42@dit.sn,Cloud Computing 22,Sophie Ndiaye,Programmation,9781000000022,2024,7,6,8.0,0,2,1
+548,109,99,2024-07-28,2024-08-24,,ACTIF,Bineta Ba,Etudiant,user109@dit.sn,Probabilités - Tome 5,Albert Einstein,Mathématiques,9792000000049,2024,7,6,0.0,0,0,1
+659,220,60,2024-07-25,2024-08-12,,EN_RETARD,Marième Ngom,Etudiant,user220@dit.sn,Relativité Générale - Tome 1,Stephen Hawking,Physique,9792000000010,2024,7,3,0.0,0,0,1
+70,71,71,2024-07-25,2024-08-23,2024-08-09,RETOURNE,Souleymane Sow,Professeur,user71@dit.sn,Physique Quantique - Tome 2,Albert Einstein,Mathématiques,9792000000021,2024,7,3,15.0,0,1,1
+715,56,116,2024-07-23,2024-08-18,2024-08-06,RETOURNE,Sokhna Kane,Professeur,user56@dit.sn,Stratégie d'Entreprise 2021,Jim Collins,Économie,9783000000016,2024,7,1,14.0,0,1,1
+897,18,148,2024-07-22,2024-08-07,,ACTIF,Mouhamed Touré,Personnel,user18@dit.sn,Droit des Affaires 2023,Peter Drucker,RH,9783000000048,2024,7,0,0.0,0,2,1
+819,160,70,2024-07-22,2024-08-01,,EN_RETARD,Marième Ngom,Etudiant,user160@dit.sn,Analyse Numérique - Tome 1,Leonardo Fibonacci,Biologie,9792000000020,2024,7,0,0.0,0,0,1
+333,114,34,2024-07-22,2024-08-19,2024-08-05,RETOURNE,Mame Diarra Ly,Personnel,user114@dit.sn,Langage Python 34,Fatima Diallo,Réseaux,9781000000034,2024,7,0,14.0,0,2,1
+252,33,103,2024-07-22,2024-08-10,2024-07-31,RETOURNE,Mamadou Seck,Personnel,user33@dit.sn,Gestion de Projet 2018,Henry Mintzberg,Droit,9783000000003,2024,7,0,9.0,0,2,1
+67,68,68,2024-07-21,2024-08-16,,ACTIF,Oumy Gueye,Professeur,user68@dit.sn,Statistiques - Tome 4,Richard Feynman,Physique,9792000000018,2024,7,6,0.0,0,1,1
+123,124,124,2024-07-21,2024-07-31,2024-07-26,RETOURNE,Aissatou Sarr,Etudiant,user124@dit.sn,Macroéconomie 2019,Peter Drucker,RH,9783000000024,2024,7,6,5.0,0,0,1
+402,183,103,2024-07-19,2024-08-13,2024-07-31,RETOURNE,Mamadou Fall,Personnel,user183@dit.sn,Gestion de Projet 2018,Henry Mintzberg,Droit,9783000000003,2024,7,4,12.0,0,2,1
+116,117,117,2024-07-18,2024-08-14,2024-08-02,RETOURNE,Magatte Camara,Personnel,user117@dit.sn,Gestion de Projet 2022,Simon Sinek,Finance,9783000000017,2024,7,3,15.0,0,2,1
+261,42,112,2024-07-18,2024-08-15,2024-08-01,RETOURNE,Moussa Ndiaye,Personnel,user42@dit.sn,Management des Ressources Humaines 2017,Peter Drucker,RH,9783000000012,2024,7,3,14.0,0,2,1
+662,3,63,2024-07-16,2024-08-06,2024-07-28,RETOURNE,Mamadou Fall,Personnel,user3@dit.sn,Neurosciences - Tome 4,Leonardo Fibonacci,Mathématiques,9792000000013,2024,7,1,12.0,0,2,1
+198,199,49,2024-07-14,2024-07-27,,ACTIF,Bineta Mbaye,Etudiant,user199@dit.sn,Cryptographie 49,Fatima Diallo,Réseaux,9781000000049,2024,7,6,0.0,0,0,1
+796,137,47,2024-07-14,2024-07-25,2024-07-20,RETOURNE,Rokhaya Camara,Professeur,user137@dit.sn,Sécurité Informatique 47,Marie Sow,Programmation,9781000000047,2024,7,6,6.0,0,1,1
+856,197,107,2024-07-13,2024-08-05,2024-07-25,RETOURNE,Rokhaya Camara,Professeur,user197@dit.sn,Droit du Travail 2022,Michael Porter,Gestion,9783000000007,2024,7,5,12.0,0,1,1
+900,21,1,2024-07-12,2024-07-31,2024-07-21,RETOURNE,Adama Diop,Personnel,user21@dit.sn,Algorithmique Avancée 1,Jean Dupont,Informatique,9781000000001,2024,7,4,9.0,0,2,1
+657,218,58,2024-07-11,2024-07-27,,ACTIF,Oumy Touré,Professeur,user218@dit.sn,Thermodynamique - Tome 4,Marie Curie,Biologie,9792000000008,2024,7,3,0.0,0,1,1
+234,15,85,2024-07-11,2024-08-05,2024-07-23,RETOURNE,Awa Sy,Personnel,user15@dit.sn,Analyse Numérique - Tome 1,Albert Einstein,Chimie,9792000000035,2024,7,3,12.0,0,2,1
+394,175,95,2024-07-10,2024-07-27,2024-07-19,RETOURNE,Demba Sy,Etudiant,user175@dit.sn,Biologie Moléculaire - Tome 1,Stephen Hawking,Mathématiques,9792000000045,2024,7,2,9.0,0,0,1
+356,137,57,2024-07-10,2024-08-06,2024-07-25,RETOURNE,Rokhaya Camara,Professeur,user137@dit.sn,Mécanique Classique - Tome 3,Albert Einstein,Chimie,9792000000007,2024,7,2,15.0,0,1,1
+814,155,65,2024-07-10,2024-08-08,2024-07-25,RETOURNE,Ibrahima Sy,Professeur,user155@dit.sn,Biologie Moléculaire - Tome 1,Marie Curie,Chimie,9792000000015,2024,7,2,15.0,0,1,1
+688,29,89,2024-07-09,2024-08-01,,ACTIF,Abdoulaye Ba,Professeur,user29@dit.sn,Électromagnétisme - Tome 5,Richard Feynman,Chimie,9792000000039,2024,7,1,0.0,0,1,1
+610,171,11,2024-07-09,2024-07-26,2024-07-18,RETOURNE,Adama Sow,Personnel,user171@dit.sn,Développement Web Full Stack 11,Lucien Mendy,Informatique,9781000000011,2024,7,1,9.0,0,2,1
+156,157,7,2024-07-08,2024-07-27,2024-07-17,RETOURNE,Cheikh Camara,Etudiant,user157@dit.sn,Langage C++ 7,Sophie Ndiaye,Programmation,9781000000007,2024,7,0,9.0,0,0,1
+560,121,111,2024-07-07,2024-07-22,2024-07-16,RETOURNE,Amadou Diop,Etudiant,user121@dit.sn,Leadership 2016,Simon Sinek,Finance,9783000000011,2024,7,6,9.0,0,0,1
+175,176,26,2024-07-06,2024-07-20,2024-07-14,RETOURNE,Sokhna Kane,Professeur,user176@dit.sn,DevOps 26,Lucien Mendy,Informatique,9781000000026,2024,7,5,8.0,0,1,1
+728,69,129,2024-07-04,2024-07-19,,ACTIF,Papa Ba,Personnel,user69@dit.sn,Marketing Digital 2024,Simon Sinek,Finance,9783000000029,2024,7,3,0.0,0,2,1
+511,72,62,2024-07-04,2024-07-18,2024-07-12,RETOURNE,Moussa Faye,Personnel,user72@dit.sn,Génétique - Tome 3,Alan Turing,Biologie,9792000000012,2024,7,3,8.0,0,2,1
+380,161,81,2024-07-03,2024-07-30,2024-07-18,RETOURNE,Souleymane Diop,Professeur,user161@dit.sn,Calcul Différentiel - Tome 2,Stephen Hawking,Chimie,9792000000031,2024,7,2,15.0,0,1,1
+812,153,63,2024-06-29,2024-07-26,2024-07-14,RETOURNE,Mamadou Seck,Personnel,user153@dit.sn,Neurosciences - Tome 4,Leonardo Fibonacci,Mathématiques,9792000000013,2024,6,5,15.0,0,2,1
+58,59,59,2024-06-27,2024-07-14,,ACTIF,Abdoulaye Mbaye,Professeur,user59@dit.sn,Électromagnétisme - Tome 5,Isaac Newton,Mathématiques,9792000000009,2024,6,3,0.0,0,1,1
+667,8,68,2024-06-27,2024-07-23,,ACTIF,Oumy Gueye,Professeur,user8@dit.sn,Statistiques - Tome 4,Richard Feynman,Physique,9792000000018,2024,6,3,0.0,0,1,1
+620,181,21,2024-06-25,2024-07-22,2024-07-10,RETOURNE,Amadou Diop,Etudiant,user181@dit.sn,Blockchain 21,David Diop,Informatique,9781000000021,2024,6,1,15.0,0,0,1
+391,172,92,2024-06-24,2024-07-08,2024-07-02,RETOURNE,Maimouna Faye,Etudiant,user172@dit.sn,Génétique - Tome 3,Albert Einstein,Physique,9792000000042,2024,6,0,8.0,0,0,1
+643,204,44,2024-06-23,2024-07-19,2024-07-07,RETOURNE,Mame Diarra Sarr,Personnel,user204@dit.sn,Node.js 44,Ndeye Thiam,Réseaux,9781000000044,2024,6,6,14.0,0,2,1
+269,50,120,2024-06-21,2024-07-03,,EN_RETARD,El Hadji Thiam,Professeur,user50@dit.sn,Droit des Affaires 2015,Philip Kotler,Marketing,9783000000020,2024,6,4,0.0,0,1,1
+389,170,90,2024-06-17,2024-06-29,,EN_RETARD,El Hadji Thiam,Professeur,user170@dit.sn,Relativité Générale - Tome 1,Alan Turing,Biologie,9792000000040,2024,6,0,0.0,0,1,1
+136,137,137,2024-06-17,2024-07-10,2024-06-29,RETOURNE,Rokhaya Camara,Professeur,user137@dit.sn,Microéconomie 2022,Michael Porter,Gestion,9783000000037,2024,6,0,12.0,0,1,1
+336,117,37,2024-06-16,2024-06-23,2024-06-19,RETOURNE,Magatte Camara,Personnel,user117@dit.sn,Langage JavaScript 37,Sophie Ndiaye,Programmation,9781000000037,2024,6,6,3.0,0,2,1
+702,43,103,2024-06-15,2024-06-28,2024-06-21,RETOURNE,Khardiata Fall,Etudiant,user43@dit.sn,Gestion de Projet 2018,Henry Mintzberg,Droit,9783000000003,2024,6,5,6.0,0,0,1
+901,22,2,2024-06-15,2024-07-05,2024-06-26,RETOURNE,Maimouna Ndiaye,Etudiant,user22@dit.sn,Structures de Données 2,Marie Sow,Programmation,9781000000002,2024,6,5,11.0,0,0,1
+509,70,60,2024-06-13,2024-06-25,,EN_RETARD,Marième Thiam,Etudiant,user70@dit.sn,Relativité Générale - Tome 1,Stephen Hawking,Physique,9792000000010,2024,6,3,0.0,0,0,1
+549,110,100,2024-06-12,2024-07-10,,EN_RETARD,El Hadji Thiam,Professeur,user110@dit.sn,Analyse Numérique - Tome 1,Marie Curie,Physique,9792000000050,2024,6,2,0.0,0,1,1
+5,6,6,2024-06-12,2024-06-24,2024-06-20,RETOURNE,Ndeye Mendy,Personnel,user6@dit.sn,Langage Java 6,David Diop,Informatique,9781000000006,2024,6,2,8.0,0,2,1
+61,62,62,2024-06-11,2024-07-01,2024-06-22,RETOURNE,Fatou Ndiaye,Professeur,user62@dit.sn,Génétique - Tome 3,Alan Turing,Biologie,9792000000012,2024,6,1,11.0,0,1,1
+531,92,82,2024-06-11,2024-06-21,2024-06-16,RETOURNE,Fatou Faye,Professeur,user92@dit.sn,Algèbre Linéaire - Tome 3,Richard Feynman,Biologie,9792000000032,2024,6,1,5.0,0,1,1
+436,217,137,2024-06-09,2024-06-20,2024-06-15,RETOURNE,Cheikh Camara,Etudiant,user217@dit.sn,Microéconomie 2022,Michael Porter,Gestion,9783000000037,2024,6,6,6.0,0,0,1
+846,187,97,2024-06-09,2024-06-22,2024-06-15,RETOURNE,Cheikh Diouf,Etudiant,user187@dit.sn,Algèbre Linéaire - Tome 3,Alan Turing,Chimie,9792000000047,2024,6,6,6.0,0,0,1
+299,80,150,2024-06-09,2024-06-27,,EN_RETARD,El Hadji Ngom,Professeur,user80@dit.sn,Économie Internationale 2015,Philip Kotler,Marketing,9783000000050,2024,6,6,0.0,0,1,1
+93,94,94,2024-06-08,2024-07-06,2024-06-22,RETOURNE,Aissatou Ly,Etudiant,user94@dit.sn,Écologie - Tome 5,Isaac Newton,Biologie,9792000000044,2024,6,5,14.0,0,0,1
+538,99,89,2024-06-08,2024-06-25,,ACTIF,Papa Mbaye,Personnel,user99@dit.sn,Électromagnétisme - Tome 5,Richard Feynman,Chimie,9792000000039,2024,6,5,0.0,0,2,1
+851,192,102,2024-06-07,2024-06-25,2024-06-18,RETOURNE,Moussa Faye,Personnel,user192@dit.sn,Stratégie d'Entreprise 2017,Philip Kotler,Marketing,9783000000002,2024,6,4,11.0,0,2,1
+472,33,23,2024-06-07,2024-06-30,2024-06-19,RETOURNE,Mamadou Seck,Personnel,user33@dit.sn,AWS 23,Mamadou Fall,Intelligence Artificielle,9781000000023,2024,6,4,12.0,0,2,1
+845,186,96,2024-06-07,2024-06-19,2024-06-15,RETOURNE,Ndeye Mendy,Personnel,user186@dit.sn,Calcul Différentiel - Tome 2,Richard Feynman,Physique,9792000000046,2024,6,4,8.0,0,2,1
+329,110,30,2024-06-06,2024-06-30,,EN_RETARD,El Hadji Thiam,Professeur,user110@dit.sn,Algorithmique Avancée 30,Papa Seck,Base de Données,9781000000030,2024,6,3,0.0,0,1,1
+471,32,22,2024-06-04,2024-06-26,2024-06-15,RETOURNE,Fatou Faye,Professeur,user32@dit.sn,Cloud Computing 22,Sophie Ndiaye,Programmation,9781000000022,2024,6,1,11.0,0,1,1
+764,105,15,2024-06-03,2024-06-30,2024-06-18,RETOURNE,Awa Diallo,Personnel,user105@dit.sn,Node.js 15,Papa Seck,Base de Données,9781000000015,2024,6,0,15.0,0,2,1
+328,109,29,2024-06-02,2024-06-25,,ACTIF,Bineta Ba,Etudiant,user109@dit.sn,Kubernetes 29,Ndeye Thiam,Réseaux,9781000000029,2024,6,6,0.0,0,0,1
+595,156,146,2024-06-02,2024-06-28,2024-06-16,RETOURNE,Ndeye Kane,Personnel,user156@dit.sn,Comptabilité Financière 2021,Jim Collins,Économie,9783000000046,2024,6,6,14.0,0,2,1
+779,120,30,2024-05-30,2024-06-17,,EN_RETARD,Marianne Ngom,Personnel,user120@dit.sn,Algorithmique Avancée 30,Papa Seck,Base de Données,9781000000030,2024,5,3,0.0,0,2,1
+712,53,113,2024-05-29,2024-06-21,2024-06-10,RETOURNE,Ousmane Seck,Professeur,user53@dit.sn,Négociation Commerciale 2018,Michael Porter,Gestion,9783000000013,2024,5,2,12.0,0,1,1
+309,90,10,2024-05-28,2024-06-25,,EN_RETARD,Marianne Thiam,Personnel,user90@dit.sn,Langage Rust 10,Ibrahima Sarr,Base de Données,9781000000010,2024,5,1,0.0,0,2,1
+944,65,45,2024-05-28,2024-06-12,2024-06-06,RETOURNE,Ibrahima Diallo,Professeur,user65@dit.sn,Django 45,Papa Seck,Base de Données,9781000000045,2024,5,1,9.0,0,1,1
+863,204,114,2024-05-28,2024-06-27,2024-06-14,RETOURNE,Mame Diarra Sarr,Personnel,user204@dit.sn,Commerce International 2019,Philip Kotler,Marketing,9783000000014,2024,5,1,17.0,0,2,1
+484,45,35,2024-05-27,2024-06-07,2024-06-02,RETOURNE,Awa Diallo,Personnel,user45@dit.sn,Langage Java 35,Claire Mendy,Base de Données,9781000000035,2024,5,0,6.0,0,2,1
+242,23,93,2024-05-25,2024-06-03,2024-05-31,RETOURNE,Ousmane Fall,Professeur,user23@dit.sn,Neurosciences - Tome 4,Marie Curie,Chimie,9792000000043,2024,5,5,6.0,0,1,1
+275,56,126,2024-05-24,2024-06-11,2024-06-04,RETOURNE,Sokhna Kane,Professeur,user56@dit.sn,Management des Ressources Humaines 2021,Philip Kotler,Marketing,9783000000026,2024,5,4,11.0,0,1,1
+903,24,4,2024-05-24,2024-06-15,2024-06-04,RETOURNE,Mame Diarra Sarr,Personnel,user24@dit.sn,Programmation Orientée Objet 4,Fatima Diallo,Réseaux,9781000000004,2024,5,4,11.0,0,2,1
+816,157,67,2024-05-23,2024-05-30,2024-05-26,RETOURNE,Cheikh Camara,Etudiant,user157@dit.sn,Algèbre Linéaire - Tome 3,Stephen Hawking,Mathématiques,9792000000017,2024,5,3,3.0,0,0,1
+925,46,26,2024-05-23,2024-06-12,2024-06-03,RETOURNE,Modou Mendy,Etudiant,user46@dit.sn,DevOps 26,Lucien Mendy,Informatique,9781000000026,2024,5,3,11.0,0,0,1
+704,45,105,2024-05-23,2024-06-07,2024-06-01,RETOURNE,Awa Diallo,Personnel,user45@dit.sn,Analyse Financière 2020,Simon Sinek,Finance,9783000000005,2024,5,3,9.0,0,2,1
+695,36,96,2024-05-21,2024-06-20,2024-06-07,RETOURNE,Ndeye Kane,Personnel,user36@dit.sn,Calcul Différentiel - Tome 2,Richard Feynman,Physique,9792000000046,2024,5,1,17.0,0,2,1
+584,145,135,2024-05-21,2024-06-05,2024-05-30,RETOURNE,Demba Diallo,Etudiant,user145@dit.sn,Droit du Travail 2020,Simon Sinek,Finance,9783000000035,2024,5,1,9.0,0,0,1
+315,96,16,2024-05-20,2024-05-30,2024-05-25,RETOURNE,Ndeye Kane,Personnel,user96@dit.sn,Django 16,Jean Dupont,Informatique,9781000000016,2024,5,0,5.0,0,2,1
+18,19,19,2024-05-18,2024-06-12,,ACTIF,Bineta Mbaye,Etudiant,user19@dit.sn,Cybersécurité 19,Fatima Diallo,Réseaux,9781000000019,2024,5,5,0.0,0,0,1
+617,178,18,2024-05-18,2024-06-11,,ACTIF,Coumba Touré,Etudiant,user178@dit.sn,Sécurité Informatique 18,Amadou Diop,Intelligence Artificielle,9781000000018,2024,5,5,0.0,0,0,1
+879,220,130,2024-05-18,2024-06-09,,EN_RETARD,Marième Ngom,Etudiant,user220@dit.sn,Stratégie d'Entreprise 2015,Peter Drucker,RH,9783000000030,2024,5,5,0.0,0,0,1
+907,28,8,2024-05-18,2024-06-13,,ACTIF,Coumba Gueye,Etudiant,user28@dit.sn,Langage JavaScript 8,Mamadou Fall,Intelligence Artificielle,9781000000008,2024,5,5,0.0,0,0,1
+652,213,53,2024-05-16,2024-05-27,2024-05-22,RETOURNE,Mamadou Seck,Personnel,user213@dit.sn,Statistiques - Tome 4,Stephen Hawking,Chimie,9792000000003,2024,5,3,6.0,0,2,1
+673,14,74,2024-05-16,2024-05-24,2024-05-21,RETOURNE,Babacar Ly,Professeur,user14@dit.sn,Électromagnétisme - Tome 5,Stephen Hawking,Biologie,9792000000024,2024,5,3,5.0,0,1,1
+487,48,38,2024-05-15,2024-05-29,,ACTIF,Mouhamed Gueye,Personnel,user48@dit.sn,Langage Go 38,Mamadou Fall,Intelligence Artificielle,9781000000038,2024,5,2,0.0,0,2,1
+202,203,53,2024-05-14,2024-05-31,2024-05-23,RETOURNE,Ousmane Fall,Professeur,user203@dit.sn,Statistiques - Tome 4,Stephen Hawking,Chimie,9792000000003,2024,5,1,9.0,0,1,1
+4,5,5,2024-05-13,2024-05-24,2024-05-19,RETOURNE,Ibrahima Diallo,Professeur,user5@dit.sn,Langage Python 5,Claire Mendy,Base de Données,9781000000005,2024,5,0,6.0,0,1,1
+475,36,26,2024-05-13,2024-06-08,2024-05-27,RETOURNE,Ndeye Kane,Personnel,user36@dit.sn,DevOps 26,Lucien Mendy,Informatique,9781000000026,2024,5,0,14.0,0,2,1
+492,53,43,2024-05-10,2024-05-29,2024-05-19,RETOURNE,Ousmane Seck,Professeur,user53@dit.sn,Vue.js 43,Cheikh Diouf,Intelligence Artificielle,9781000000043,2024,5,4,9.0,0,1,1
+228,9,79,2024-05-09,2024-05-28,,ACTIF,Papa Ba,Personnel,user9@dit.sn,Écologie - Tome 5,Marie Curie,Mathématiques,9792000000029,2024,5,3,0.0,0,2,1
+258,39,109,2024-05-09,2024-06-03,,ACTIF,Papa Mbaye,Personnel,user39@dit.sn,Microéconomie 2024,Henry Mintzberg,Droit,9783000000009,2024,5,3,0.0,0,2,1
+906,27,7,2024-05-09,2024-06-03,2024-05-21,RETOURNE,Magatte Diouf,Personnel,user27@dit.sn,Langage C++ 7,Sophie Ndiaye,Programmation,9781000000007,2024,5,3,12.0,0,2,1
+791,132,42,2024-05-07,2024-06-06,2024-05-24,RETOURNE,Moussa Faye,Personnel,user132@dit.sn,Angular 42,Oumy Gueye,Programmation,9781000000042,2024,5,1,17.0,0,2,1
+444,5,145,2024-05-07,2024-05-26,2024-05-16,RETOURNE,Ibrahima Diallo,Professeur,user5@dit.sn,Gestion de Projet 2020,Henry Mintzberg,Droit,9783000000045,2024,5,1,9.0,0,1,1
+133,134,134,2024-05-06,2024-05-26,2024-05-17,RETOURNE,Babacar Ly,Professeur,user134@dit.sn,Droit des Affaires 2019,Jim Collins,Économie,9783000000034,2024,5,0,11.0,0,1,1
+290,71,141,2024-05-06,2024-05-15,2024-05-12,RETOURNE,Souleymane Sow,Professeur,user71@dit.sn,Négociation Commerciale 2016,Simon Sinek,Finance,9783000000041,2024,5,0,6.0,0,1,1
+572,133,123,2024-05-03,2024-05-30,2024-05-18,RETOURNE,Khardiata Seck,Etudiant,user133@dit.sn,Microéconomie 2018,Simon Sinek,Finance,9783000000023,2024,5,4,15.0,0,0,1
+248,29,99,2024-05-03,2024-05-18,,ACTIF,Abdoulaye Ba,Professeur,user29@dit.sn,Probabilités - Tome 5,Albert Einstein,Mathématiques,9792000000049,2024,5,4,0.0,0,1,1
+195,196,46,2024-05-01,2024-05-11,2024-05-06,RETOURNE,Modou Kane,Etudiant,user196@dit.sn,Spring Boot 46,Jean Dupont,Informatique,9781000000046,2024,5,2,5.0,0,0,1
+720,61,121,2024-05-01,2024-05-08,2024-05-04,RETOURNE,Amadou Diop,Etudiant,user61@dit.sn,Droit du Travail 2016,Henry Mintzberg,Droit,9783000000021,2024,5,2,3.0,0,0,1
+8,9,9,2024-04-30,2024-05-15,,ACTIF,Papa Ba,Personnel,user9@dit.sn,Langage Go 9,Aissatou Ba,Réseaux,9781000000009,2024,4,1,0.0,0,2,1
+733,74,134,2024-04-30,2024-05-20,2024-05-11,RETOURNE,Babacar Ly,Professeur,user74@dit.sn,Droit des Affaires 2019,Jim Collins,Économie,9783000000034,2024,4,1,11.0,0,1,1
+138,139,139,2024-04-29,2024-05-24,,ACTIF,Bineta Mbaye,Etudiant,user139@dit.sn,Leadership 2024,Henry Mintzberg,Droit,9783000000039,2024,4,0,0.0,0,0,1
+815,156,66,2024-04-28,2024-05-28,2024-05-15,RETOURNE,Ndeye Kane,Personnel,user156@dit.sn,Calcul Différentiel - Tome 2,Isaac Newton,Biologie,9792000000016,2024,4,6,17.0,0,2,1
+776,117,27,2024-04-26,2024-05-11,2024-05-05,RETOURNE,Magatte Camara,Personnel,user117@dit.sn,CI/CD 27,Oumy Gueye,Programmation,9781000000027,2024,4,4,9.0,0,2,1
+321,102,22,2024-04-26,2024-05-12,2024-05-04,RETOURNE,Moussa Ndiaye,Personnel,user102@dit.sn,Cloud Computing 22,Sophie Ndiaye,Programmation,9781000000022,2024,4,4,8.0,0,2,1
+23,24,24,2024-04-25,2024-05-25,2024-05-12,RETOURNE,Mame Diarra Sarr,Personnel,user24@dit.sn,Azure 24,Aissatou Ba,Réseaux,9781000000024,2024,4,3,17.0,0,2,1
+357,138,58,2024-04-24,2024-05-22,,ACTIF,Mouhamed Touré,Personnel,user138@dit.sn,Thermodynamique - Tome 4,Marie Curie,Biologie,9792000000008,2024,4,2,0.0,0,2,1
+516,77,67,2024-04-23,2024-05-12,2024-05-02,RETOURNE,Rokhaya Camara,Professeur,user77@dit.sn,Algèbre Linéaire - Tome 3,Stephen Hawking,Mathématiques,9792000000017,2024,4,1,9.0,0,1,1
+774,115,25,2024-04-22,2024-05-05,2024-04-28,RETOURNE,Demba Sy,Etudiant,user115@dit.sn,Google Cloud 25,Ibrahima Sarr,Base de Données,9781000000025,2024,4,0,6.0,0,0,1
+289,70,140,2024-04-22,2024-04-30,,EN_RETARD,Marième Thiam,Etudiant,user70@dit.sn,Management des Ressources Humaines 2015,Jim Collins,Économie,9783000000040,2024,4,0,0.0,0,0,1
+566,127,117,2024-04-20,2024-05-11,2024-05-02,RETOURNE,Cheikh Diouf,Etudiant,user127@dit.sn,Gestion de Projet 2022,Simon Sinek,Finance,9783000000017,2024,4,5,12.0,0,0,1
+582,143,133,2024-04-20,2024-05-03,2024-04-26,RETOURNE,Ousmane Fall,Professeur,user143@dit.sn,Analyse Financière 2018,Henry Mintzberg,Droit,9783000000033,2024,4,5,6.0,0,1,1
+587,148,138,2024-04-19,2024-05-07,,ACTIF,Coumba Gueye,Etudiant,user148@dit.sn,Macroéconomie 2023,Philip Kotler,Marketing,9783000000038,2024,4,4,0.0,0,0,1
+344,125,45,2024-04-19,2024-05-04,2024-04-28,RETOURNE,Ibrahima Diallo,Professeur,user125@dit.sn,Django 45,Papa Seck,Base de Données,9781000000045,2024,4,4,9.0,0,1,1
+129,130,130,2024-04-18,2024-05-04,,EN_RETARD,Marième Thiam,Etudiant,user130@dit.sn,Stratégie d'Entreprise 2015,Peter Drucker,RH,9783000000030,2024,4,3,0.0,0,0,1
+199,200,50,2024-04-15,2024-04-29,,EN_RETARD,El Hadji Ngom,Professeur,user200@dit.sn,Blockchain 50,Claire Mendy,Base de Données,9781000000050,2024,4,0,0.0,0,1,1
+302,83,3,2024-04-14,2024-05-05,2024-04-26,RETOURNE,Ousmane Fall,Professeur,user83@dit.sn,Complexité Algorithmique 3,Amadou Diop,Intelligence Artificielle,9781000000003,2024,4,6,12.0,0,1,1
+935,56,36,2024-04-13,2024-05-13,2024-04-30,RETOURNE,Sokhna Kane,Professeur,user56@dit.sn,Langage C++ 36,David Diop,Informatique,9781000000036,2024,4,5,17.0,0,1,1
+633,194,34,2024-04-13,2024-04-29,2024-04-21,RETOURNE,Babacar Ly,Professeur,user194@dit.sn,Langage Python 34,Fatima Diallo,Réseaux,9781000000034,2024,4,5,8.0,0,1,1
+532,93,83,2024-04-11,2024-04-22,2024-04-17,RETOURNE,Mamadou Seck,Personnel,user93@dit.sn,Statistiques - Tome 4,Alan Turing,Mathématiques,9792000000033,2024,4,3,6.0,0,2,1
+666,7,67,2024-04-10,2024-05-05,2024-04-22,RETOURNE,Cheikh Diouf,Etudiant,user7@dit.sn,Algèbre Linéaire - Tome 3,Stephen Hawking,Mathématiques,9792000000017,2024,4,2,12.0,0,0,1
+647,208,48,2024-04-10,2024-05-10,,ACTIF,Coumba Gueye,Etudiant,user208@dit.sn,Cybersécurité 48,Amadou Diop,Intelligence Artificielle,9781000000048,2024,4,2,0.0,0,0,1
+727,68,128,2024-04-10,2024-04-24,,ACTIF,Oumy Gueye,Professeur,user68@dit.sn,Commerce International 2023,Jim Collins,Économie,9783000000028,2024,4,2,0.0,0,1,1
+778,119,29,2024-04-08,2024-04-25,,ACTIF,Abdoulaye Mbaye,Professeur,user119@dit.sn,Kubernetes 29,Ndeye Thiam,Réseaux,9781000000029,2024,4,0,0.0,0,1,1
+231,12,82,2024-04-08,2024-04-30,2024-04-19,RETOURNE,Moussa Faye,Personnel,user12@dit.sn,Algèbre Linéaire - Tome 3,Richard Feynman,Biologie,9792000000032,2024,4,0,11.0,0,2,1
+794,135,45,2024-04-08,2024-04-17,2024-04-14,RETOURNE,Awa Sy,Personnel,user135@dit.sn,Django 45,Papa Seck,Base de Données,9781000000045,2024,4,0,6.0,0,2,1
+298,79,149,2024-04-06,2024-04-23,,ACTIF,Bineta Mbaye,Etudiant,user79@dit.sn,Droit du Travail 2024,Michael Porter,Gestion,9783000000049,2024,4,5,0.0,0,0,1
+247,28,98,2024-04-05,2024-04-19,,ACTIF,Coumba Gueye,Etudiant,user28@dit.sn,Statistiques - Tome 4,Leonardo Fibonacci,Biologie,9792000000048,2024,4,4,0.0,0,0,1
+480,41,31,2024-04-04,2024-04-11,2024-04-07,RETOURNE,Souleymane Diop,Professeur,user41@dit.sn,Structures de Données 31,Jean Dupont,Informatique,9781000000031,2024,4,3,3.0,0,1,1
+755,96,6,2024-04-03,2024-04-21,2024-04-14,RETOURNE,Ndeye Kane,Personnel,user96@dit.sn,Langage Java 6,David Diop,Informatique,9781000000006,2024,4,2,11.0,0,2,1
+103,104,104,2024-04-02,2024-04-16,2024-04-10,RETOURNE,Babacar Sarr,Professeur,user104@dit.sn,Comptabilité Financière 2019,Jim Collins,Économie,9783000000004,2024,4,1,8.0,0,1,1
+800,141,51,2024-04-02,2024-04-17,2024-04-11,RETOURNE,Adama Diop,Personnel,user141@dit.sn,Calcul Différentiel - Tome 2,Marie Curie,Mathématiques,9792000000001,2024,4,1,9.0,0,2,1
+589,150,140,2024-04-02,2024-04-22,,EN_RETARD,Marianne Thiam,Personnel,user150@dit.sn,Management des Ressources Humaines 2015,Jim Collins,Économie,9783000000040,2024,4,1,0.0,0,2,1
+332,113,33,2024-04-01,2024-04-28,2024-04-16,RETOURNE,Ousmane Seck,Professeur,user113@dit.sn,Programmation Orientée Objet 33,Amadou Diop,Intelligence Artificielle,9781000000033,2024,4,0,15.0,0,1,1
+737,78,138,2024-04-01,2024-04-25,,ACTIF,Mouhamed Touré,Personnel,user78@dit.sn,Macroéconomie 2023,Philip Kotler,Marketing,9783000000038,2024,4,0,0.0,0,2,1
+913,34,14,2024-03-31,2024-04-08,2024-04-05,RETOURNE,Aissatou Ly,Etudiant,user34@dit.sn,Vue.js 14,Ndeye Thiam,Réseaux,9781000000014,2024,3,6,5.0,0,0,1
+802,143,53,2024-03-29,2024-04-15,2024-04-07,RETOURNE,Ousmane Fall,Professeur,user143@dit.sn,Statistiques - Tome 4,Stephen Hawking,Chimie,9792000000003,2024,3,4,9.0,0,1,1
+670,11,71,2024-03-29,2024-04-27,2024-04-13,RETOURNE,Souleymane Sow,Professeur,user11@dit.sn,Physique Quantique - Tome 2,Albert Einstein,Mathématiques,9792000000021,2024,3,4,15.0,0,1,1
+880,1,131,2024-03-29,2024-04-21,2024-04-10,RETOURNE,Amadou Diop,Etudiant,user1@dit.sn,Gestion de Projet 2016,Michael Porter,Gestion,9783000000031,2024,3,4,12.0,0,0,1
+761,102,12,2024-03-27,2024-04-20,2024-04-10,RETOURNE,Moussa Ndiaye,Personnel,user102@dit.sn,React.js 12,Oumy Gueye,Programmation,9781000000012,2024,3,2,14.0,0,2,1
+140,141,141,2024-03-26,2024-04-22,2024-04-10,RETOURNE,Adama Diop,Personnel,user141@dit.sn,Négociation Commerciale 2016,Simon Sinek,Finance,9783000000041,2024,3,1,15.0,0,2,1
+68,69,69,2024-03-26,2024-04-22,,ACTIF,Papa Ba,Personnel,user69@dit.sn,Probabilités - Tome 5,Alan Turing,Chimie,9792000000019,2024,3,1,0.0,0,2,1
+148,149,149,2024-03-25,2024-04-05,,ACTIF,Abdoulaye Ba,Professeur,user149@dit.sn,Droit du Travail 2024,Michael Porter,Gestion,9783000000049,2024,3,0,0.0,0,1,1
+34,35,35,2024-03-24,2024-04-10,2024-04-02,RETOURNE,Ibrahima Sy,Professeur,user35@dit.sn,Langage Java 35,Claire Mendy,Base de Données,9781000000035,2024,3,6,9.0,0,1,1
+346,127,47,2024-03-22,2024-04-08,2024-03-31,RETOURNE,Cheikh Diouf,Etudiant,user127@dit.sn,Sécurité Informatique 47,Marie Sow,Programmation,9781000000047,2024,3,4,9.0,0,0,1
+161,162,12,2024-03-22,2024-04-15,2024-04-05,RETOURNE,Moussa Ndiaye,Personnel,user162@dit.sn,React.js 12,Oumy Gueye,Programmation,9781000000012,2024,3,4,14.0,0,2,1
+52,53,53,2024-03-21,2024-04-01,2024-03-27,RETOURNE,Ousmane Seck,Professeur,user53@dit.sn,Statistiques - Tome 4,Stephen Hawking,Chimie,9792000000003,2024,3,3,6.0,0,1,1
+482,43,33,2024-03-20,2024-03-29,2024-03-26,RETOURNE,Khardiata Fall,Etudiant,user43@dit.sn,Programmation Orientée Objet 33,Amadou Diop,Intelligence Artificielle,9781000000033,2024,3,2,6.0,0,0,1
+578,139,129,2024-03-16,2024-03-25,,ACTIF,Bineta Mbaye,Etudiant,user139@dit.sn,Marketing Digital 2024,Simon Sinek,Finance,9783000000029,2024,3,5,0.0,0,0,1
+418,199,119,2024-03-13,2024-03-30,,ACTIF,Bineta Mbaye,Etudiant,user199@dit.sn,Analyse Financière 2024,Michael Porter,Gestion,9783000000019,2024,3,2,0.0,0,0,1
+86,87,87,2024-03-12,2024-04-02,2024-03-24,RETOURNE,Magatte Diouf,Personnel,user87@dit.sn,Mécanique Classique - Tome 3,Isaac Newton,Mathématiques,9792000000037,2024,3,1,12.0,0,2,1
+297,78,148,2024-03-12,2024-03-28,,ACTIF,Mouhamed Touré,Personnel,user78@dit.sn,Droit des Affaires 2023,Peter Drucker,RH,9783000000048,2024,3,1,0.0,0,2,1
+386,167,87,2024-03-11,2024-03-20,2024-03-17,RETOURNE,Rokhaya Diouf,Professeur,user167@dit.sn,Mécanique Classique - Tome 3,Isaac Newton,Mathématiques,9792000000037,2024,3,0,6.0,0,1,1
+2,3,3,2024-03-11,2024-03-20,2024-03-17,RETOURNE,Mamadou Fall,Personnel,user3@dit.sn,Complexité Algorithmique 3,Amadou Diop,Intelligence Artificielle,9781000000003,2024,3,0,6.0,0,2,1
+489,50,40,2024-03-11,2024-03-27,,EN_RETARD,El Hadji Thiam,Professeur,user50@dit.sn,Développement Web Full Stack 40,Ibrahima Sarr,Base de Données,9781000000040,2024,3,0,0.0,0,1,1
+861,202,112,2024-03-11,2024-04-08,2024-03-25,RETOURNE,Maimouna Ndiaye,Etudiant,user202@dit.sn,Management des Ressources Humaines 2017,Peter Drucker,RH,9783000000012,2024,3,0,14.0,0,0,1
+525,86,76,2024-03-09,2024-04-06,2024-03-23,RETOURNE,Sokhna Mendy,Professeur,user86@dit.sn,Biochimie - Tome 2,Alan Turing,Physique,9792000000026,2024,3,5,14.0,0,1,1
+939,60,40,2024-03-09,2024-03-19,,EN_RETARD,Marianne Ngom,Personnel,user60@dit.sn,Développement Web Full Stack 40,Ibrahima Sarr,Base de Données,9781000000040,2024,3,5,0.0,0,2,1
+463,24,14,2024-03-09,2024-03-23,2024-03-17,RETOURNE,Mame Diarra Sarr,Personnel,user24@dit.sn,Vue.js 14,Ndeye Thiam,Réseaux,9781000000014,2024,3,5,8.0,0,2,1
+909,30,10,2024-03-09,2024-04-06,,EN_RETARD,Marianne Thiam,Personnel,user30@dit.sn,Langage Rust 10,Ibrahima Sarr,Base de Données,9781000000010,2024,3,5,0.0,0,2,1
+465,26,16,2024-03-09,2024-03-25,2024-03-17,RETOURNE,Sokhna Mendy,Professeur,user26@dit.sn,Django 16,Jean Dupont,Informatique,9781000000016,2024,3,5,8.0,0,1,1
+681,22,82,2024-03-08,2024-03-24,2024-03-16,RETOURNE,Maimouna Ndiaye,Etudiant,user22@dit.sn,Algèbre Linéaire - Tome 3,Richard Feynman,Biologie,9792000000032,2024,3,4,8.0,0,0,1
+876,217,127,2024-03-08,2024-03-27,2024-03-17,RETOURNE,Cheikh Camara,Etudiant,user217@dit.sn,Négociation Commerciale 2022,Henry Mintzberg,Droit,9783000000027,2024,3,4,9.0,0,0,1
+279,60,130,2024-03-07,2024-03-29,,EN_RETARD,Marianne Ngom,Personnel,user60@dit.sn,Stratégie d'Entreprise 2015,Peter Drucker,RH,9783000000030,2024,3,3,0.0,0,2,1
+912,33,13,2024-03-06,2024-03-13,2024-03-09,RETOURNE,Mamadou Seck,Personnel,user33@dit.sn,Angular 13,Cheikh Diouf,Intelligence Artificielle,9781000000013,2024,3,2,3.0,0,2,1
+855,196,106,2024-03-06,2024-03-28,2024-03-17,RETOURNE,Modou Kane,Etudiant,user196@dit.sn,Droit des Affaires 2021,Peter Drucker,RH,9783000000006,2024,3,2,11.0,0,0,1
+438,219,139,2024-03-04,2024-03-17,,ACTIF,Papa Mbaye,Personnel,user219@dit.sn,Leadership 2024,Henry Mintzberg,Droit,9783000000039,2024,3,0,0.0,0,2,1
+591,152,142,2024-03-03,2024-03-25,2024-03-14,RETOURNE,Fatou Faye,Professeur,user152@dit.sn,Commerce International 2017,Peter Drucker,RH,9783000000042,2024,3,6,11.0,0,1,1
+763,104,14,2024-03-01,2024-03-27,2024-03-15,RETOURNE,Babacar Sarr,Professeur,user104@dit.sn,Vue.js 14,Ndeye Thiam,Réseaux,9781000000014,2024,3,4,14.0,0,1,1
+671,12,72,2024-02-29,2024-03-30,2024-03-17,RETOURNE,Moussa Faye,Personnel,user12@dit.sn,Mécanique Classique - Tome 3,Marie Curie,Physique,9792000000022,2024,2,3,17.0,0,2,1
+923,44,24,2024-02-28,2024-03-17,2024-03-10,RETOURNE,Babacar Sarr,Professeur,user44@dit.sn,Azure 24,Aissatou Ba,Réseaux,9781000000024,2024,2,2,11.0,0,1,1
+556,117,107,2024-02-27,2024-03-09,2024-03-04,RETOURNE,Magatte Camara,Personnel,user117@dit.sn,Droit du Travail 2022,Michael Porter,Gestion,9783000000007,2024,2,1,6.0,0,2,1
+713,54,114,2024-02-26,2024-03-21,2024-03-11,RETOURNE,Mame Diarra Ly,Personnel,user54@dit.sn,Commerce International 2019,Philip Kotler,Marketing,9783000000014,2024,2,0,14.0,0,2,1
+397,178,98,2024-02-25,2024-03-16,,ACTIF,Coumba Touré,Etudiant,user178@dit.sn,Statistiques - Tome 4,Leonardo Fibonacci,Biologie,9792000000048,2024,2,6,0.0,0,0,1
+155,156,6,2024-02-23,2024-03-12,2024-03-05,RETOURNE,Ndeye Kane,Personnel,user156@dit.sn,Langage Java 6,David Diop,Informatique,9781000000006,2024,2,4,11.0,0,2,1
+651,212,52,2024-02-22,2024-03-03,2024-02-27,RETOURNE,Fatou Faye,Professeur,user212@dit.sn,Algèbre Linéaire - Tome 3,Isaac Newton,Physique,9792000000002,2024,2,3,5.0,0,1,1
+642,203,43,2024-02-21,2024-03-17,2024-03-04,RETOURNE,Ousmane Fall,Professeur,user203@dit.sn,Vue.js 43,Cheikh Diouf,Intelligence Artificielle,9781000000043,2024,2,2,12.0,0,1,1
+478,39,29,2024-02-20,2024-03-20,,ACTIF,Papa Mbaye,Personnel,user39@dit.sn,Kubernetes 29,Ndeye Thiam,Réseaux,9781000000029,2024,2,1,0.0,0,2,1
+373,154,74,2024-02-20,2024-03-11,2024-03-02,RETOURNE,Aissatou Ly,Etudiant,user154@dit.sn,Électromagnétisme - Tome 5,Stephen Hawking,Biologie,9792000000024,2024,2,1,11.0,0,0,1
+890,11,141,2024-02-19,2024-02-28,2024-02-25,RETOURNE,Souleymane Sow,Professeur,user11@dit.sn,Négociation Commerciale 2016,Simon Sinek,Finance,9783000000041,2024,2,0,6.0,0,1,1
+250,31,101,2024-02-18,2024-03-06,2024-02-27,RETOURNE,Amadou Sow,Etudiant,user31@dit.sn,Marketing Digital 2016,Michael Porter,Gestion,9783000000001,2024,2,6,9.0,0,0,1
+264,45,115,2024-02-17,2024-02-24,2024-02-20,RETOURNE,Awa Diallo,Personnel,user45@dit.sn,Marketing Digital 2020,Henry Mintzberg,Droit,9783000000015,2024,2,5,3.0,0,2,1
+410,191,111,2024-02-16,2024-02-25,2024-02-22,RETOURNE,Souleymane Sow,Professeur,user191@dit.sn,Leadership 2016,Simon Sinek,Finance,9783000000011,2024,2,4,6.0,0,1,1
+680,21,81,2024-02-16,2024-03-02,2024-02-25,RETOURNE,Adama Diop,Personnel,user21@dit.sn,Calcul Différentiel - Tome 2,Stephen Hawking,Chimie,9792000000031,2024,2,4,9.0,0,2,1
+809,150,60,2024-02-16,2024-03-11,,EN_RETARD,Marianne Thiam,Personnel,user150@dit.sn,Relativité Générale - Tome 1,Stephen Hawking,Physique,9792000000010,2024,2,4,0.0,0,2,1
+757,98,8,2024-02-15,2024-03-06,,ACTIF,Oumy Touré,Professeur,user98@dit.sn,Langage JavaScript 8,Mamadou Fall,Intelligence Artificielle,9781000000008,2024,2,3,0.0,0,1,1
+481,42,32,2024-02-15,2024-02-23,2024-02-20,RETOURNE,Moussa Ndiaye,Personnel,user42@dit.sn,Complexité Algorithmique 32,Marie Sow,Programmation,9781000000032,2024,2,3,5.0,0,2,1
+612,173,13,2024-02-12,2024-03-02,2024-02-21,RETOURNE,Ousmane Seck,Professeur,user173@dit.sn,Angular 13,Cheikh Diouf,Intelligence Artificielle,9781000000013,2024,2,0,9.0,0,1,1
+277,58,128,2024-02-10,2024-03-01,,ACTIF,Coumba Touré,Etudiant,user58@dit.sn,Commerce International 2023,Jim Collins,Économie,9783000000028,2024,2,5,0.0,0,0,1
+638,199,39,2024-02-10,2024-03-02,,ACTIF,Bineta Mbaye,Etudiant,user199@dit.sn,Langage Rust 39,Aissatou Ba,Réseaux,9781000000039,2024,2,5,0.0,0,0,1
+920,41,21,2024-02-06,2024-02-21,2024-02-15,RETOURNE,Souleymane Diop,Professeur,user41@dit.sn,Blockchain 21,David Diop,Informatique,9781000000021,2024,2,1,9.0,0,1,1
+412,193,113,2024-02-06,2024-02-17,2024-02-12,RETOURNE,Khardiata Seck,Etudiant,user193@dit.sn,Négociation Commerciale 2018,Michael Porter,Gestion,9783000000013,2024,2,1,6.0,0,0,1
+424,205,125,2024-02-05,2024-02-28,2024-02-17,RETOURNE,Demba Diallo,Etudiant,user205@dit.sn,Leadership 2020,Michael Porter,Gestion,9783000000025,2024,2,0,12.0,0,0,1
+683,24,84,2024-02-04,2024-02-22,2024-02-15,RETOURNE,Mame Diarra Sarr,Personnel,user24@dit.sn,Probabilités - Tome 5,Leonardo Fibonacci,Physique,9792000000034,2024,2,6,11.0,0,2,1
+918,39,19,2024-02-04,2024-02-17,,ACTIF,Papa Mbaye,Personnel,user39@dit.sn,Cybersécurité 19,Fatima Diallo,Réseaux,9781000000019,2024,2,6,0.0,0,2,1
+914,35,15,2024-02-04,2024-02-13,2024-02-10,RETOURNE,Ibrahima Sy,Professeur,user35@dit.sn,Node.js 15,Papa Seck,Base de Données,9781000000015,2024,2,6,6.0,0,1,1
+773,114,24,2024-02-03,2024-02-15,2024-02-11,RETOURNE,Mame Diarra Ly,Personnel,user114@dit.sn,Azure 24,Aissatou Ba,Réseaux,9781000000024,2024,2,5,8.0,0,2,1
+24,25,25,2024-02-01,2024-02-08,2024-02-04,RETOURNE,Demba Diallo,Etudiant,user25@dit.sn,Google Cloud 25,Ibrahima Sarr,Base de Données,9781000000025,2024,2,3,3.0,0,0,1
+55,56,56,2024-02-01,2024-02-15,2024-02-09,RETOURNE,Sokhna Kane,Professeur,user56@dit.sn,Physique Quantique - Tome 2,Leonardo Fibonacci,Physique,9792000000006,2024,2,3,8.0,0,1,1
+765,106,16,2024-01-30,2024-02-27,2024-02-13,RETOURNE,Modou Mendy,Etudiant,user106@dit.sn,Django 16,Jean Dupont,Informatique,9781000000016,2024,1,1,14.0,0,0,1
+664,5,65,2024-01-30,2024-02-22,2024-02-11,RETOURNE,Ibrahima Diallo,Professeur,user5@dit.sn,Biologie Moléculaire - Tome 1,Marie Curie,Chimie,9792000000015,2024,1,1,12.0,0,1,1
+88,89,89,2024-01-30,2024-02-22,,ACTIF,Abdoulaye Ba,Professeur,user89@dit.sn,Électromagnétisme - Tome 5,Richard Feynman,Chimie,9792000000039,2024,1,1,0.0,0,1,1
+404,185,105,2024-01-27,2024-02-23,2024-02-11,RETOURNE,Ibrahima Diallo,Professeur,user185@dit.sn,Analyse Financière 2020,Simon Sinek,Finance,9783000000005,2024,1,5,15.0,0,1,1
+676,17,77,2024-01-26,2024-02-06,2024-02-01,RETOURNE,Rokhaya Camara,Professeur,user17@dit.sn,Génétique - Tome 3,Leonardo Fibonacci,Chimie,9792000000027,2024,1,4,6.0,0,1,1
+413,194,114,2024-01-26,2024-02-07,2024-02-03,RETOURNE,Babacar Ly,Professeur,user194@dit.sn,Commerce International 2019,Philip Kotler,Marketing,9783000000014,2024,1,4,8.0,0,1,1
+107,108,108,2024-01-26,2024-02-13,,ACTIF,Mouhamed Gueye,Personnel,user108@dit.sn,Économie Internationale 2023,Philip Kotler,Marketing,9783000000008,2024,1,4,0.0,0,2,1
+842,183,93,2024-01-25,2024-02-03,2024-01-31,RETOURNE,Mamadou Fall,Personnel,user183@dit.sn,Neurosciences - Tome 4,Marie Curie,Chimie,9792000000043,2024,1,3,6.0,0,2,1
+282,63,133,2024-01-22,2024-02-16,2024-02-03,RETOURNE,Mamadou Fall,Personnel,user63@dit.sn,Analyse Financière 2018,Henry Mintzberg,Droit,9783000000033,2024,1,0,12.0,0,2,1
+632,193,33,2024-01-21,2024-02-05,2024-01-30,RETOURNE,Khardiata Seck,Etudiant,user193@dit.sn,Programmation Orientée Objet 33,Amadou Diop,Intelligence Artificielle,9781000000033,2024,1,6,9.0,0,0,1
+634,195,35,2024-01-21,2024-02-07,2024-01-30,RETOURNE,Awa Sy,Personnel,user195@dit.sn,Langage Java 35,Claire Mendy,Base de Données,9781000000035,2024,1,6,9.0,0,2,1
+940,61,41,2024-01-20,2024-01-31,2024-01-26,RETOURNE,Amadou Diop,Etudiant,user61@dit.sn,React.js 41,Lucien Mendy,Informatique,9781000000041,2024,1,5,6.0,0,0,1
+173,174,24,2024-01-19,2024-01-31,2024-01-27,RETOURNE,Mame Diarra Ly,Personnel,user174@dit.sn,Azure 24,Aissatou Ba,Réseaux,9781000000024,2024,1,4,8.0,0,2,1
+102,103,103,2024-01-19,2024-02-01,2024-01-25,RETOURNE,Khardiata Fall,Etudiant,user103@dit.sn,Gestion de Projet 2018,Henry Mintzberg,Droit,9783000000003,2024,1,4,6.0,0,0,1
+495,56,46,2024-01-18,2024-02-09,2024-01-29,RETOURNE,Sokhna Kane,Professeur,user56@dit.sn,Spring Boot 46,Jean Dupont,Informatique,9781000000046,2024,1,3,11.0,0,1,1
+928,49,29,2024-01-17,2024-02-09,,ACTIF,Bineta Ba,Etudiant,user49@dit.sn,Kubernetes 29,Ndeye Thiam,Réseaux,9781000000029,2024,1,2,0.0,0,0,1
+37,38,38,2024-01-15,2024-02-04,,ACTIF,Oumy Touré,Professeur,user38@dit.sn,Langage Go 38,Mamadou Fall,Intelligence Artificielle,9781000000038,2024,1,0,0.0,0,1,1
+80,81,81,2024-01-14,2024-01-29,2024-01-23,RETOURNE,Adama Diop,Personnel,user81@dit.sn,Calcul Différentiel - Tome 2,Stephen Hawking,Chimie,9792000000031,2024,1,6,9.0,0,2,1
+115,116,116,2024-01-13,2024-02-08,2024-01-27,RETOURNE,Sokhna Kane,Professeur,user116@dit.sn,Stratégie d'Entreprise 2021,Jim Collins,Économie,9783000000016,2024,1,5,14.0,0,1,1
+869,210,120,2024-01-13,2024-01-25,,EN_RETARD,Marianne Thiam,Personnel,user210@dit.sn,Droit des Affaires 2015,Philip Kotler,Marketing,9783000000020,2024,1,5,0.0,0,2,1
+630,191,31,2024-01-13,2024-01-26,2024-01-19,RETOURNE,Souleymane Sow,Professeur,user191@dit.sn,Structures de Données 31,Jean Dupont,Informatique,9781000000031,2024,1,5,6.0,0,1,1
+598,159,149,2024-01-12,2024-02-10,,ACTIF,Papa Mbaye,Personnel,user159@dit.sn,Droit du Travail 2024,Michael Porter,Gestion,9783000000049,2024,1,4,0.0,0,2,1
+665,6,66,2024-01-10,2024-02-03,2024-01-24,RETOURNE,Ndeye Mendy,Personnel,user6@dit.sn,Calcul Différentiel - Tome 2,Isaac Newton,Biologie,9792000000016,2024,1,2,14.0,0,2,1
+388,169,89,2024-01-10,2024-01-21,,ACTIF,Bineta Ba,Etudiant,user169@dit.sn,Électromagnétisme - Tome 5,Richard Feynman,Chimie,9792000000039,2024,1,2,0.0,0,0,1
+223,4,74,2024-01-07,2024-01-21,2024-01-15,RETOURNE,Aissatou Sarr,Etudiant,user4@dit.sn,Électromagnétisme - Tome 5,Stephen Hawking,Biologie,9792000000024,2024,1,6,8.0,0,0,1
+709,50,110,2024-01-06,2024-01-26,,EN_RETARD,El Hadji Thiam,Professeur,user50@dit.sn,Macroéconomie 2015,Jim Collins,Économie,9783000000010,2024,1,5,0.0,0,1,1
+420,201,121,2024-01-06,2024-01-25,2024-01-15,RETOURNE,Adama Diop,Personnel,user201@dit.sn,Droit du Travail 2016,Henry Mintzberg,Droit,9783000000021,2024,1,5,9.0,0,2,1
+66,67,67,2024-01-06,2024-01-31,2024-01-18,RETOURNE,Cheikh Diouf,Etudiant,user67@dit.sn,Algèbre Linéaire - Tome 3,Stephen Hawking,Mathématiques,9792000000017,2024,1,5,12.0,0,0,1
+769,110,20,2024-01-05,2024-01-13,,EN_RETARD,El Hadji Thiam,Professeur,user110@dit.sn,Cryptographie 20,Claire Mendy,Base de Données,9781000000020,2024,1,4,0.0,0,1,1
+922,43,23,2024-01-04,2024-01-21,2024-01-13,RETOURNE,Khardiata Fall,Etudiant,user43@dit.sn,AWS 23,Mamadou Fall,Intelligence Artificielle,9781000000023,2024,1,3,9.0,0,0,1
+637,198,38,2024-01-04,2024-01-24,,ACTIF,Mouhamed Touré,Personnel,user198@dit.sn,Langage Go 38,Mamadou Fall,Intelligence Artificielle,9781000000038,2024,1,3,0.0,0,2,1
+534,95,85,2024-01-03,2024-01-16,2024-01-09,RETOURNE,Ibrahima Sy,Professeur,user95@dit.sn,Analyse Numérique - Tome 1,Albert Einstein,Chimie,9792000000035,2024,1,2,6.0,0,1,1
+853,194,104,2024-01-03,2024-01-23,2024-01-14,RETOURNE,Babacar Ly,Professeur,user194@dit.sn,Comptabilité Financière 2019,Jim Collins,Économie,9783000000004,2024,1,2,11.0,0,1,1
+500,61,51,2024-01-02,2024-01-29,2024-01-17,RETOURNE,Amadou Diop,Etudiant,user61@dit.sn,Calcul Différentiel - Tome 2,Marie Curie,Mathématiques,9792000000001,2024,1,1,15.0,0,0,1
+504,65,55,2024-01-02,2024-01-09,2024-01-05,RETOURNE,Ibrahima Diallo,Professeur,user65@dit.sn,Analyse Numérique - Tome 1,Alan Turing,Mathématiques,9792000000005,2024,1,1,3.0,0,1,1
+331,112,32,2024-01-01,2024-01-27,2024-01-15,RETOURNE,Maimouna Faye,Etudiant,user112@dit.sn,Complexité Algorithmique 32,Marie Sow,Programmation,9781000000032,2024,1,0,14.0,0,0,1

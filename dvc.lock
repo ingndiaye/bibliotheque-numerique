@@ -12,3 +12,59 @@ stages:
       hash: md5
       md5: 546c8a44825ee80dc9fdc6e0af2bbb7e
       size: 142015
+  preprocess:
+    cmd: python scripts/preprocess.py
+    deps:
+    - path: data/loans.csv
+      hash: md5
+      md5: 546c8a44825ee80dc9fdc6e0af2bbb7e
+      size: 142015
+    - path: scripts/preprocess.py
+      hash: md5
+      md5: c7a43e8d170ce50efcdb31ff041e1f2f
+      size: 2343
+    outs:
+    - path: data/loans_clean.csv
+      hash: md5
+      md5: 253c906193bb7ca53f398cc47b54c504
+      size: 160675
+  train:
+    cmd: python scripts/train.py
+    deps:
+    - path: data/loans_clean.csv
+      hash: md5
+      md5: 253c906193bb7ca53f398cc47b54c504
+      size: 160675
+    - path: scripts/train.py
+      hash: md5
+      md5: c6f57715c8a2fdf97afa41f42134dd51
+      size: 1988
+    outs:
+    - path: models/metrics.json
+      hash: md5
+      md5: 6ab795ec7d6988468bedde06b2f3a25a
+      size: 175
+    - path: models/model.pkl
+      hash: md5
+      md5: b09d6a84b31600e5ea379d9c9090ffb0
+      size: 476444
+  evaluate:
+    cmd: python scripts/evaluate.py
+    deps:
+    - path: data/loans_clean.csv
+      hash: md5
+      md5: 253c906193bb7ca53f398cc47b54c504
+      size: 160675
+    - path: models/model.pkl
+      hash: md5
+      md5: b09d6a84b31600e5ea379d9c9090ffb0
+      size: 476444
+    - path: scripts/evaluate.py
+      hash: md5
+      md5: 12501f1b4a0a42de01a8ec39a39a808a
+      size: 7081
+    outs:
+    - path: models/evaluation_metrics.json
+      hash: md5
+      md5: c2f4d045353ee2eabe1a33472827d707
+      size: 172

@@ -1,15 +1,15 @@
 from fastapi import FastAPI, HTTPException
 from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
-from typing import List, Dict, Any
+from typing import List, Dict, Any, Optional
 import pandas as pd
 import numpy as np
 from sklearn.metrics.pairwise import cosine_similarity
 from sklearn.feature_extraction.text import TfidfVectorizer
 import httpx
 import os
+import random
 from datetime import datetime
-import asyncio
 
 app = FastAPI(title="Service de Recommandation", version="1.0.0")
 
@@ -23,15 +23,15 @@ app.add_middleware(
 
 EMPRUNT_SERVICE_URL = os.getenv('EMPRUNT_SERVICE_URL', 'http://emprunt-service:3003')
 LIVRE_SERVICE_URL = os.getenv('LIVRE_SERVICE_URL', 'http://livre-service:3001')
+UTILISATEUR_SERVICE_URL = os.getenv('UTILISATEUR_SERVICE_URL', 'http://utilisateur-service:3002')
 
 book_cache = {}
-user_books_matrix = {}
 tfidf_matrix = None
 vectorizer = None
 
 class RecommendationResponse(BaseModel):
     user_id: int
-    user_name: str = None
+    user_name: Optional[str] = None
     recommendations: List[Dict[str, Any]]
     timestamp: datetime
 
@@ -51,7 +51,8 @@ async def load_cache():
         try:
             response = await client.get(f"{LIVRE_SERVICE_URL}/livres?limit=1000")
             if response.status_code == 200:
-                books = response.json().get('livres', [])
+                data = response.json()
+                books = data.get('livres', [])
                 book_cache = {book['id']: book for book in books}
                 print(f"📚 {len(book_cache)} livres en cache")
         except Exception as e:
@@ -63,22 +64,23 @@ async def build_recommendation_model():
     if not book_cache:
         return
     
-    # Créer une matrice de caractéristiques basée sur les métadonnées des livres
     books_list = list(book_cache.values())
     
-    # Combiner les caractéristiques textuelles
     book_texts = [
         f"{book.get('titre', '')} {book.get('auteur', '')} {book.get('categorie', '')}"
         for book in books_list
     ]
     
     vectorizer = TfidfVectorizer(stop_words='english', max_features=100)
-    tfidf_matrix = vectorizer.fit_transform(book_texts)
+    tfidf_matrix_sparse = vectorizer.fit_transform(book_texts)
+    
+    # Convertir en array numpy dès le départ
+    tfidf_matrix = tfidf_matrix_sparse.toarray()
     
     print(f"✅ Modèle de similarité construit avec {len(books_list)} livres")
 
 async def load_user_history(user_id: int):
-    async with httpx.AsyncClient() as client:
+    async with httpx.AsyncClient(timeout=10.0) as client:
         try:
             response = await client.get(f"{EMPRUNT_SERVICE_URL}/emprunts/historique/{user_id}")
             if response.status_code == 200:
@@ -92,8 +94,8 @@ def get_similar_books(book_ids, n_recommendations=10):
     if not book_ids or tfidf_matrix is None:
         return []
     
-    book_indices = []
     books_list = list(book_cache.keys())
+    book_indices = []
     
     for book_id in book_ids:
         if book_id in books_list:
@@ -103,67 +105,51 @@ def get_similar_books(book_ids, n_recommendations=10):
     if not book_indices:
         return []
     
-    # Calculer la similarité moyenne avec les livres aimés
-    user_profile = tfidf_matrix[book_indices].mean(axis=0)
+    # S'assurer que tfidf_matrix est un array numpy
+    if isinstance(tfidf_matrix, np.matrix):
+        tfidf_array = np.asarray(tfidf_matrix)
+    else:
+        tfidf_array = tfidf_matrix
     
-    # Calculer les similarités avec tous les livres
-    similarities = cosine_similarity(user_profile, tfidf_matrix).flatten()
+    # Profil utilisateur
+    user_profile = tfidf_array[book_indices].mean(axis=0)
+    
+    if user_profile.ndim == 1:
+        user_profile = user_profile.reshape(1, -1)
+    
+    # Calculer les similarités
+    similarities = cosine_similarity(user_profile, tfidf_array).flatten()
     
     # Exclure les livres déjà lus
     for idx in book_indices:
-        similarities[idx] = -1
+        if idx < len(similarities):
+            similarities[idx] = -1
     
     # Obtenir les top recommendations
     top_indices = similarities.argsort()[-n_recommendations:][::-1]
-    top_indices = [i for i in top_indices if similarities[i] > 0]
+    top_indices = [i for i in top_indices if i < len(similarities) and similarities[i] > 0]
     
     recommendations = []
     for idx in top_indices:
-        book_id = books_list[idx]
-        book = book_cache.get(book_id, {})
-        recommendations.append({
-            'livre_id': book_id,
-            'titre': book.get('titre', 'Inconnu'),
-            'auteur': book.get('auteur', 'Inconnu'),
-            'categorie': book.get('categorie', 'Inconnu'),
-            'score': round(float(similarities[idx]), 4),
-            'isbn': book.get('isbn', '')
-        })
+        if idx < len(books_list):
+            book_id = books_list[idx]
+            book = book_cache.get(book_id, {})
+            recommendations.append({
+                'livre_id': book_id,
+                'titre': book.get('titre', 'Inconnu'),
+                'auteur': book.get('auteur', 'Inconnu'),
+                'categorie': book.get('categorie', 'Inconnu'),
+                'score': round(float(similarities[idx]), 4),
+                'isbn': book.get('isbn', '')
+            })
     
     return recommendations
 
-@app.get("/recommendations/{user_id}", response_model=RecommendationResponse)
-async def get_recommendations(user_id: int, n: int = 10):
-    # Charger l'historique de l'utilisateur
-    borrowed_books = await load_user_history(user_id)
-    
-    if not borrowed_books:
-        # Si pas d'historique, recommander les livres populaires
-        recommendations = get_popular_books(n)
-    else:
-        recommendations = get_similar_books(borrowed_books, n)
-    
-    # Obtenir le nom de l'utilisateur
-    user_name = None
-    async with httpx.AsyncClient() as client:
-        try:
-            response = await client.get(f"{UTILISATEUR_SERVICE_URL}/utilisateurs/{user_id}")
-            if response.status_code == 200:
-                user_name = response.json().get('nom')
-        except:
-            pass
-    
-    return RecommendationResponse(
-        user_id=user_id,
-        user_name=user_name,
-        recommendations=recommendations,
-        timestamp=datetime.now()
-    )
-
 def get_popular_books(n=10):
-    # Recommandations aléatoires parmi les livres populaires
     all_books = list(book_cache.values())
-    import random
+    if not all_books:
+        return []
+    
     random.shuffle(all_books)
     
     recommendations = []
@@ -178,8 +164,41 @@ def get_popular_books(n=10):
         })
     return recommendations
 
+async def get_user_name(user_id: int) -> str:
+    """Récupère le nom de l'utilisateur"""
+    async with httpx.AsyncClient(timeout=10.0) as client:
+        try:
+            response = await client.get(f"{UTILISATEUR_SERVICE_URL}/utilisateurs/{user_id}")
+            if response.status_code == 200:
+                user_data = response.json()
+                return user_data.get('nom', 'Utilisateur inconnu')
+        except Exception as e:
+            print(f"Erreur récupération utilisateur {user_id}: {e}")
+    return "Utilisateur inconnu"
+
+@app.get("/recommendations/{user_id}", response_model=RecommendationResponse)
+async def get_recommendations(user_id: int, n: int = 10):
+    # Charger l'historique de l'utilisateur
+    borrowed_books = await load_user_history(user_id)
+    
+    if not borrowed_books:
+        recommendations = get_popular_books(n)
+    else:
+        recommendations = get_similar_books(borrowed_books, n)
+    
+    # Obtenir le nom de l'utilisateur
+    user_name = await get_user_name(user_id)
+    
+    return RecommendationResponse(
+        user_id=user_id,
+        user_name=user_name,
+        recommendations=recommendations,
+        timestamp=datetime.now()
+    )
+
 @app.post("/train", response_model=TrainResponse)
 async def train_model():
+    await load_cache()
     await build_recommendation_model()
     return TrainResponse(
         message="Modèle de recommandation reconstruit avec succès",
