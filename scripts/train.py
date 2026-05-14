@@ -11,7 +11,7 @@ def train_model():
     """Entraîne un modèle de recommandation content-based"""
     
     df = pd.read_csv('data/loans_clean.csv')
-    print(f"📊 Données: {len(df)} lignes")
+    print(f" Données: {len(df)} lignes")
     
     # Préparer les livres
     livres = df[['livre_id', 'livre_titre', 'livre_auteur', 'livre_categorie']].drop_duplicates()
@@ -55,7 +55,7 @@ def train_model():
     with open('models/metrics.json', 'w') as f:
         json.dump(metrics, f, indent=2)
     
-    print(f"✅ Modèle sauvegardé - {metrics['n_users']} utilisateurs, {metrics['n_items']} livres")
+    print(f" Modèle sauvegardé - {metrics['n_users']} utilisateurs, {metrics['n_items']} livres")
     return model, metrics
 
 if __name__ == "__main__":
