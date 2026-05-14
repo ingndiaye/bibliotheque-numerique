@@ -1,7 +1,0 @@
-[core]
-    remote = mon_drive
-['remote "localremote"']
-    url = C:/projet/bibliotheque-numerique/dvc_storage
-['remote "mon_drive"']
-    url = gdrive://10_1CR9_PRuAU8iHNTLaLEyMHr6kyfz_p
-
